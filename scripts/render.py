@@ -20,7 +20,7 @@ def digest(date: str, stories: list[Story], articles: list[Article], mode: str,
     lookup = {a.id: a for a in articles}
     fr = lang == "fr"
     lines = [f"# AI Engineering Digest — {date}", "", f"> {mode}.",
-             "> Based on RSS excerpts; source claims are not independently verified.", "",
+             "> Based on public sources; source claims are not independently verified.", "",
              "## À retenir aujourd'hui" if fr else "## Key takeaways", ""]
     for story in stories[:3]:
         item = lookup[story.article_ids[0]]
@@ -40,8 +40,8 @@ def digest(date: str, stories: list[Story], articles: list[Article], mode: str,
                       f"**Engineering takeaway:** {md(story.takeaway)}",
                       f"**{'À tester' if fr else 'Investigate'}:** {md(story.investigate)}"]
         lines += ["", " ".join(f"`#{tag}`" for tag in first.tags), ""]
-    lines += ["## Feed health", "",
-              f"{sum(x.startswith('ok') for x in status.values())}/{len(status)} feeds available."]
+    lines += ["## Source coverage", "",
+              f"{sum(x.startswith('ok') for x in status.values())}/{len(status)} sources available."]
     return "\n".join(lines) + "\n"
 
 
@@ -68,7 +68,7 @@ def svg_chart(counts: Counter, title: str) -> str:
 
 
 def dashboard(root: Path, history: list[dict], now: datetime) -> dict[Path, str]:
-    cutoff = (now - timedelta(days=30)).date().isoformat()
+    cutoff = (now - timedelta(days=29)).date().isoformat()
     recent = [item for item in history if item["date"] >= cutoff]
     top = sorted(recent, key=lambda x: (
         -(x["score"] - 2 * (now.date() - datetime.fromisoformat(x["date"]).date()).days),
@@ -88,7 +88,7 @@ def dashboard(root: Path, history: list[dict], now: datetime) -> dict[Path, str]
                  f"· {path.parent.name}" for path in tils if not path.name.startswith("_")]
     body = "\n".join([
         "## Global AI Top 10", "",
-        "Rolling 30-day selection from published RSS stories; score is editorial, not objective.",
+        "Rolling 30-day selection from selected publications; score is editorial, not objective.",
         "", *lines, "", "## AI landscape activity (30 days)", "",
         "![Story coverage by source](assets/providers.svg)",
         "![Topics covered](assets/topics.svg)", "",

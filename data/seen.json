@@ -54,6 +54,134 @@
       ],
       "score": 72,
       "source": "arXiv cs.CL"
+    },
+    {
+      "date": "2026-12-21",
+      "source": "OpenAI",
+      "title": "Voyager ouvre un accès sélectif aux modèles internes",
+      "url": "https://openai.com/index/voyager",
+      "tags": [
+        "llms",
+        "ai-product"
+      ],
+      "score": 96
+    },
+    {
+      "date": "2026-12-21",
+      "source": "Reuters",
+      "title": "Puces IA et Chine — une proposition américaine à surveiller",
+      "url": "https://www.reuters.com/business/retail-consumer/how-new-us-bill-aims-limit-chip-access-chinas-ai-giants-2026-12-21/",
+      "tags": [
+        "inference",
+        "governance"
+      ],
+      "score": 90
+    },
+    {
+      "date": "2026-12-21",
+      "source": "OpenAI",
+      "title": "GPT-Ada et la simulation physique",
+      "url": "https://openai.com/index/gpt-ada-physics",
+      "tags": [
+        "llms",
+        "research"
+      ],
+      "score": 86
+    },
+    {
+      "date": "2026-12-18",
+      "source": "Anthropic",
+      "title": "Des garde-fous sur la recherche automatisée en IA",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "tags": [
+        "security",
+        "agents"
+      ],
+      "score": 95
+    },
+    {
+      "date": "2026-12-18",
+      "source": "OpenAI",
+      "title": "Superviser les décisions expérimentales de Codex",
+      "url": "https://openai.com/index/human-oversight-of-ai-research",
+      "tags": [
+        "agents",
+        "evals"
+      ],
+      "score": 94
+    },
+    {
+      "date": "2026-12-18",
+      "source": "OpenAI",
+      "title": "GPT-Live-1.2 ajoute la vidéo en duplex intégral",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2",
+      "tags": [
+        "multimodal"
+      ],
+      "score": 91
+    },
+    {
+      "date": "2026-12-18",
+      "source": "OpenAI",
+      "title": "Qodo et le coût de la revue de code",
+      "url": "https://openai.com/business/customer-stories/qodo",
+      "tags": [
+        "ai-coding",
+        "evals"
+      ],
+      "score": 79
+    },
+    {
+      "date": "2026-12-18",
+      "source": "OpenAI",
+      "title": "Etched et l’optimisation de noyaux d’inférence",
+      "url": "https://openai.com/index/faster-inference-with-etched",
+      "tags": [
+        "inference"
+      ],
+      "score": 83
+    },
+    {
+      "date": "2026-12-16",
+      "source": "Google",
+      "title": "Gemini Live 1 et Live Duplex 1",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+      "tags": [
+        "multimodal"
+      ],
+      "score": 92
+    },
+    {
+      "date": "2026-12-11",
+      "source": "OpenAI",
+      "title": "Lancement de GPT-6.3 Astra",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "tags": [
+        "llms"
+      ],
+      "score": 90
+    },
+    {
+      "date": "2026-12-03",
+      "source": "OpenAI",
+      "title": "Mesurer l’alignement à plusieurs étapes",
+      "url": "https://openai.com/index/how-we-measure-alignment",
+      "tags": [
+        "evals",
+        "security"
+      ],
+      "score": 85
+    },
+    {
+      "date": "2026-12-01",
+      "source": "Mistral",
+      "title": "Voxtral Transcribe 3 et la diarisation",
+      "url": "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/",
+      "tags": [
+        "multimodal",
+        "evals"
+      ],
+      "score": 88
     }
   ],
   "urls": [
@@ -61,7 +189,19 @@
     "https://arxiv.org/abs/2612.30293",
     "https://arxiv.org/abs/2612.30344",
     "https://arxiv.org/abs/2612.30423",
-    "https://arxiv.org/abs/2612.29724"
+    "https://arxiv.org/abs/2612.29724",
+    "https://openai.com/index/voyager",
+    "https://www.reuters.com/business/retail-consumer/how-new-us-bill-aims-limit-chip-access-chinas-ai-giants-2026-12-21/",
+    "https://openai.com/index/gpt-ada-physics",
+    "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+    "https://openai.com/index/human-oversight-of-ai-research",
+    "https://openai.com/index/introducing-gpt-live-1-2",
+    "https://openai.com/business/customer-stories/qodo",
+    "https://openai.com/index/faster-inference-with-etched",
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+    "https://openai.com/index/introducing-gpt-6-3-astra",
+    "https://openai.com/index/how-we-measure-alignment",
+    "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/"
   ],
   "last_success": null
 }

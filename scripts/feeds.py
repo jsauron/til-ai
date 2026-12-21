@@ -1,7 +1,6 @@
 import hashlib
 import html
 import re
-from concurrent.futures import ThreadPoolExecutor
 from datetime import UTC, datetime
 from email.utils import parsedate_to_datetime
 from html.parser import HTMLParser
@@ -99,30 +98,3 @@ def parse_entries(payload: bytes, source: dict) -> list[Article]:
         articles.append(Article(article_id, title, url, source["name"], source["type"],
                                 date, excerpt, source.get("weight", 3)))
     return articles
-
-
-def fetch_all(sources: list[dict], max_bytes: int) -> tuple[list[Article], dict[str, str]]:
-    import httpx
-
-    def fetch(source: dict) -> tuple[str, list[Article], str]:
-        try:
-            with httpx.Client(timeout=20, follow_redirects=True,
-                              headers={"User-Agent": "til-ai/0.1 (public RSS reader)"}) as client:
-                with client.stream("GET", source["url"]) as response:
-                    response.raise_for_status()
-                    payload = bytearray()
-                    for chunk in response.iter_bytes():
-                        payload.extend(chunk)
-                        if len(payload) > max_bytes:
-                            raise ValueError("Feed exceeds configured size cap")
-            articles = parse_entries(bytes(payload), source)
-            return source["name"], articles, f"ok ({len(articles)} entries)"
-        except Exception as exc:
-            return source["name"], [], f"error ({type(exc).__name__})"
-
-    articles, status = [], {}
-    with ThreadPoolExecutor(max_workers=5) as executor:
-        for name, entries, result in executor.map(fetch, sources):
-            articles.extend(entries)
-            status[name] = result
-    return articles, status

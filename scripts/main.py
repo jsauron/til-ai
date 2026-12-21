@@ -4,7 +4,7 @@ from dataclasses import asdict
 from datetime import UTC, datetime, timedelta
 from pathlib import Path
 
-from scripts.feeds import fetch_all, parse_entries
+from scripts.feeds import parse_entries
 from scripts.rank import rank_articles
 from scripts.render import dashboard, digest
 from scripts.summarize import fallback, review
@@ -38,23 +38,14 @@ def run(args: argparse.Namespace) -> int:
     now = datetime.fromisoformat(args.now).astimezone(UTC) if args.now else datetime.now(UTC)
     day = now.date().isoformat()
     date_path = ROOT / f"digests/{day[:4]}/{day[5:7]}/{day}.md"
-    if args.index_only:
+    if args.index_only or not args.fixture:
         for path, content in dashboard(ROOT, state["history"], now).items():
             if not args.dry_run:
                 write_changed(path, content)
         return 0
-    sources = load(ROOT / "sources.yaml")["sources"]
-    if args.fixture:
-        articles = parse_entries(Path(args.fixture).read_bytes(),
-                                 {"name": "Fixture", "type": "synthetic", "weight": 4})
-        status = {"Fixture": f"ok ({len(articles)} entries)"}
-    else:
-        articles, status = fetch_all(sources, config["max_feed_bytes"])
-    for name, result in status.items():
-        print(f"{name}: {result}")
-    if not any(x.startswith("ok") for x in status.values()):
-        print("No feeds available; no files or state modified.")
-        return 1
+    articles = parse_entries(Path(args.fixture).read_bytes(),
+                             {"name": "Fixture", "type": "synthetic", "weight": 4})
+    status = {"Fixture": "ok"}
     start = now - timedelta(hours=config["lookback_hours"])
     if state.get("last_success"):
         previous = datetime.fromisoformat(state["last_success"])
