@@ -2,8 +2,6 @@
 
 **AI Engineering Intelligence Hub** — *Track the evolution of AI. Experiment with it. Share what you learn.*
 
-[![Daily digest](https://github.com/jsauron/til-ai/actions/workflows/daily-digest.yml/badge.svg)](https://github.com/jsauron/til-ai/actions/workflows/daily-digest.yml)
-[![CI](https://github.com/jsauron/til-ai/actions/workflows/ci.yml/badge.svg)](https://github.com/jsauron/til-ai/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/code-MIT-blue.svg)](LICENSE)
 [![Content: CC BY 4.0](https://img.shields.io/badge/content-CC%20BY%204.0-blue.svg)](LICENSE-CONTENT.md)
 [![Stars](https://img.shields.io/github/stars/jsauron/til-ai)](https://github.com/jsauron/til-ai/stargazers)
@@ -69,9 +67,7 @@ uv run ruff check .
 
 Python 3.12+ with pip is supported: `python -m pip install -r requirements.txt pytest ruff`.
 
-For summaries, set `OPENAI_MODEL` (a model supporting structured outputs) and `OPENAI_API_KEY` through environment secrets. `DIGEST_LANG` defaults to `fr`; use `en` for English. Without the API, links-only digests are produced.
-
-A GitHub Actions workflow runs daily at 06:07 UTC, only commits changed files and identifies machine-generated commits as github-actions[bot]. No empty commits or artificial contribution attribution.
+Codex prepares the daily French edition locally using public feeds. No separate API credentials are required. See [the publishing guide](docs/methodology.md). Automated commits are attributed to the bot.
 
 ## Contribute
 

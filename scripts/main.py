@@ -1,13 +1,13 @@
 import argparse
 import json
-import os
+from dataclasses import asdict
 from datetime import UTC, datetime, timedelta
 from pathlib import Path
 
 from scripts.feeds import fetch_all, parse_entries
 from scripts.rank import rank_articles
 from scripts.render import dashboard, digest
-from scripts.summarize import fallback, summarize
+from scripts.summarize import fallback, review
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -67,13 +67,19 @@ def run(args: argparse.Namespace) -> int:
     if not candidates:
         print("No relevant new stories.")
         return 0
-    lang = os.getenv("DIGEST_LANG", "fr").lower()
+    if args.export:
+        print(json.dumps([asdict(a) for a in candidates], default=str, ensure_ascii=False))
+        return 0
+    lang = args.lang
     if lang not in {"fr", "en"}:
         raise ValueError("DIGEST_LANG must be fr or en")
-    if args.dry_run:
+    if args.review:
+        stories = review(Path(args.review), candidates, config["max_topics"])
+        mode = "Codex — automated, not manually reviewed"
+    elif args.dry_run:
         stories, mode = fallback(candidates, config["max_topics"]), "DRY RUN — links only"
     else:
-        stories, mode = summarize(candidates, config, lang, (ROOT / "prompts/digest.md").read_text())
+        stories, mode = fallback(candidates, config["max_topics"]), "links only"
     if not stories:
         print("No stories met editorial threshold.")
         return 0
@@ -107,6 +113,9 @@ def main() -> None:
     parser.add_argument("--fixture", help="Synthetic RSS fixture (dry-run only)")
     parser.add_argument("--now", help="Fixed ISO timestamp for reproducible local testing")
     parser.add_argument("--index-only", action="store_true", help="Refresh README and charts")
+    parser.add_argument("--export", action="store_true")
+    parser.add_argument("--review")
+    parser.add_argument("--lang", choices=["fr", "en"], default="fr")
     args = parser.parse_args()
     if args.fixture and not args.dry_run:
         parser.error("--fixture requires --dry-run")

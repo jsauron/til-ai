@@ -3,7 +3,7 @@ name = "til-ai"
 version = "0.1.0"
 description = "Open AI engineering intelligence and learning hub"
 requires-python = ">=3.12"
-dependencies = ["feedparser>=6.0.11,<7", "httpx>=0.27,<1", "PyYAML>=6,<7", "openai>=1.66,<3", "pydantic>=2.10,<3"]
+dependencies = ["feedparser>=6.0.11,<7", "httpx>=0.27,<1", "PyYAML>=6,<7"]
 
 [dependency-groups]
 dev = ["pytest>=8,<10", "ruff>=0.11,<1"]
