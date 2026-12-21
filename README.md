@@ -1,34 +1,74 @@
 ![TIL AI — Jeanne Sauron, veille et carnet de terrain en IA](assets/cover.svg)
 
-[Bulletins](#bulletins) · [Top 10](#top-10) · [Veille AGI](#veille-agi) · [Tendances](#tendances) · [Couverture](#couverture) · [Notes TIL](#notes-til) · [Laboratoire](#laboratoire)
+[À retenir](#bulletins) · [Modèles et coûts](#modèles-et-coûts) · [AGI](#agi) · [Ajustement fin](#ajustement-fin) · [RAG](#rag) · [LLM](#llm) · [Top 10](#top-10) · [Laboratoire](#laboratoire)
 
 [![Licence du code MIT](https://img.shields.io/badge/code-MIT-blue.svg)](LICENSE)
 [![Licence des textes CC BY 4.0](https://img.shields.io/badge/textes-CC%20BY%204.0-blue.svg)](LICENSE-CONTENT.md)
 [![Étoiles sur GitHub](https://img.shields.io/github/stars/jsauron/til-ai?label=%C3%A9toiles)](https://github.com/jsauron/til-ai/stargazers)
 
-Je suis Jeanne Sauron, ingénieure en solutions d’IA. Je suis les avancées des modèles de langage, de la recherche documentaire, de l’ajustement fin et des agents de programmation pour choisir ce qui mérite d’être testé en pratique.
+Je suis **Jeanne Sauron**, ingénieure en solutions d’IA. Je compare les modèles et les méthodes pour décider quoi tester, à quel coût et avec quelles limites.
 
-**Codex génère les bulletins à partir de sources publiques. Je rédige moi-même les notes TIL** sur ce que j’apprends au fil de mes expériences. La veille est programmée chaque jour à 6 h UTC. Sa publication dépend de l’accès au dépôt. Pour vérifier une information, consultez la source liée.
+Codex prépare la veille à 6 h UTC à partir de sources publiques. La publication dépend de l’accès au dépôt. Je rédige moi-même mes notes TIL.
 
 <!-- GENERATED:START -->
-
-**Dernier bulletin** · 2026-12-21  ·  **49** articles  ·  **24** sources  ·  **22** thèmes
-
-[Synthèse](docs/brief-2026-12-21.md) · ~1 min &nbsp; / &nbsp; [Bulletin technique](digests/2026/12/2026-12-21.md) · ~4 min &nbsp; / &nbsp; [Analyse approfondie](docs/radar-2026-12.md) · ~14 min
 
 ## Bulletins
 
 **Dernière édition · [2026-12-21](digests/2026/12/2026-12-21.md)**
 
-- [Voyager ouvre un accès sélectif aux modèles internes](https://openai.com/index/voyager)
-- [Puces IA et Chine — une proposition américaine à surveiller](https://www.reuters.com/business/retail-consumer/how-new-us-bill-aims-limit-chip-access-chinas-ai-giants-2026-12-21/)
-- [GPT-Ada et la simulation physique](https://openai.com/index/gpt-ada-physics)
+- Voyager réserve un accès avancé à une sélection d’organisations.
+- Les travaux sur GPT-Ada demandent encore une validation indépendante.
+- Aux États-Unis, distinguer le projet de loi sur les puces des restrictions déjà en vigueur.
 
-[Archives](digests/) · [Méthode de veille](docs/daily.md)
+[Synthèse](docs/brief-2026-12-21.md) · ~1 min &nbsp; / &nbsp; [Bulletin technique](digests/2026/12/2026-12-21.md) · ~4 min &nbsp; / &nbsp; [Analyse approfondie](docs/radar-2026-12.md) · ~14 min
+
+## Modèles et coûts
+
+Tarifs standard en dollars américains, relevés le 2026-12-21. Entrée et sortie par million de jetons. Cliquez sur un fournisseur pour vérifier son tarif.
+
+| Fournisseur | Modèle | Entrée | Sortie | 1 000 requêtes |
+|---|---|---:|---:|---:|
+| [OpenAI](https://developers.openai.com/api/docs/pricing) | GPT-6.2 Sol | 2 $ | 10 $ | **9,0 $** |
+| [Anthropic](https://platform.claude.com/docs/en/about-claude/pricing) | Claude Sonnet 5.5 | 2 $ | 10 $ | **9,0 $** |
+| [Google](https://ai.google.dev/gemini-api/docs/pricing#gemini-4-carbon) | Gemini 4 Carbon | 4 $ | 20 $ | **18,0 $** |
+| [Anthropic](https://platform.claude.com/docs/en/about-claude/pricing) | Claude Fable 5.2 | 8 $ | 40 $ | **36,0 $** |
+| [OpenAI](https://developers.openai.com/api/docs/pricing) | GPT-6.3 Astra | 8 $ | 40 $ | **36,0 $** |
+
+Chaque requête comprend 2 000 jetons en entrée et 500 jetons facturés en sortie. Simulation en contexte court, hors cache, outils et suppléments. Comparez ensuite le coût par réponse correcte sur vos propres cas.
+
+## Capacités des modèles
+
+Chaque graphique répond à une question distincte. Les barres vont de 0 à 100. Les résultats proviennent des sources citées et n’ont pas été reproduits ici.
+
+### AGI
+
+![AGI · Résolution de tâches interactives](assets/comparaison-agi.svg)
+
+GPT-6.3 Astra dépasse GPT-6.2 Astra de 12,7 points dans ce protocole. Les budgets diffèrent. Ce test ne mesure ni la distance à l’AGI ni l’autonomie en production. [Protocole et résultats](https://arcprize.org/leaderboard)
+
+[Dernières publications sur l’AGI](docs/statistiques.md#veille-agi)
+
+### Ajustement fin
+
+![Ajustement fin · Entraînement complet ou LoRA](assets/comparaison-adaptation.svg)
+
+Sur GPT-2 Medium, LoRA entraîne 0,35 million de paramètres contre 354,92 millions pour l’ajustement complet. Le tableau 3 de l’étude LoRA reprend les références complètes de travaux antérieurs. Cette expérience historique ne prédit pas le gain sur un modèle récent. [Protocole et résultats](https://arxiv.org/html/2106.09685v2)
+
+### RAG
+
+![RAG · Retrouver tous les passages nécessaires](assets/comparaison-rag.svg)
+
+La recherche hybride gagne le plus, tandis que PropRAG conserve le meilleur résultat final. Le tableau 22 de cette prépublication mesure la présence des passages nécessaires parmi les cinq retenus. La qualité de la réponse finale reste à tester. [Protocole et résultats](https://arxiv.org/html/2612.30020v1)
+
+### LLM
+
+![LLM · Connaissances et raisonnement](assets/comparaison-llm.svg)
+
+DeepSeek passe de 58,5 à 75,9 entre V2 et V3 sur ce test. Les résultats proviennent du rapport technique de V3 et concernent les versions indiquées. Pour choisir un modèle actuel, reproduire la comparaison sur des exemples métier. [Protocole et résultats](https://arxiv.org/html/2412.19437v1)
 
 ## Top 10
 
-Sur 30 jours · Deux articles maximum par groupe de sources. [Détail des notes](docs/ranking.md) · [Méthode de classement](docs/methodology.md)
+Priorité de lecture sur 30 jours · Deux articles maximum par groupe de sources. [Détail des notes](docs/ranking.md) · [Méthode](docs/methodology.md)
 
 | Rang | Article | Source | Niveau de preuve | Date | Note /100 |
 |---:|---|---|---|---|---:|
@@ -43,56 +83,9 @@ Sur 30 jours · Deux articles maximum par groupe de sources. [Détail des notes]
 | 9 | [Puces IA et Chine — une proposition américaine à surveiller](<https://www.reuters.com/business/retail-consumer/how-new-us-bill-aims-limit-chip-access-chinas-ai-giants-2026-12-21/>) | Reuters | Presse | 2026-12-21 | **91,0** |
 | 10 | [Gemini Helium vise les traitements à fort volume](<https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/>) | Google | Note de recherche | 2026-12-18 | **90,8** |
 
-## Veille AGI
-
-[Comment interpréter ces résultats ?](docs/agi.md) · Publications des 30 derniers jours sur l’intelligence artificielle générale
-
-- 2026-12-19 · [Quand un agent obtient les points sans respecter la consigne](<https://metr.org/five-basic-questions-about-reward-hacking.pdf>) · METR
-- 2026-12-18 · [Superviser les décisions expérimentales de Codex](<https://openai.com/index/human-oversight-of-ai-research>) · OpenAI
-- 2026-12-10 · [Mise à jour des évaluations de risque en R&D](<https://www.anthropic.com/news/risk-report-updates>) · Anthropic
-- 2026-12-04 · [Quels indicateurs pour suivre les modèles de pointe ?](<https://www.anthropic.com/research/measuring-capabilities-pacing-frontier>) · Anthropic
-- 2026-12-04 · [ARC-AGI-3 et la mémoire entre deux actions](<https://arcprize.org/blog/arc-prize-2026-results-analysis>) · ARC Prize
-
-## Tendances
-
-Les articles sont regroupés par date de publication sur quatre semaines glissantes. Les archives sont partielles. Un tiret indique une semaine sans données. Un zéro indique qu’aucun article retenu ne correspond à la ligne.
-
-![Articles par semaine, par thème et par source](assets/trends.svg)
-
-[Effectifs et proportions](docs/trends.md) · [Historique complet au format CSV](data/trends.csv)
-
-## Couverture
-
-**Études et prépublications** · 6 · **Notes personnelles** · 0 · **Expériences** · 0 · Période du 2026-11-22 au 2026-12-21
-
-Ces chiffres reflètent la sélection éditoriale. Un article peut couvrir plusieurs thèmes.
-
-![Articles par source](assets/providers.svg)
-
-![Articles par thème](assets/topics.svg)
-
-## Notes TIL
-
-[Rédiger une note](til/_TEMPLATE.md) · Aucune note personnelle publiée pour le moment.
+[Tendances et couverture](docs/statistiques.md) · [Archives](digests/) · [Méthode de veille](docs/daily.md)
 
 <!-- GENERATED:END -->
-
-## Ressources
-
-[Répertoire des sources](docs/sources.md) · [Journal des recherches](docs/coverage.md) · [Niveaux de preuve](docs/evidence.md) · [Graphe de connaissances](data/graph.json)
-
-Les temps de lecture supposent un rythme de 200 mots par minute. Les statistiques portent sur les publications retenues. Le répertoire recense aussi les sources explorées.
-
-## Comment évaluer les capacités des modèles avancés ?
-
-| Question | Indicateurs à examiner |
-|---|---|
-| Un agent peut-il mener seul des tâches plus longues ? | Taux de réussite à budget constant et nombre d’interventions humaines |
-| Peut-il transférer une compétence ? | Résultats sur des tâches inédites avec des exemples réservés à l’évaluation |
-| Peut-on superviser ses décisions ? | Erreurs passées inaperçues et temps consacré à vérifier les appels d’outils |
-| Peut-on reproduire un résultat scientifique ? | Réplication indépendante avec des données et du code accessibles |
-
-[Panorama des fournisseurs et des modèles](docs/landscape.md) · [Chronologie de décembre 2026](docs/radar-2026-12.md)
 
 ## Laboratoire
 
@@ -105,31 +98,16 @@ Les temps de lecture supposent un rythme de 200 mots par minute. Les statistique
 - **Agents** — [Déplacer une erreur entre deux traces d’exécution](https://arxiv.org/abs/2612.30344) et vérifier si le diagnostic identifie son nouvel emplacement.
 
 <details>
-<summary>Feuille de route et utilisation en local</summary>
+<summary>Sources, méthode et documentation</summary>
 
-### Feuille de route
+[Répertoire des sources](docs/sources.md) · [Journal des recherches](docs/coverage.md) · [Niveaux de preuve](docs/evidence.md) · [Graphe de connaissances](data/graph.json)
 
-- [x] Relier les bulletins, le Top 10 glissant et les graphiques par thème et par source
-- [ ] Vérifier la veille planifiée et sa publication automatique sur GitHub
-- [ ] Documenter les modèles à partir de sources datées et suivre les changements de version
-- [ ] Comparer la couverture sur 7, 30 et 90 jours lorsque les archives le permettront
-- [ ] Publier des expériences reproductibles et les relier aux notes personnelles
+[Comprendre les évaluations AGI](docs/agi.md) · [Panorama des modèles](docs/landscape.md) · [Données des comparaisons](data/comparisons.json)
 
-### Régénérer le tableau de bord
+[Feuille de route](ROADMAP.md) · [Utilisation en local](docs/utilisation.md) · [Contribuer](CONTRIBUTING.md)
 
-Depuis la racine du dépôt, exécutez ces commandes avec Python 3.12.
-
-```bash
-python3.12 -m scripts.main --index-only
-python3.12 -m unittest discover -s tests
-```
-
-La première commande régénère le README et les graphiques à partir des archives. La seconde lance les tests hors ligne. Codex assure séparément [la recherche sur le Web et la rédaction](docs/daily.md). Aucune clé API n’est nécessaire.
+Les durées de lecture sont estimées à 200 mots par minute.
 
 </details>
-
-## Contribuer
-
-Consultez le [guide de contribution](CONTRIBUTING.md) pour suggérer une source, signaler une erreur, partager une note ou proposer un protocole d’évaluation.
 
 Le code est sous licence MIT. Les textes originaux rédigés par des personnes sont sous licence CC BY 4.0 lorsque les droits le permettent. Les publications tierces restent soumises à leurs propres licences.

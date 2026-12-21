@@ -4,6 +4,7 @@ from datetime import datetime, timedelta
 from html import escape
 from pathlib import Path
 
+from scripts.comparisons import comparisons
 from scripts.evidence import build
 from scripts.priority import selection
 from scripts.trends import TOPICS, trends
@@ -103,9 +104,8 @@ def dashboard(root: Path, history: list[dict], now: datetime) -> dict[Path, str]
     issues = [f"[{p.stem}]({p.relative_to(root).as_posix()})" for p in paths]
     brief = [f"**Dernière édition · {issues[0]}**"] if issues else ["Aucune édition publiée."]
     if paths:
-        headings = re.findall(r"^#{2,3} (\[.*?\]\(https?://.*?\))$",
-                              paths[0].read_text(), re.M)
-        brief.extend(["", *[f"- {heading}" for heading in headings[:3]]])
+        bullets = re.findall(r"^- .+$", paths[0].read_text(), re.M)
+        brief.extend(["", *bullets[:3]])
     if len(issues) > 1:
         brief.extend(["", "Éditions précédentes · " + " · ".join(issues[1:])])
 
@@ -123,10 +123,6 @@ def dashboard(root: Path, history: list[dict], now: datetime) -> dict[Path, str]
             notes.append("")
         notes.append("![Notes par thème](assets/learning.svg)")
 
-    sources = Counter(i["source"] for i in recent)
-    tags = Counter(t for i in recent for t in i["tags"])
-    agi = sorted((i for i in recent if "agi" in i["tags"]), key=lambda i: i["date"], reverse=True)
-    watch = [f"- {i['date']} · [{md(i['title'])}](<{i['url']}>) · {md(i['source'])}" for i in agi[:5]]
     reports = sorted(root.glob("docs/brief-*.md"), reverse=True)
     links = []
     for label, files in [("Synthèse", reports), ("Bulletin technique", paths),
@@ -135,37 +131,41 @@ def dashboard(root: Path, history: list[dict], now: datetime) -> dict[Path, str]
             doc = files[0]
             minutes = max(1, (len(doc.read_text().split()) + 199) // 200)
             links.append(f"[{label}]({doc.relative_to(root).as_posix()}) · ~{minutes} min")
-    papers = sum(x.get("evidence") in {"Preprint", "Peer reviewed"} for x in recent)
-    labs = sum(1 for path in root.glob("experiments/*/README.md") if path.is_file())
+    panels, assets = comparisons(root)
+    evidence = Counter(PREUVES[i["evidence"]] for i in recent)
+    agi = sorted((i for i in recent if "agi" in i["tags"]), key=lambda i: i["date"], reverse=True)
+    coverage = [
+        "# Tendances et couverture", "", f"Du {cutoff} au {now.date().isoformat()} · {len(recent)} articles",
+        "", "## Nature des publications", "", "| Catégorie | Nombre | Part |", "|---|---:|---:|",
+        *[f"| {name} | {n} | {100*n/len(recent):.1f} % |".replace(".", ",")
+          for name, n in evidence.most_common()], "",
+        "## Veille AGI", "",
+        *[f"- {i['date']} · [{md(i['title'])}](<{i['url']}>) · {md(i['source'])}" for i in agi[:5]],
+        "", "## Quatre semaines glissantes", "",
+        "Les archives sont partielles. Un tiret indique une semaine sans données. "
+        "Un zéro signale une catégorie absente de la sélection.", "",
+        "![Répartition hebdomadaire](../assets/trends.svg)", "",
+        "[Effectifs et proportions](trends.md) · [Historique CSV](../data/trends.csv)", "",
+        "## Sources et thèmes", "", "Un article peut couvrir plusieurs thèmes.", "",
+        "![Sources](../assets/providers.svg)", "", "![Thèmes](../assets/topics.svg)", "",
+    ]
     body = "\n".join([
-        f"**Dernier bulletin** · {paths[0].stem if paths else 'En attente'}  ·  "
-        f"**{len(recent)}** articles  ·  **{len(sources)}** sources  ·  **{len(tags)}** thèmes",
-        "", " &nbsp; / &nbsp; ".join(links), "",
         "## Bulletins", "", *brief, "",
-        "[Archives](digests/) · [Méthode de veille](docs/daily.md)", "",
+        " &nbsp; / &nbsp; ".join(links), "", *panels,
         "## Top 10", "",
-        "Sur 30 jours · Deux articles maximum par groupe de sources. [Détail des notes](docs/ranking.md) · [Méthode de classement](docs/methodology.md)", "",
-        *lines, "", "## Veille AGI", "",
-        "[Comment interpréter ces résultats ?](docs/agi.md) · Publications des 30 derniers jours sur l’intelligence artificielle générale", "",
-        *(watch or ["Aucune étude retenue sur cette période."]), "",
-        "## Tendances", "",
-        "Les articles sont regroupés par date de publication sur quatre semaines glissantes. Les archives sont partielles. "
-        "Un tiret indique une semaine sans données. Un zéro indique qu’aucun article retenu ne correspond à la ligne.", "",
-        "![Articles par semaine, par thème et par source](assets/trends.svg)", "",
-        "[Effectifs et proportions](docs/trends.md) · [Historique complet au format CSV](data/trends.csv)", "",
-        "## Couverture", "",
-        f"**Études et prépublications** · {papers} · **Notes personnelles** · {len(tils)} · **Expériences** · {labs} · Période "
-        f"du {cutoff} au {now.date().isoformat()}", "",
-        "Ces chiffres reflètent la sélection éditoriale. Un article peut couvrir plusieurs thèmes.", "",
-        "![Articles par source](assets/providers.svg)", "",
-        "![Articles par thème](assets/topics.svg)", "",
-        "## Notes TIL", "", *notes, ""
+        "Priorité de lecture sur 30 jours · Deux articles maximum par groupe de sources. "
+        "[Détail des notes](docs/ranking.md) · [Méthode](docs/methodology.md)", "",
+        *lines, "", "[Tendances et couverture](docs/statistiques.md) · "
+        "[Archives](digests/) · [Méthode de veille](docs/daily.md)", "",
+        *(["## Notes TIL", "", *notes, ""] if tils else [])
     ])
     readme = (root / "README.md").read_text()
     readme = re.sub(r"<!-- GENERATED:START -->.*?<!-- GENERATED:END -->",
                    lambda _: "<!-- GENERATED:START -->\n\n" + body + "\n<!-- GENERATED:END -->",
                    readme, flags=re.S)
     return {
+        **assets,
+        root / "docs/statistiques.md": "\n".join(coverage),
         **build(root, history),
         **trends(root, history, now.date()),
         root / "docs/ranking.md": audit,

@@ -50,3 +50,10 @@ python3.12 -m scripts.publish YYYY-MM-DD --publish
 ```
 
 Only the final command commits and pushes. Report success only after matching the remote SHA. If interrupted after committing, compare local and remote before retrying the same commit. Never regenerate a second edition.
+
+## Comparaisons du README
+
+Les graphiques et les simulations reprennent le relevé daté de data/comparisons.json.
+La régénération ne rafraîchit pas les valeurs. Signaler les changements de prix et de protocole
+dans le bulletin. Préparer séparément la mise à jour des références après vérification des
+sources, des versions et des unités. Ne pas modifier la date de relevé sans nouvelle vérification.
