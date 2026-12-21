@@ -88,7 +88,7 @@ def dashboard(root: Path, history: list[dict], now: datetime) -> dict[Path, str]
                  f"· {path.parent.name}" for path in tils if not path.name.startswith("_")]
     body = "\n".join([
         "## Global AI Top 10", "",
-        "Rolling 30-day selection from selected publications; score is editorial, not objective.",
+        "Selected over 30 days. Ranking subtracts two points per day of age from the editorial score shown below.",
         "", *lines, "", "## AI landscape activity (30 days)", "",
         "![Story coverage by source](assets/providers.svg)",
         "![Topics covered](assets/topics.svg)", "",
