@@ -18,7 +18,13 @@ I'm Jeanne Sauron, an AI Solutions Engineer interested in LLMs, RAG, fine-tuning
 
 Rolling 30-day selection from published RSS stories; score is editorial, not objective.
 
-No published stories yet.
+| Date | Article | Source | Editorial score |
+|---|---|---|---:|
+| 2026-12-21 | [KNIT — récupérer le passage manquant en RAG](<https://arxiv.org/abs/2612.30020>) | arXiv cs.CL | 89 |
+| 2026-12-21 | [AICC Bench — mesurer le délai avant la bonne réponse](<https://arxiv.org/abs/2612.30293>) | arXiv cs.CL | 86 |
+| 2026-12-21 | [Agents — localiser la faute quand elle change de position](<https://arxiv.org/abs/2612.30344>) | arXiv cs.CL | 82 |
+| 2026-12-21 | [Recherche agentique — quand explorer plusieurs pistes ?](<https://arxiv.org/abs/2612.30423>) | arXiv cs.CL | 76 |
+| 2026-12-21 | [MCP — aiguiller les requêtes multilingues avec un graphe](<https://arxiv.org/abs/2612.29724>) | arXiv cs.CL | 72 |
 
 ## AI landscape activity (30 days)
 
@@ -29,7 +35,7 @@ Counts represent sampled published stories, not provider performance.
 
 ## Latest seven digests
 
-No digests yet.
+- [2026-12-21](digests/2026/12/2026-12-21.md)
 
 ## Today I Learned
 

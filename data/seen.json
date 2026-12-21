@@ -1,1 +1,67 @@
-{"urls":[],"history":[],"last_success":null}
+{
+  "history": [
+    {
+      "date": "2026-12-21",
+      "title": "KNIT — récupérer le passage manquant en RAG",
+      "url": "https://arxiv.org/abs/2612.30020",
+      "tags": [
+        "rag",
+        "evals"
+      ],
+      "score": 89,
+      "source": "arXiv cs.CL"
+    },
+    {
+      "date": "2026-12-21",
+      "title": "AICC Bench — mesurer le délai avant la bonne réponse",
+      "url": "https://arxiv.org/abs/2612.30293",
+      "tags": [
+        "evals",
+        "multimodal"
+      ],
+      "score": 86,
+      "source": "arXiv cs.CL"
+    },
+    {
+      "date": "2026-12-21",
+      "title": "Agents — localiser la faute quand elle change de position",
+      "url": "https://arxiv.org/abs/2612.30344",
+      "tags": [
+        "agents",
+        "evals"
+      ],
+      "score": 82,
+      "source": "arXiv cs.CL"
+    },
+    {
+      "date": "2026-12-21",
+      "title": "Recherche agentique — quand explorer plusieurs pistes ?",
+      "url": "https://arxiv.org/abs/2612.30423",
+      "tags": [
+        "agents",
+        "inference"
+      ],
+      "score": 76,
+      "source": "arXiv cs.CL"
+    },
+    {
+      "date": "2026-12-21",
+      "title": "MCP — aiguiller les requêtes multilingues avec un graphe",
+      "url": "https://arxiv.org/abs/2612.29724",
+      "tags": [
+        "agents",
+        "rag"
+      ],
+      "score": 72,
+      "source": "arXiv cs.CL"
+    }
+  ],
+  "urls": [
+    "https://arxiv.org/abs/2612.30020",
+    "https://arxiv.org/abs/2612.30293",
+    "https://arxiv.org/abs/2612.30344",
+    "https://arxiv.org/abs/2612.30423",
+    "https://arxiv.org/abs/2612.29724"
+  ],
+  "last_success": null
+}
