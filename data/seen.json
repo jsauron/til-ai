@@ -182,6 +182,173 @@
         "evals"
       ],
       "score": 88
+    },
+    {
+      "date": "2026-12-21",
+      "source": "Anthropic",
+      "title": "Claude change de constitution",
+      "url": "https://www.anthropic.com/news/updating-claudes-constitution",
+      "tags": [
+        "governance",
+        "security"
+      ],
+      "score": 93
+    },
+    {
+      "date": "2026-12-18",
+      "source": "Google",
+      "title": "Gemini Helium vise les traitements à fort volume",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "tags": [
+        "inference",
+        "llms"
+      ],
+      "score": 92
+    },
+    {
+      "date": "2026-12-17",
+      "source": "Mistral",
+      "title": "Mistral 5 Nano et Flash, deux modèles ouverts",
+      "url": "https://mistral.ai/news/mistral-5/",
+      "tags": [
+        "llms",
+        "inference",
+        "open-weights"
+      ],
+      "score": 94
+    },
+    {
+      "date": "2026-12-17",
+      "source": "Anthropic",
+      "title": "Claude Conjectures ouvre un catalogue d’hypothèses scientifiques",
+      "url": "https://www.anthropic.com/conjectures",
+      "tags": [
+        "research",
+        "evals"
+      ],
+      "score": 84
+    },
+    {
+      "date": "2026-12-10",
+      "source": "Anthropic",
+      "title": "Mise à jour des évaluations de risque en R&D",
+      "url": "https://www.anthropic.com/news/risk-report-updates",
+      "tags": [
+        "security",
+        "evals"
+      ],
+      "score": 82
+    },
+    {
+      "date": "2026-12-08",
+      "source": "Meta",
+      "title": "Muse Ember 1.1 cible le coût des longs contextes",
+      "url": "https://research.meta.ai/blog/muse-ember-1-1",
+      "tags": [
+        "inference",
+        "ai-coding"
+      ],
+      "score": 87
+    },
+    {
+      "date": "2026-12-07",
+      "source": "Cursor",
+      "title": "Plusieurs développeurs peuvent guider le même agent",
+      "url": "https://cursor.com/changelog",
+      "tags": [
+        "agents",
+        "ai-coding"
+      ],
+      "score": 87
+    },
+    {
+      "date": "2026-12-04",
+      "source": "Anthropic",
+      "title": "Quels indicateurs pour suivre les modèles de pointe ?",
+      "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+      "tags": [
+        "evals",
+        "research"
+      ],
+      "score": 85
+    },
+    {
+      "date": "2026-12-03",
+      "source": "Mistral",
+      "title": "Crash Dynamics applique les modèles de fondation à la physique",
+      "url": "https://mistral.ai/news/mistral-crash-dynamics/",
+      "tags": [
+        "research",
+        "evals"
+      ],
+      "score": 74
+    },
+    {
+      "date": "2026-12-02",
+      "source": "Mistral",
+      "title": "Authenticité des contenus générés",
+      "url": "https://mistral.ai/news/content-authenticity/",
+      "tags": [
+        "governance",
+        "security"
+      ],
+      "score": 79
+    },
+    {
+      "date": "2026-12-02",
+      "source": "AWS",
+      "title": "AWS Context et les données métier des agents",
+      "url": "https://aws.amazon.com/blogs/aws/aws-helps-agents-do-more-with-your-data/",
+      "tags": [
+        "agents",
+        "rag"
+      ],
+      "score": 83
+    },
+    {
+      "date": "2026-12-01",
+      "source": "AWS",
+      "title": "Bedrock et Trainium au service des agents",
+      "url": "https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents/",
+      "tags": [
+        "agents",
+        "inference"
+      ],
+      "score": 85
+    },
+    {
+      "date": "2026-12-01",
+      "source": "Linux Foundation",
+      "title": "Données cartographiques ouvertes pour GeoNeMo",
+      "url": "https://www.linuxfoundation.org/press/overture-maps-foundation-brings-planetary-scale-trusted-geospatial-data-to-new-nvidia-geonemo-agentic-ai-toolkit",
+      "tags": [
+        "agents",
+        "open-data"
+      ],
+      "score": 72
+    },
+    {
+      "date": "2026-11-30",
+      "source": "AWS",
+      "title": "Kiro Crew et Amplify pour le développement en équipe",
+      "url": "https://aws.amazon.com/blogs/aws/aws-builds-new-paths-from-idea-to-app-for-developers/",
+      "tags": [
+        "agents",
+        "ai-coding"
+      ],
+      "score": 81
+    },
+    {
+      "date": "2026-11-23",
+      "source": "Google DeepMind",
+      "title": "Agents de recherche et vérification formelle",
+      "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
+      "tags": [
+        "agents",
+        "research",
+        "evals"
+      ],
+      "score": 82
     }
   ],
   "urls": [
@@ -201,7 +368,22 @@
     "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
     "https://openai.com/index/introducing-gpt-6-3-astra",
     "https://openai.com/index/how-we-measure-alignment",
-    "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/"
+    "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/",
+    "https://www.anthropic.com/news/updating-claudes-constitution",
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+    "https://mistral.ai/news/mistral-5/",
+    "https://www.anthropic.com/conjectures",
+    "https://www.anthropic.com/news/risk-report-updates",
+    "https://research.meta.ai/blog/muse-ember-1-1",
+    "https://cursor.com/changelog",
+    "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+    "https://mistral.ai/news/mistral-crash-dynamics/",
+    "https://mistral.ai/news/content-authenticity/",
+    "https://aws.amazon.com/blogs/aws/aws-helps-agents-do-more-with-your-data/",
+    "https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents/",
+    "https://www.linuxfoundation.org/press/overture-maps-foundation-brings-planetary-scale-trusted-geospatial-data-to-new-nvidia-geonemo-agentic-ai-toolkit",
+    "https://aws.amazon.com/blogs/aws/aws-builds-new-paths-from-idea-to-app-for-developers/",
+    "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/"
   ],
   "last_success": null
 }

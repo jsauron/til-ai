@@ -47,7 +47,7 @@ def digest(date: str, stories: list[Story], articles: list[Article], mode: str,
 
 def svg_chart(counts: Counter, title: str) -> str:
     accent = "#58d6bd" if "source" in title else "#91baff"
-    rows = counts.most_common(12)
+    rows = counts.most_common()
     height = 68 + 32 * max(1, len(rows))
     parts = [f'<svg xmlns="http://www.w3.org/2000/svg" width="780" height="{height}" '
              f'viewBox="0 0 780 {height}" role="img" aria-label="{escape(title)}">',

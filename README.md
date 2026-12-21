@@ -30,19 +30,19 @@ Selected for engineering impact and recency. [Ranking method](docs/methodology.m
 | Rank | Article | Source | Date |
 |---:|---|---|---|
 | 1 | [Voyager ouvre un accès sélectif aux modèles internes](<https://openai.com/index/voyager>) | OpenAI | 2026-12-21 |
-| 2 | [Puces IA et Chine — une proposition américaine à surveiller](<https://www.reuters.com/business/retail-consumer/how-new-us-bill-aims-limit-chip-access-chinas-ai-giants-2026-12-21/>) | Reuters | 2026-12-21 |
-| 3 | [KNIT — récupérer le passage manquant en RAG](<https://arxiv.org/abs/2612.30020>) | arXiv cs.CL | 2026-12-21 |
-| 4 | [Des garde-fous sur la recherche automatisée en IA](<https://www.anthropic.com/news/expanding-safeguards-ai-research>) | Anthropic | 2026-12-18 |
-| 5 | [Superviser les décisions expérimentales de Codex](<https://openai.com/index/human-oversight-of-ai-research>) | OpenAI | 2026-12-18 |
-| 6 | [AICC Bench — mesurer le délai avant la bonne réponse](<https://arxiv.org/abs/2612.30293>) | arXiv cs.CL | 2026-12-21 |
-| 7 | [GPT-Ada et la simulation physique](<https://openai.com/index/gpt-ada-physics>) | OpenAI | 2026-12-21 |
-| 8 | [GPT-Live-1.2 ajoute la vidéo en duplex intégral](<https://openai.com/index/introducing-gpt-live-1-2>) | OpenAI | 2026-12-18 |
-| 9 | [Agents — localiser la faute quand elle change de position](<https://arxiv.org/abs/2612.30344>) | arXiv cs.CL | 2026-12-21 |
-| 10 | [Gemini Live 1 et Live Duplex 1](<https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/>) | Google | 2026-12-16 |
+| 2 | [Claude change de constitution](<https://www.anthropic.com/news/updating-claudes-constitution>) | Anthropic | 2026-12-21 |
+| 3 | [Puces IA et Chine — une proposition américaine à surveiller](<https://www.reuters.com/business/retail-consumer/how-new-us-bill-aims-limit-chip-access-chinas-ai-giants-2026-12-21/>) | Reuters | 2026-12-21 |
+| 4 | [KNIT — récupérer le passage manquant en RAG](<https://arxiv.org/abs/2612.30020>) | arXiv cs.CL | 2026-12-21 |
+| 5 | [Des garde-fous sur la recherche automatisée en IA](<https://www.anthropic.com/news/expanding-safeguards-ai-research>) | Anthropic | 2026-12-18 |
+| 6 | [Superviser les décisions expérimentales de Codex](<https://openai.com/index/human-oversight-of-ai-research>) | OpenAI | 2026-12-18 |
+| 7 | [AICC Bench — mesurer le délai avant la bonne réponse](<https://arxiv.org/abs/2612.30293>) | arXiv cs.CL | 2026-12-21 |
+| 8 | [Gemini Helium vise les traitements à fort volume](<https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/>) | Google | 2026-12-18 |
+| 9 | [Mistral 5 Nano et Flash, deux modèles ouverts](<https://mistral.ai/news/mistral-5/>) | Mistral | 2026-12-17 |
+| 10 | [GPT-Ada et la simulation physique](<https://openai.com/index/gpt-ada-physics>) | OpenAI | 2026-12-21 |
 
 ## Coverage
 
-**17 stories** · **6 sources** · **11 topics** from 2026-11-22 to 2026-12-21
+**32 stories** · **11 sources** · **13 topics** from 2026-11-22 to 2026-12-21
 
 This sample reflects editorial coverage. A story may have several topics.
 
