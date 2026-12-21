@@ -9,7 +9,11 @@
         "evals"
       ],
       "score": 89,
-      "source": "arXiv cs.CL"
+      "source": "arXiv cs.CL",
+      "evidence": "Preprint",
+      "entities": [
+        "KNIT"
+      ]
     },
     {
       "date": "2026-12-21",
@@ -20,7 +24,14 @@
         "multimodal"
       ],
       "score": 86,
-      "source": "arXiv cs.CL"
+      "source": "arXiv cs.CL",
+      "evidence": "Preprint",
+      "entities": [
+        "AICC Bench"
+      ],
+      "benchmarks": [
+        "AICC Bench"
+      ]
     },
     {
       "date": "2026-12-21",
@@ -31,7 +42,8 @@
         "evals"
       ],
       "score": 82,
-      "source": "arXiv cs.CL"
+      "source": "arXiv cs.CL",
+      "evidence": "Preprint"
     },
     {
       "date": "2026-12-21",
@@ -42,7 +54,8 @@
         "inference"
       ],
       "score": 76,
-      "source": "arXiv cs.CL"
+      "source": "arXiv cs.CL",
+      "evidence": "Preprint"
     },
     {
       "date": "2026-12-21",
@@ -53,7 +66,8 @@
         "rag"
       ],
       "score": 72,
-      "source": "arXiv cs.CL"
+      "source": "arXiv cs.CL",
+      "evidence": "Preprint"
     },
     {
       "date": "2026-12-21",
@@ -64,7 +78,11 @@
         "llms",
         "ai-product"
       ],
-      "score": 96
+      "score": 96,
+      "evidence": "Official",
+      "entities": [
+        "Voyager"
+      ]
     },
     {
       "date": "2026-12-21",
@@ -75,7 +93,8 @@
         "inference",
         "governance"
       ],
-      "score": 90
+      "score": 90,
+      "evidence": "Reported"
     },
     {
       "date": "2026-12-21",
@@ -86,7 +105,11 @@
         "llms",
         "research"
       ],
-      "score": 86
+      "score": 86,
+      "evidence": "Official",
+      "entities": [
+        "GPT-Ada"
+      ]
     },
     {
       "date": "2026-12-18",
@@ -97,7 +120,8 @@
         "security",
         "agents"
       ],
-      "score": 95
+      "score": 95,
+      "evidence": "Official"
     },
     {
       "date": "2026-12-18",
@@ -109,7 +133,11 @@
         "evals",
         "agi"
       ],
-      "score": 94
+      "score": 94,
+      "evidence": "Research note",
+      "entities": [
+        "Codex"
+      ]
     },
     {
       "date": "2026-12-18",
@@ -119,7 +147,11 @@
       "tags": [
         "multimodal"
       ],
-      "score": 91
+      "score": 91,
+      "evidence": "Official",
+      "entities": [
+        "GPT-Live-1.2"
+      ]
     },
     {
       "date": "2026-12-18",
@@ -130,7 +162,8 @@
         "ai-coding",
         "evals"
       ],
-      "score": 79
+      "score": 79,
+      "evidence": "Case study"
     },
     {
       "date": "2026-12-18",
@@ -140,7 +173,8 @@
       "tags": [
         "inference"
       ],
-      "score": 83
+      "score": 83,
+      "evidence": "Official"
     },
     {
       "date": "2026-12-16",
@@ -150,7 +184,11 @@
       "tags": [
         "multimodal"
       ],
-      "score": 92
+      "score": 92,
+      "evidence": "Research note",
+      "entities": [
+        "Gemini Live"
+      ]
     },
     {
       "date": "2026-12-11",
@@ -160,7 +198,11 @@
       "tags": [
         "llms"
       ],
-      "score": 90
+      "score": 90,
+      "evidence": "Official",
+      "entities": [
+        "GPT-6.3 Astra"
+      ]
     },
     {
       "date": "2026-12-03",
@@ -171,7 +213,8 @@
         "evals",
         "security"
       ],
-      "score": 85
+      "score": 85,
+      "evidence": "Official"
     },
     {
       "date": "2026-12-01",
@@ -182,7 +225,11 @@
         "multimodal",
         "evals"
       ],
-      "score": 88
+      "score": 88,
+      "evidence": "Official",
+      "entities": [
+        "Voxtral Transcribe 3"
+      ]
     },
     {
       "date": "2026-12-21",
@@ -193,7 +240,11 @@
         "governance",
         "security"
       ],
-      "score": 93
+      "score": 93,
+      "evidence": "Official",
+      "entities": [
+        "Claude"
+      ]
     },
     {
       "date": "2026-12-18",
@@ -204,7 +255,11 @@
         "inference",
         "llms"
       ],
-      "score": 92
+      "score": 92,
+      "evidence": "Research note",
+      "entities": [
+        "Gemini Helium"
+      ]
     },
     {
       "date": "2026-12-17",
@@ -216,7 +271,11 @@
         "inference",
         "open-weights"
       ],
-      "score": 94
+      "score": 94,
+      "evidence": "Official",
+      "entities": [
+        "Mistral 5"
+      ]
     },
     {
       "date": "2026-12-17",
@@ -227,7 +286,8 @@
         "research",
         "evals"
       ],
-      "score": 84
+      "score": 84,
+      "evidence": "Official"
     },
     {
       "date": "2026-12-10",
@@ -239,7 +299,8 @@
         "evals",
         "agi"
       ],
-      "score": 82
+      "score": 82,
+      "evidence": "Official"
     },
     {
       "date": "2026-12-08",
@@ -250,7 +311,11 @@
         "inference",
         "ai-coding"
       ],
-      "score": 87
+      "score": 87,
+      "evidence": "Official",
+      "entities": [
+        "Muse Ember 1.1"
+      ]
     },
     {
       "date": "2026-12-07",
@@ -261,7 +326,8 @@
         "agents",
         "ai-coding"
       ],
-      "score": 87
+      "score": 87,
+      "evidence": "Official"
     },
     {
       "date": "2026-12-04",
@@ -273,7 +339,8 @@
         "research",
         "agi"
       ],
-      "score": 85
+      "score": 85,
+      "evidence": "Research note"
     },
     {
       "date": "2026-12-03",
@@ -284,7 +351,8 @@
         "research",
         "evals"
       ],
-      "score": 74
+      "score": 74,
+      "evidence": "Official"
     },
     {
       "date": "2026-12-02",
@@ -295,7 +363,8 @@
         "governance",
         "security"
       ],
-      "score": 79
+      "score": 79,
+      "evidence": "Official"
     },
     {
       "date": "2026-12-02",
@@ -306,7 +375,8 @@
         "agents",
         "rag"
       ],
-      "score": 83
+      "score": 83,
+      "evidence": "Official"
     },
     {
       "date": "2026-12-01",
@@ -317,7 +387,8 @@
         "agents",
         "inference"
       ],
-      "score": 85
+      "score": 85,
+      "evidence": "Official"
     },
     {
       "date": "2026-12-01",
@@ -328,7 +399,8 @@
         "agents",
         "open-data"
       ],
-      "score": 72
+      "score": 72,
+      "evidence": "Official"
     },
     {
       "date": "2026-11-30",
@@ -339,7 +411,8 @@
         "agents",
         "ai-coding"
       ],
-      "score": 81
+      "score": 81,
+      "evidence": "Official"
     },
     {
       "date": "2026-11-23",
@@ -351,7 +424,8 @@
         "research",
         "evals"
       ],
-      "score": 82
+      "score": 82,
+      "evidence": "Research note"
     },
     {
       "source": "DeepSeek",
@@ -362,7 +436,11 @@
       ],
       "score": 90,
       "date": "2026-12-14",
-      "url": "https://api-docs.deepseek.com/updates/"
+      "url": "https://api-docs.deepseek.com/updates/",
+      "evidence": "Official",
+      "entities": [
+        "DeepSeek V4.1 Flash"
+      ]
     },
     {
       "source": "Qwen",
@@ -373,7 +451,11 @@
       ],
       "score": 85,
       "date": "2026-12-09",
-      "url": "https://qwen.ai/blog?id=qwen-svg"
+      "url": "https://qwen.ai/blog?id=qwen-svg",
+      "evidence": "Official",
+      "entities": [
+        "Qwen-SVG"
+      ]
     },
     {
       "source": "xAI",
@@ -384,7 +466,11 @@
       ],
       "score": 80,
       "date": "2026-12-11",
-      "url": "https://media.x.ai/v1/website/public-summary-of-training-content-for-grok-1.6t-aeab7182.pdf#page=1"
+      "url": "https://media.x.ai/v1/website/public-summary-of-training-content-for-grok-1.6t-aeab7182.pdf#page=1",
+      "evidence": "Official",
+      "entities": [
+        "Grok 1.6T"
+      ]
     },
     {
       "source": "arXiv",
@@ -396,7 +482,11 @@
       ],
       "score": 86,
       "date": "2026-12-18",
-      "url": "https://arxiv.org/abs/2612.29898"
+      "url": "https://arxiv.org/abs/2612.29898",
+      "evidence": "Preprint",
+      "entities": [
+        "Fair-LoRA"
+      ]
     },
     {
       "source": "CNIL",
@@ -407,7 +497,8 @@
       ],
       "score": 89,
       "date": "2026-12-11",
-      "url": "https://cnil.fr/fr/decisions-automatisees-quelles-regles"
+      "url": "https://cnil.fr/fr/decisions-automatisees-quelles-regles",
+      "evidence": "Regulator"
     },
     {
       "source": "FTC",
@@ -418,7 +509,14 @@
       ],
       "score": 92,
       "date": "2026-12-16",
-      "url": "https://www.ftc.gov/legal-library/browse/cases-proceedings/2423011-google-gemini"
+      "url": "https://www.ftc.gov/legal-library/browse/cases-proceedings/2423011-google-gemini",
+      "evidence": "Regulator",
+      "related": [
+        "https://blog.google/products-and-platforms/products/education/ai-products-controls/"
+      ],
+      "entities": [
+        "Gemini"
+      ]
     },
     {
       "source": "Commission européenne",
@@ -429,7 +527,8 @@
       ],
       "score": 88,
       "date": "2026-12-02",
-      "url": "https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply"
+      "url": "https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply",
+      "evidence": "Regulator"
     },
     {
       "source": "Reuters",
@@ -440,7 +539,8 @@
       ],
       "score": 82,
       "date": "2026-12-16",
-      "url": "https://www.reuters.com/business/retail-consumer/stmicroelectronics-strikes-multibillion-dollar-amazon-deal-ai-data-centre-laser-2026-12-16/"
+      "url": "https://www.reuters.com/business/retail-consumer/stmicroelectronics-strikes-multibillion-dollar-amazon-deal-ai-data-centre-laser-2026-12-16/",
+      "evidence": "Reported"
     },
     {
       "source": "AWS",
@@ -451,7 +551,8 @@
       ],
       "score": 72,
       "date": "2026-11-24",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/gpt-daybreak-red-runtime-govcloud/"
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/gpt-daybreak-red-runtime-govcloud/",
+      "evidence": "Official"
     },
     {
       "source": "Anthropic",
@@ -462,7 +563,8 @@
       ],
       "score": 80,
       "date": "2026-11-25",
-      "url": "https://www.anthropic.com/research/migrating-api-to-rust"
+      "url": "https://www.anthropic.com/research/migrating-api-to-rust",
+      "evidence": "Research note"
     },
     {
       "source": "vLLM",
@@ -473,7 +575,8 @@
       ],
       "score": 84,
       "date": "2026-12-08",
-      "url": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0"
+      "url": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0",
+      "evidence": "Official"
     },
     {
       "date": "2026-12-19",
@@ -485,6 +588,10 @@
         "agi",
         "evals",
         "agents"
+      ],
+      "evidence": "Research note",
+      "authors": [
+        "Tim Hua"
       ]
     },
     {
@@ -497,7 +604,72 @@
         "agi",
         "evals",
         "agents"
+      ],
+      "evidence": "Research note",
+      "entities": [
+        "ARC-AGI-3"
+      ],
+      "benchmarks": [
+        "ARC-AGI-3"
       ]
+    },
+    {
+      "date": "2026-12-15",
+      "source": "Boston Dynamics",
+      "title": "Spot et Veho visent les derniers mètres de la livraison",
+      "tags": [
+        "robotics",
+        "agents"
+      ],
+      "score": 79,
+      "url": "https://bostondynamics.com/news/boston-dynamics-and-veho-partner-to-bring-advanced-robotics-to-parcel-delivery",
+      "evidence": "Official",
+      "entities": [
+        "Spot"
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "source": "World Labs",
+      "title": "Atlas rapproche reconstruction et génération de scènes",
+      "tags": [
+        "world-models",
+        "multimodal"
+      ],
+      "score": 83,
+      "url": "https://worldlabs.ai/blog/atlas-paper",
+      "evidence": "Research note",
+      "entities": [
+        "Atlas"
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "source": "Anthropic",
+      "title": "Economic Index : observer les usages de Claude au travail",
+      "tags": [
+        "society",
+        "business"
+      ],
+      "score": 82,
+      "url": "https://www.anthropic.com/research/economic-index-data-release-december-2026",
+      "evidence": "Research note",
+      "entities": [
+        "Claude"
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "source": "AIE",
+      "title": "Énergie et IA : la planification électrique réunit industrie et pouvoirs publics",
+      "tags": [
+        "energy",
+        "infrastructure"
+      ],
+      "score": 75,
+      "url": "https://www.iea.org/news/iea-convenes-government-and-industry-leaders-to-address-key-issues-in-fast-moving-field-of-energy-and-ai",
+      "evidence": "Official",
+      "entities": []
     }
   ],
   "urls": [
@@ -545,7 +717,11 @@
     "https://www.anthropic.com/research/migrating-api-to-rust",
     "https://github.com/vllm-project/vllm/releases/tag/v0.35.0",
     "https://metr.org/five-basic-questions-about-reward-hacking.pdf",
-    "https://arcprize.org/blog/arc-prize-2026-results-analysis"
+    "https://arcprize.org/blog/arc-prize-2026-results-analysis",
+    "https://bostondynamics.com/news/boston-dynamics-and-veho-partner-to-bring-advanced-robotics-to-parcel-delivery",
+    "https://worldlabs.ai/blog/atlas-paper",
+    "https://www.anthropic.com/research/economic-index-data-release-december-2026",
+    "https://www.iea.org/news/iea-convenes-government-and-industry-leaders-to-address-key-issues-in-fast-moving-field-of-energy-and-ai"
   ],
   "last_success": null
 }

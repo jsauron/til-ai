@@ -1,0 +1,1371 @@
+{
+  "nodes": {
+    "https://arxiv.org/abs/2612.30020": {
+      "kind": "publication",
+      "label": "KNIT — récupérer le passage manquant en RAG"
+    },
+    "source:arXiv cs.CL": {
+      "kind": "source",
+      "label": "arXiv cs.CL"
+    },
+    "topic:rag": {
+      "kind": "topic",
+      "label": "rag"
+    },
+    "topic:evals": {
+      "kind": "topic",
+      "label": "evals"
+    },
+    "entity:KNIT": {
+      "kind": "entity",
+      "label": "KNIT"
+    },
+    "https://arxiv.org/abs/2612.30293": {
+      "kind": "publication",
+      "label": "AICC Bench — mesurer le délai avant la bonne réponse"
+    },
+    "topic:multimodal": {
+      "kind": "topic",
+      "label": "multimodal"
+    },
+    "entity:AICC Bench": {
+      "kind": "entity",
+      "label": "AICC Bench"
+    },
+    "benchmark:AICC Bench": {
+      "kind": "benchmark",
+      "label": "AICC Bench"
+    },
+    "https://arxiv.org/abs/2612.30344": {
+      "kind": "publication",
+      "label": "Agents — localiser la faute quand elle change de position"
+    },
+    "topic:agents": {
+      "kind": "topic",
+      "label": "agents"
+    },
+    "https://arxiv.org/abs/2612.30423": {
+      "kind": "publication",
+      "label": "Recherche agentique — quand explorer plusieurs pistes ?"
+    },
+    "topic:inference": {
+      "kind": "topic",
+      "label": "inference"
+    },
+    "https://arxiv.org/abs/2612.29724": {
+      "kind": "publication",
+      "label": "MCP — aiguiller les requêtes multilingues avec un graphe"
+    },
+    "https://openai.com/index/voyager": {
+      "kind": "publication",
+      "label": "Voyager ouvre un accès sélectif aux modèles internes"
+    },
+    "source:OpenAI": {
+      "kind": "source",
+      "label": "OpenAI"
+    },
+    "topic:llms": {
+      "kind": "topic",
+      "label": "llms"
+    },
+    "topic:ai-product": {
+      "kind": "topic",
+      "label": "ai-product"
+    },
+    "entity:Voyager": {
+      "kind": "entity",
+      "label": "Voyager"
+    },
+    "https://www.reuters.com/business/retail-consumer/how-new-us-bill-aims-limit-chip-access-chinas-ai-giants-2026-12-21/": {
+      "kind": "publication",
+      "label": "Puces IA et Chine — une proposition américaine à surveiller"
+    },
+    "source:Reuters": {
+      "kind": "source",
+      "label": "Reuters"
+    },
+    "topic:governance": {
+      "kind": "topic",
+      "label": "governance"
+    },
+    "https://openai.com/index/gpt-ada-physics": {
+      "kind": "publication",
+      "label": "GPT-Ada et la simulation physique"
+    },
+    "topic:research": {
+      "kind": "topic",
+      "label": "research"
+    },
+    "entity:GPT-Ada": {
+      "kind": "entity",
+      "label": "GPT-Ada"
+    },
+    "https://www.anthropic.com/news/updating-claudes-constitution": {
+      "kind": "publication",
+      "label": "Claude change de constitution"
+    },
+    "source:Anthropic": {
+      "kind": "source",
+      "label": "Anthropic"
+    },
+    "topic:security": {
+      "kind": "topic",
+      "label": "security"
+    },
+    "entity:Claude": {
+      "kind": "entity",
+      "label": "Claude"
+    },
+    "https://metr.org/five-basic-questions-about-reward-hacking.pdf": {
+      "kind": "publication",
+      "label": "Quand un agent obtient les points sans respecter la consigne"
+    },
+    "source:METR": {
+      "kind": "source",
+      "label": "METR"
+    },
+    "topic:agi": {
+      "kind": "topic",
+      "label": "agi"
+    },
+    "author:Tim Hua": {
+      "kind": "author",
+      "label": "Tim Hua"
+    },
+    "https://www.anthropic.com/news/expanding-safeguards-ai-research": {
+      "kind": "publication",
+      "label": "Des garde-fous sur la recherche automatisée en IA"
+    },
+    "https://openai.com/index/human-oversight-of-ai-research": {
+      "kind": "publication",
+      "label": "Superviser les décisions expérimentales de Codex"
+    },
+    "entity:Codex": {
+      "kind": "entity",
+      "label": "Codex"
+    },
+    "https://openai.com/index/introducing-gpt-live-1-2": {
+      "kind": "publication",
+      "label": "GPT-Live-1.2 ajoute la vidéo en duplex intégral"
+    },
+    "entity:GPT-Live-1.2": {
+      "kind": "entity",
+      "label": "GPT-Live-1.2"
+    },
+    "https://openai.com/business/customer-stories/qodo": {
+      "kind": "publication",
+      "label": "Qodo et le coût de la revue de code"
+    },
+    "topic:ai-coding": {
+      "kind": "topic",
+      "label": "ai-coding"
+    },
+    "https://openai.com/index/faster-inference-with-etched": {
+      "kind": "publication",
+      "label": "Etched et l’optimisation de noyaux d’inférence"
+    },
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/": {
+      "kind": "publication",
+      "label": "Gemini Helium vise les traitements à fort volume"
+    },
+    "source:Google": {
+      "kind": "source",
+      "label": "Google"
+    },
+    "entity:Gemini Helium": {
+      "kind": "entity",
+      "label": "Gemini Helium"
+    },
+    "https://arxiv.org/abs/2612.29898": {
+      "kind": "publication",
+      "label": "Fair-LoRA évalue les écarts entre sous-groupes"
+    },
+    "source:arXiv": {
+      "kind": "source",
+      "label": "arXiv"
+    },
+    "topic:fine-tuning": {
+      "kind": "topic",
+      "label": "fine-tuning"
+    },
+    "entity:Fair-LoRA": {
+      "kind": "entity",
+      "label": "Fair-LoRA"
+    },
+    "https://mistral.ai/news/mistral-5/": {
+      "kind": "publication",
+      "label": "Mistral 5 Nano et Flash, deux modèles ouverts"
+    },
+    "source:Mistral": {
+      "kind": "source",
+      "label": "Mistral"
+    },
+    "topic:open-weights": {
+      "kind": "topic",
+      "label": "open-weights"
+    },
+    "entity:Mistral 5": {
+      "kind": "entity",
+      "label": "Mistral 5"
+    },
+    "https://www.anthropic.com/conjectures": {
+      "kind": "publication",
+      "label": "Claude Conjectures ouvre un catalogue d’hypothèses scientifiques"
+    },
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/": {
+      "kind": "publication",
+      "label": "Gemini Live 1 et Live Duplex 1"
+    },
+    "entity:Gemini Live": {
+      "kind": "entity",
+      "label": "Gemini Live"
+    },
+    "https://www.ftc.gov/legal-library/browse/cases-proceedings/2423011-google-gemini": {
+      "kind": "publication",
+      "label": "Gemini et les contrôles parentaux : accord annoncé aux États-Unis"
+    },
+    "source:FTC": {
+      "kind": "source",
+      "label": "FTC"
+    },
+    "entity:Gemini": {
+      "kind": "entity",
+      "label": "Gemini"
+    },
+    "related:https://blog.google/products-and-platforms/products/education/ai-products-controls/": {
+      "kind": "related",
+      "label": "https://blog.google/products-and-platforms/products/education/ai-products-controls/"
+    },
+    "https://www.reuters.com/business/retail-consumer/stmicroelectronics-strikes-multibillion-dollar-amazon-deal-ai-data-centre-laser-2026-12-16/": {
+      "kind": "publication",
+      "label": "STMicroelectronics approvisionnera Amazon en composants optiques"
+    },
+    "topic:infrastructure": {
+      "kind": "topic",
+      "label": "infrastructure"
+    },
+    "topic:business": {
+      "kind": "topic",
+      "label": "business"
+    },
+    "https://bostondynamics.com/news/boston-dynamics-and-veho-partner-to-bring-advanced-robotics-to-parcel-delivery": {
+      "kind": "publication",
+      "label": "Spot et Veho visent les derniers mètres de la livraison"
+    },
+    "source:Boston Dynamics": {
+      "kind": "source",
+      "label": "Boston Dynamics"
+    },
+    "topic:robotics": {
+      "kind": "topic",
+      "label": "robotics"
+    },
+    "entity:Spot": {
+      "kind": "entity",
+      "label": "Spot"
+    },
+    "https://www.anthropic.com/research/economic-index-data-release-december-2026": {
+      "kind": "publication",
+      "label": "Economic Index : observer les usages de Claude au travail"
+    },
+    "topic:society": {
+      "kind": "topic",
+      "label": "society"
+    },
+    "https://api-docs.deepseek.com/updates/": {
+      "kind": "publication",
+      "label": "DeepSeek V4.1 Flash change de version"
+    },
+    "source:DeepSeek": {
+      "kind": "source",
+      "label": "DeepSeek"
+    },
+    "entity:DeepSeek V4.1 Flash": {
+      "kind": "entity",
+      "label": "DeepSeek V4.1 Flash"
+    },
+    "https://openai.com/index/introducing-gpt-6-3-astra": {
+      "kind": "publication",
+      "label": "Lancement de GPT-6.3 Astra"
+    },
+    "entity:GPT-6.3 Astra": {
+      "kind": "entity",
+      "label": "GPT-6.3 Astra"
+    },
+    "https://media.x.ai/v1/website/public-summary-of-training-content-for-grok-1.6t-aeab7182.pdf#page=1": {
+      "kind": "publication",
+      "label": "Grok 1.6T documente son corpus d’entraînement"
+    },
+    "source:xAI": {
+      "kind": "source",
+      "label": "xAI"
+    },
+    "entity:Grok 1.6T": {
+      "kind": "entity",
+      "label": "Grok 1.6T"
+    },
+    "https://cnil.fr/fr/decisions-automatisees-quelles-regles": {
+      "kind": "publication",
+      "label": "Décisions automatisées : comment qualifier un parcours réel ?"
+    },
+    "source:CNIL": {
+      "kind": "source",
+      "label": "CNIL"
+    },
+    "https://www.anthropic.com/news/risk-report-updates": {
+      "kind": "publication",
+      "label": "Mise à jour des évaluations de risque en R&D"
+    },
+    "https://www.iea.org/news/iea-convenes-government-and-industry-leaders-to-address-key-issues-in-fast-moving-field-of-energy-and-ai": {
+      "kind": "publication",
+      "label": "Énergie et IA : la planification électrique réunit industrie et pouvoirs publics"
+    },
+    "source:AIE": {
+      "kind": "source",
+      "label": "AIE"
+    },
+    "topic:energy": {
+      "kind": "topic",
+      "label": "energy"
+    },
+    "https://qwen.ai/blog?id=qwen-svg": {
+      "kind": "publication",
+      "label": "Qwen-SVG unifie image, langage et audio par le code"
+    },
+    "source:Qwen": {
+      "kind": "source",
+      "label": "Qwen"
+    },
+    "entity:Qwen-SVG": {
+      "kind": "entity",
+      "label": "Qwen-SVG"
+    },
+    "https://research.meta.ai/blog/muse-ember-1-1": {
+      "kind": "publication",
+      "label": "Muse Ember 1.1 cible le coût des longs contextes"
+    },
+    "source:Meta": {
+      "kind": "source",
+      "label": "Meta"
+    },
+    "entity:Muse Ember 1.1": {
+      "kind": "entity",
+      "label": "Muse Ember 1.1"
+    },
+    "https://github.com/vllm-project/vllm/releases/tag/v0.35.0": {
+      "kind": "publication",
+      "label": "vLLM 0.35.0 et la maintenance du serveur d’inférence"
+    },
+    "source:vLLM": {
+      "kind": "source",
+      "label": "vLLM"
+    },
+    "topic:llm-ops": {
+      "kind": "topic",
+      "label": "llm-ops"
+    },
+    "https://worldlabs.ai/blog/atlas-paper": {
+      "kind": "publication",
+      "label": "Atlas rapproche reconstruction et génération de scènes"
+    },
+    "source:World Labs": {
+      "kind": "source",
+      "label": "World Labs"
+    },
+    "topic:world-models": {
+      "kind": "topic",
+      "label": "world-models"
+    },
+    "entity:Atlas": {
+      "kind": "entity",
+      "label": "Atlas"
+    },
+    "https://cursor.com/changelog": {
+      "kind": "publication",
+      "label": "Plusieurs développeurs peuvent guider le même agent"
+    },
+    "source:Cursor": {
+      "kind": "source",
+      "label": "Cursor"
+    },
+    "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier": {
+      "kind": "publication",
+      "label": "Quels indicateurs pour suivre les modèles de pointe ?"
+    },
+    "https://arcprize.org/blog/arc-prize-2026-results-analysis": {
+      "kind": "publication",
+      "label": "ARC-AGI-3 et la mémoire entre deux actions"
+    },
+    "source:ARC Prize": {
+      "kind": "source",
+      "label": "ARC Prize"
+    },
+    "entity:ARC-AGI-3": {
+      "kind": "entity",
+      "label": "ARC-AGI-3"
+    },
+    "benchmark:ARC-AGI-3": {
+      "kind": "benchmark",
+      "label": "ARC-AGI-3"
+    },
+    "https://openai.com/index/how-we-measure-alignment": {
+      "kind": "publication",
+      "label": "Mesurer l’alignement à plusieurs étapes"
+    },
+    "https://mistral.ai/news/mistral-crash-dynamics/": {
+      "kind": "publication",
+      "label": "Crash Dynamics applique les modèles de fondation à la physique"
+    },
+    "https://mistral.ai/news/content-authenticity/": {
+      "kind": "publication",
+      "label": "Authenticité des contenus générés"
+    },
+    "https://aws.amazon.com/blogs/aws/aws-helps-agents-do-more-with-your-data/": {
+      "kind": "publication",
+      "label": "AWS Context et les données métier des agents"
+    },
+    "source:AWS": {
+      "kind": "source",
+      "label": "AWS"
+    },
+    "https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply": {
+      "kind": "publication",
+      "label": "UE : entrée en application d’une interdiction ciblée sur les images intimes"
+    },
+    "source:Commission européenne": {
+      "kind": "source",
+      "label": "Commission européenne"
+    },
+    "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/": {
+      "kind": "publication",
+      "label": "Voxtral Transcribe 3 et la diarisation"
+    },
+    "entity:Voxtral Transcribe 3": {
+      "kind": "entity",
+      "label": "Voxtral Transcribe 3"
+    },
+    "https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents/": {
+      "kind": "publication",
+      "label": "Bedrock et Trainium au service des agents"
+    },
+    "https://www.linuxfoundation.org/press/overture-maps-foundation-brings-planetary-scale-trusted-geospatial-data-to-new-nvidia-geonemo-agentic-ai-toolkit": {
+      "kind": "publication",
+      "label": "Données cartographiques ouvertes pour GeoNeMo"
+    },
+    "source:Linux Foundation": {
+      "kind": "source",
+      "label": "Linux Foundation"
+    },
+    "topic:open-data": {
+      "kind": "topic",
+      "label": "open-data"
+    },
+    "https://aws.amazon.com/blogs/aws/aws-builds-new-paths-from-idea-to-app-for-developers/": {
+      "kind": "publication",
+      "label": "Kiro Crew et Amplify pour le développement en équipe"
+    },
+    "https://www.anthropic.com/research/migrating-api-to-rust": {
+      "kind": "publication",
+      "label": "Migration de l’API Messages vers Rust"
+    },
+    "https://aws.amazon.com/about-aws/whats-new/2026/11/gpt-daybreak-red-runtime-govcloud/": {
+      "kind": "publication",
+      "label": "Bedrock Runtime étend son offre dans AWS GovCloud"
+    },
+    "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/": {
+      "kind": "publication",
+      "label": "Agents de recherche et vérification formelle"
+    },
+    "source:Google DeepMind": {
+      "kind": "source",
+      "label": "Google DeepMind"
+    }
+  },
+  "edges": [
+    [
+      "https://arxiv.org/abs/2612.30020",
+      "source",
+      "source:arXiv cs.CL"
+    ],
+    [
+      "https://arxiv.org/abs/2612.30020",
+      "topic",
+      "topic:rag"
+    ],
+    [
+      "https://arxiv.org/abs/2612.30020",
+      "topic",
+      "topic:evals"
+    ],
+    [
+      "https://arxiv.org/abs/2612.30020",
+      "entity",
+      "entity:KNIT"
+    ],
+    [
+      "https://arxiv.org/abs/2612.30293",
+      "source",
+      "source:arXiv cs.CL"
+    ],
+    [
+      "https://arxiv.org/abs/2612.30293",
+      "topic",
+      "topic:evals"
+    ],
+    [
+      "https://arxiv.org/abs/2612.30293",
+      "topic",
+      "topic:multimodal"
+    ],
+    [
+      "https://arxiv.org/abs/2612.30293",
+      "entity",
+      "entity:AICC Bench"
+    ],
+    [
+      "https://arxiv.org/abs/2612.30293",
+      "benchmark",
+      "benchmark:AICC Bench"
+    ],
+    [
+      "https://arxiv.org/abs/2612.30344",
+      "source",
+      "source:arXiv cs.CL"
+    ],
+    [
+      "https://arxiv.org/abs/2612.30344",
+      "topic",
+      "topic:agents"
+    ],
+    [
+      "https://arxiv.org/abs/2612.30344",
+      "topic",
+      "topic:evals"
+    ],
+    [
+      "https://arxiv.org/abs/2612.30423",
+      "source",
+      "source:arXiv cs.CL"
+    ],
+    [
+      "https://arxiv.org/abs/2612.30423",
+      "topic",
+      "topic:agents"
+    ],
+    [
+      "https://arxiv.org/abs/2612.30423",
+      "topic",
+      "topic:inference"
+    ],
+    [
+      "https://arxiv.org/abs/2612.29724",
+      "source",
+      "source:arXiv cs.CL"
+    ],
+    [
+      "https://arxiv.org/abs/2612.29724",
+      "topic",
+      "topic:agents"
+    ],
+    [
+      "https://arxiv.org/abs/2612.29724",
+      "topic",
+      "topic:rag"
+    ],
+    [
+      "https://openai.com/index/voyager",
+      "source",
+      "source:OpenAI"
+    ],
+    [
+      "https://openai.com/index/voyager",
+      "topic",
+      "topic:llms"
+    ],
+    [
+      "https://openai.com/index/voyager",
+      "topic",
+      "topic:ai-product"
+    ],
+    [
+      "https://openai.com/index/voyager",
+      "entity",
+      "entity:Voyager"
+    ],
+    [
+      "https://www.reuters.com/business/retail-consumer/how-new-us-bill-aims-limit-chip-access-chinas-ai-giants-2026-12-21/",
+      "source",
+      "source:Reuters"
+    ],
+    [
+      "https://www.reuters.com/business/retail-consumer/how-new-us-bill-aims-limit-chip-access-chinas-ai-giants-2026-12-21/",
+      "topic",
+      "topic:inference"
+    ],
+    [
+      "https://www.reuters.com/business/retail-consumer/how-new-us-bill-aims-limit-chip-access-chinas-ai-giants-2026-12-21/",
+      "topic",
+      "topic:governance"
+    ],
+    [
+      "https://openai.com/index/gpt-ada-physics",
+      "source",
+      "source:OpenAI"
+    ],
+    [
+      "https://openai.com/index/gpt-ada-physics",
+      "topic",
+      "topic:llms"
+    ],
+    [
+      "https://openai.com/index/gpt-ada-physics",
+      "topic",
+      "topic:research"
+    ],
+    [
+      "https://openai.com/index/gpt-ada-physics",
+      "entity",
+      "entity:GPT-Ada"
+    ],
+    [
+      "https://www.anthropic.com/news/updating-claudes-constitution",
+      "source",
+      "source:Anthropic"
+    ],
+    [
+      "https://www.anthropic.com/news/updating-claudes-constitution",
+      "topic",
+      "topic:governance"
+    ],
+    [
+      "https://www.anthropic.com/news/updating-claudes-constitution",
+      "topic",
+      "topic:security"
+    ],
+    [
+      "https://www.anthropic.com/news/updating-claudes-constitution",
+      "entity",
+      "entity:Claude"
+    ],
+    [
+      "https://metr.org/five-basic-questions-about-reward-hacking.pdf",
+      "source",
+      "source:METR"
+    ],
+    [
+      "https://metr.org/five-basic-questions-about-reward-hacking.pdf",
+      "topic",
+      "topic:agi"
+    ],
+    [
+      "https://metr.org/five-basic-questions-about-reward-hacking.pdf",
+      "topic",
+      "topic:evals"
+    ],
+    [
+      "https://metr.org/five-basic-questions-about-reward-hacking.pdf",
+      "topic",
+      "topic:agents"
+    ],
+    [
+      "https://metr.org/five-basic-questions-about-reward-hacking.pdf",
+      "author",
+      "author:Tim Hua"
+    ],
+    [
+      "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "source",
+      "source:Anthropic"
+    ],
+    [
+      "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "topic",
+      "topic:security"
+    ],
+    [
+      "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "topic",
+      "topic:agents"
+    ],
+    [
+      "https://openai.com/index/human-oversight-of-ai-research",
+      "source",
+      "source:OpenAI"
+    ],
+    [
+      "https://openai.com/index/human-oversight-of-ai-research",
+      "topic",
+      "topic:agents"
+    ],
+    [
+      "https://openai.com/index/human-oversight-of-ai-research",
+      "topic",
+      "topic:evals"
+    ],
+    [
+      "https://openai.com/index/human-oversight-of-ai-research",
+      "topic",
+      "topic:agi"
+    ],
+    [
+      "https://openai.com/index/human-oversight-of-ai-research",
+      "entity",
+      "entity:Codex"
+    ],
+    [
+      "https://openai.com/index/introducing-gpt-live-1-2",
+      "source",
+      "source:OpenAI"
+    ],
+    [
+      "https://openai.com/index/introducing-gpt-live-1-2",
+      "topic",
+      "topic:multimodal"
+    ],
+    [
+      "https://openai.com/index/introducing-gpt-live-1-2",
+      "entity",
+      "entity:GPT-Live-1.2"
+    ],
+    [
+      "https://openai.com/business/customer-stories/qodo",
+      "source",
+      "source:OpenAI"
+    ],
+    [
+      "https://openai.com/business/customer-stories/qodo",
+      "topic",
+      "topic:ai-coding"
+    ],
+    [
+      "https://openai.com/business/customer-stories/qodo",
+      "topic",
+      "topic:evals"
+    ],
+    [
+      "https://openai.com/index/faster-inference-with-etched",
+      "source",
+      "source:OpenAI"
+    ],
+    [
+      "https://openai.com/index/faster-inference-with-etched",
+      "topic",
+      "topic:inference"
+    ],
+    [
+      "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "source",
+      "source:Google"
+    ],
+    [
+      "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "topic",
+      "topic:inference"
+    ],
+    [
+      "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "topic",
+      "topic:llms"
+    ],
+    [
+      "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "entity",
+      "entity:Gemini Helium"
+    ],
+    [
+      "https://arxiv.org/abs/2612.29898",
+      "source",
+      "source:arXiv"
+    ],
+    [
+      "https://arxiv.org/abs/2612.29898",
+      "topic",
+      "topic:fine-tuning"
+    ],
+    [
+      "https://arxiv.org/abs/2612.29898",
+      "topic",
+      "topic:multimodal"
+    ],
+    [
+      "https://arxiv.org/abs/2612.29898",
+      "topic",
+      "topic:evals"
+    ],
+    [
+      "https://arxiv.org/abs/2612.29898",
+      "entity",
+      "entity:Fair-LoRA"
+    ],
+    [
+      "https://mistral.ai/news/mistral-5/",
+      "source",
+      "source:Mistral"
+    ],
+    [
+      "https://mistral.ai/news/mistral-5/",
+      "topic",
+      "topic:llms"
+    ],
+    [
+      "https://mistral.ai/news/mistral-5/",
+      "topic",
+      "topic:inference"
+    ],
+    [
+      "https://mistral.ai/news/mistral-5/",
+      "topic",
+      "topic:open-weights"
+    ],
+    [
+      "https://mistral.ai/news/mistral-5/",
+      "entity",
+      "entity:Mistral 5"
+    ],
+    [
+      "https://www.anthropic.com/conjectures",
+      "source",
+      "source:Anthropic"
+    ],
+    [
+      "https://www.anthropic.com/conjectures",
+      "topic",
+      "topic:research"
+    ],
+    [
+      "https://www.anthropic.com/conjectures",
+      "topic",
+      "topic:evals"
+    ],
+    [
+      "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+      "source",
+      "source:Google"
+    ],
+    [
+      "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+      "topic",
+      "topic:multimodal"
+    ],
+    [
+      "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+      "entity",
+      "entity:Gemini Live"
+    ],
+    [
+      "https://www.ftc.gov/legal-library/browse/cases-proceedings/2423011-google-gemini",
+      "source",
+      "source:FTC"
+    ],
+    [
+      "https://www.ftc.gov/legal-library/browse/cases-proceedings/2423011-google-gemini",
+      "topic",
+      "topic:governance"
+    ],
+    [
+      "https://www.ftc.gov/legal-library/browse/cases-proceedings/2423011-google-gemini",
+      "topic",
+      "topic:ai-product"
+    ],
+    [
+      "https://www.ftc.gov/legal-library/browse/cases-proceedings/2423011-google-gemini",
+      "entity",
+      "entity:Gemini"
+    ],
+    [
+      "https://www.ftc.gov/legal-library/browse/cases-proceedings/2423011-google-gemini",
+      "related",
+      "related:https://blog.google/products-and-platforms/products/education/ai-products-controls/"
+    ],
+    [
+      "https://www.reuters.com/business/retail-consumer/stmicroelectronics-strikes-multibillion-dollar-amazon-deal-ai-data-centre-laser-2026-12-16/",
+      "source",
+      "source:Reuters"
+    ],
+    [
+      "https://www.reuters.com/business/retail-consumer/stmicroelectronics-strikes-multibillion-dollar-amazon-deal-ai-data-centre-laser-2026-12-16/",
+      "topic",
+      "topic:infrastructure"
+    ],
+    [
+      "https://www.reuters.com/business/retail-consumer/stmicroelectronics-strikes-multibillion-dollar-amazon-deal-ai-data-centre-laser-2026-12-16/",
+      "topic",
+      "topic:business"
+    ],
+    [
+      "https://bostondynamics.com/news/boston-dynamics-and-veho-partner-to-bring-advanced-robotics-to-parcel-delivery",
+      "source",
+      "source:Boston Dynamics"
+    ],
+    [
+      "https://bostondynamics.com/news/boston-dynamics-and-veho-partner-to-bring-advanced-robotics-to-parcel-delivery",
+      "topic",
+      "topic:robotics"
+    ],
+    [
+      "https://bostondynamics.com/news/boston-dynamics-and-veho-partner-to-bring-advanced-robotics-to-parcel-delivery",
+      "topic",
+      "topic:agents"
+    ],
+    [
+      "https://bostondynamics.com/news/boston-dynamics-and-veho-partner-to-bring-advanced-robotics-to-parcel-delivery",
+      "entity",
+      "entity:Spot"
+    ],
+    [
+      "https://www.anthropic.com/research/economic-index-data-release-december-2026",
+      "source",
+      "source:Anthropic"
+    ],
+    [
+      "https://www.anthropic.com/research/economic-index-data-release-december-2026",
+      "topic",
+      "topic:society"
+    ],
+    [
+      "https://www.anthropic.com/research/economic-index-data-release-december-2026",
+      "topic",
+      "topic:business"
+    ],
+    [
+      "https://www.anthropic.com/research/economic-index-data-release-december-2026",
+      "entity",
+      "entity:Claude"
+    ],
+    [
+      "https://api-docs.deepseek.com/updates/",
+      "source",
+      "source:DeepSeek"
+    ],
+    [
+      "https://api-docs.deepseek.com/updates/",
+      "topic",
+      "topic:inference"
+    ],
+    [
+      "https://api-docs.deepseek.com/updates/",
+      "topic",
+      "topic:llms"
+    ],
+    [
+      "https://api-docs.deepseek.com/updates/",
+      "entity",
+      "entity:DeepSeek V4.1 Flash"
+    ],
+    [
+      "https://openai.com/index/introducing-gpt-6-3-astra",
+      "source",
+      "source:OpenAI"
+    ],
+    [
+      "https://openai.com/index/introducing-gpt-6-3-astra",
+      "topic",
+      "topic:llms"
+    ],
+    [
+      "https://openai.com/index/introducing-gpt-6-3-astra",
+      "entity",
+      "entity:GPT-6.3 Astra"
+    ],
+    [
+      "https://media.x.ai/v1/website/public-summary-of-training-content-for-grok-1.6t-aeab7182.pdf#page=1",
+      "source",
+      "source:xAI"
+    ],
+    [
+      "https://media.x.ai/v1/website/public-summary-of-training-content-for-grok-1.6t-aeab7182.pdf#page=1",
+      "topic",
+      "topic:governance"
+    ],
+    [
+      "https://media.x.ai/v1/website/public-summary-of-training-content-for-grok-1.6t-aeab7182.pdf#page=1",
+      "topic",
+      "topic:llms"
+    ],
+    [
+      "https://media.x.ai/v1/website/public-summary-of-training-content-for-grok-1.6t-aeab7182.pdf#page=1",
+      "entity",
+      "entity:Grok 1.6T"
+    ],
+    [
+      "https://cnil.fr/fr/decisions-automatisees-quelles-regles",
+      "source",
+      "source:CNIL"
+    ],
+    [
+      "https://cnil.fr/fr/decisions-automatisees-quelles-regles",
+      "topic",
+      "topic:governance"
+    ],
+    [
+      "https://cnil.fr/fr/decisions-automatisees-quelles-regles",
+      "topic",
+      "topic:ai-product"
+    ],
+    [
+      "https://www.anthropic.com/news/risk-report-updates",
+      "source",
+      "source:Anthropic"
+    ],
+    [
+      "https://www.anthropic.com/news/risk-report-updates",
+      "topic",
+      "topic:security"
+    ],
+    [
+      "https://www.anthropic.com/news/risk-report-updates",
+      "topic",
+      "topic:evals"
+    ],
+    [
+      "https://www.anthropic.com/news/risk-report-updates",
+      "topic",
+      "topic:agi"
+    ],
+    [
+      "https://www.iea.org/news/iea-convenes-government-and-industry-leaders-to-address-key-issues-in-fast-moving-field-of-energy-and-ai",
+      "source",
+      "source:AIE"
+    ],
+    [
+      "https://www.iea.org/news/iea-convenes-government-and-industry-leaders-to-address-key-issues-in-fast-moving-field-of-energy-and-ai",
+      "topic",
+      "topic:energy"
+    ],
+    [
+      "https://www.iea.org/news/iea-convenes-government-and-industry-leaders-to-address-key-issues-in-fast-moving-field-of-energy-and-ai",
+      "topic",
+      "topic:infrastructure"
+    ],
+    [
+      "https://qwen.ai/blog?id=qwen-svg",
+      "source",
+      "source:Qwen"
+    ],
+    [
+      "https://qwen.ai/blog?id=qwen-svg",
+      "topic",
+      "topic:multimodal"
+    ],
+    [
+      "https://qwen.ai/blog?id=qwen-svg",
+      "topic",
+      "topic:research"
+    ],
+    [
+      "https://qwen.ai/blog?id=qwen-svg",
+      "entity",
+      "entity:Qwen-SVG"
+    ],
+    [
+      "https://research.meta.ai/blog/muse-ember-1-1",
+      "source",
+      "source:Meta"
+    ],
+    [
+      "https://research.meta.ai/blog/muse-ember-1-1",
+      "topic",
+      "topic:inference"
+    ],
+    [
+      "https://research.meta.ai/blog/muse-ember-1-1",
+      "topic",
+      "topic:ai-coding"
+    ],
+    [
+      "https://research.meta.ai/blog/muse-ember-1-1",
+      "entity",
+      "entity:Muse Ember 1.1"
+    ],
+    [
+      "https://github.com/vllm-project/vllm/releases/tag/v0.35.0",
+      "source",
+      "source:vLLM"
+    ],
+    [
+      "https://github.com/vllm-project/vllm/releases/tag/v0.35.0",
+      "topic",
+      "topic:llm-ops"
+    ],
+    [
+      "https://github.com/vllm-project/vllm/releases/tag/v0.35.0",
+      "topic",
+      "topic:security"
+    ],
+    [
+      "https://worldlabs.ai/blog/atlas-paper",
+      "source",
+      "source:World Labs"
+    ],
+    [
+      "https://worldlabs.ai/blog/atlas-paper",
+      "topic",
+      "topic:world-models"
+    ],
+    [
+      "https://worldlabs.ai/blog/atlas-paper",
+      "topic",
+      "topic:multimodal"
+    ],
+    [
+      "https://worldlabs.ai/blog/atlas-paper",
+      "entity",
+      "entity:Atlas"
+    ],
+    [
+      "https://cursor.com/changelog",
+      "source",
+      "source:Cursor"
+    ],
+    [
+      "https://cursor.com/changelog",
+      "topic",
+      "topic:agents"
+    ],
+    [
+      "https://cursor.com/changelog",
+      "topic",
+      "topic:ai-coding"
+    ],
+    [
+      "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+      "source",
+      "source:Anthropic"
+    ],
+    [
+      "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+      "topic",
+      "topic:evals"
+    ],
+    [
+      "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+      "topic",
+      "topic:research"
+    ],
+    [
+      "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+      "topic",
+      "topic:agi"
+    ],
+    [
+      "https://arcprize.org/blog/arc-prize-2026-results-analysis",
+      "source",
+      "source:ARC Prize"
+    ],
+    [
+      "https://arcprize.org/blog/arc-prize-2026-results-analysis",
+      "topic",
+      "topic:agi"
+    ],
+    [
+      "https://arcprize.org/blog/arc-prize-2026-results-analysis",
+      "topic",
+      "topic:evals"
+    ],
+    [
+      "https://arcprize.org/blog/arc-prize-2026-results-analysis",
+      "topic",
+      "topic:agents"
+    ],
+    [
+      "https://arcprize.org/blog/arc-prize-2026-results-analysis",
+      "entity",
+      "entity:ARC-AGI-3"
+    ],
+    [
+      "https://arcprize.org/blog/arc-prize-2026-results-analysis",
+      "benchmark",
+      "benchmark:ARC-AGI-3"
+    ],
+    [
+      "https://openai.com/index/how-we-measure-alignment",
+      "source",
+      "source:OpenAI"
+    ],
+    [
+      "https://openai.com/index/how-we-measure-alignment",
+      "topic",
+      "topic:evals"
+    ],
+    [
+      "https://openai.com/index/how-we-measure-alignment",
+      "topic",
+      "topic:security"
+    ],
+    [
+      "https://mistral.ai/news/mistral-crash-dynamics/",
+      "source",
+      "source:Mistral"
+    ],
+    [
+      "https://mistral.ai/news/mistral-crash-dynamics/",
+      "topic",
+      "topic:research"
+    ],
+    [
+      "https://mistral.ai/news/mistral-crash-dynamics/",
+      "topic",
+      "topic:evals"
+    ],
+    [
+      "https://mistral.ai/news/content-authenticity/",
+      "source",
+      "source:Mistral"
+    ],
+    [
+      "https://mistral.ai/news/content-authenticity/",
+      "topic",
+      "topic:governance"
+    ],
+    [
+      "https://mistral.ai/news/content-authenticity/",
+      "topic",
+      "topic:security"
+    ],
+    [
+      "https://aws.amazon.com/blogs/aws/aws-helps-agents-do-more-with-your-data/",
+      "source",
+      "source:AWS"
+    ],
+    [
+      "https://aws.amazon.com/blogs/aws/aws-helps-agents-do-more-with-your-data/",
+      "topic",
+      "topic:agents"
+    ],
+    [
+      "https://aws.amazon.com/blogs/aws/aws-helps-agents-do-more-with-your-data/",
+      "topic",
+      "topic:rag"
+    ],
+    [
+      "https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply",
+      "source",
+      "source:Commission européenne"
+    ],
+    [
+      "https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply",
+      "topic",
+      "topic:governance"
+    ],
+    [
+      "https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply",
+      "topic",
+      "topic:security"
+    ],
+    [
+      "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/",
+      "source",
+      "source:Mistral"
+    ],
+    [
+      "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/",
+      "topic",
+      "topic:multimodal"
+    ],
+    [
+      "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/",
+      "topic",
+      "topic:evals"
+    ],
+    [
+      "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/",
+      "entity",
+      "entity:Voxtral Transcribe 3"
+    ],
+    [
+      "https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents/",
+      "source",
+      "source:AWS"
+    ],
+    [
+      "https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents/",
+      "topic",
+      "topic:agents"
+    ],
+    [
+      "https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents/",
+      "topic",
+      "topic:inference"
+    ],
+    [
+      "https://www.linuxfoundation.org/press/overture-maps-foundation-brings-planetary-scale-trusted-geospatial-data-to-new-nvidia-geonemo-agentic-ai-toolkit",
+      "source",
+      "source:Linux Foundation"
+    ],
+    [
+      "https://www.linuxfoundation.org/press/overture-maps-foundation-brings-planetary-scale-trusted-geospatial-data-to-new-nvidia-geonemo-agentic-ai-toolkit",
+      "topic",
+      "topic:agents"
+    ],
+    [
+      "https://www.linuxfoundation.org/press/overture-maps-foundation-brings-planetary-scale-trusted-geospatial-data-to-new-nvidia-geonemo-agentic-ai-toolkit",
+      "topic",
+      "topic:open-data"
+    ],
+    [
+      "https://aws.amazon.com/blogs/aws/aws-builds-new-paths-from-idea-to-app-for-developers/",
+      "source",
+      "source:AWS"
+    ],
+    [
+      "https://aws.amazon.com/blogs/aws/aws-builds-new-paths-from-idea-to-app-for-developers/",
+      "topic",
+      "topic:agents"
+    ],
+    [
+      "https://aws.amazon.com/blogs/aws/aws-builds-new-paths-from-idea-to-app-for-developers/",
+      "topic",
+      "topic:ai-coding"
+    ],
+    [
+      "https://www.anthropic.com/research/migrating-api-to-rust",
+      "source",
+      "source:Anthropic"
+    ],
+    [
+      "https://www.anthropic.com/research/migrating-api-to-rust",
+      "topic",
+      "topic:llm-ops"
+    ],
+    [
+      "https://www.anthropic.com/research/migrating-api-to-rust",
+      "topic",
+      "topic:inference"
+    ],
+    [
+      "https://aws.amazon.com/about-aws/whats-new/2026/11/gpt-daybreak-red-runtime-govcloud/",
+      "source",
+      "source:AWS"
+    ],
+    [
+      "https://aws.amazon.com/about-aws/whats-new/2026/11/gpt-daybreak-red-runtime-govcloud/",
+      "topic",
+      "topic:llm-ops"
+    ],
+    [
+      "https://aws.amazon.com/about-aws/whats-new/2026/11/gpt-daybreak-red-runtime-govcloud/",
+      "topic",
+      "topic:governance"
+    ],
+    [
+      "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
+      "source",
+      "source:Google DeepMind"
+    ],
+    [
+      "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
+      "topic",
+      "topic:agents"
+    ],
+    [
+      "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
+      "topic",
+      "topic:research"
+    ],
+    [
+      "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
+      "topic",
+      "topic:evals"
+    ]
+  ]
+}

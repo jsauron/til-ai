@@ -1,0 +1,440 @@
+{
+  "checked": "2026-12-21",
+  "entries": [
+    {
+      "area": "Models",
+      "url": "https://openai.com/",
+      "status": "Page returned"
+    },
+    {
+      "area": "Models",
+      "url": "https://anthropic.com/",
+      "status": "Page returned"
+    },
+    {
+      "area": "Models",
+      "url": "https://deepmind.google/",
+      "status": "Page returned"
+    },
+    {
+      "area": "Models",
+      "url": "https://mistral.ai/",
+      "status": "Page returned"
+    },
+    {
+      "area": "Models",
+      "url": "https://huggingface.co/",
+      "status": "Page returned"
+    },
+    {
+      "area": "Models",
+      "url": "https://research.meta.ai/",
+      "status": "Page returned"
+    },
+    {
+      "area": "Models",
+      "url": "https://x.ai/",
+      "status": "Page returned"
+    },
+    {
+      "area": "Models",
+      "url": "https://qwen.ai/",
+      "status": "Recheck"
+    },
+    {
+      "area": "Models",
+      "url": "https://api-docs.deepseek.com/",
+      "status": "Page returned"
+    },
+    {
+      "area": "Models",
+      "url": "https://ai.google.dev/",
+      "status": "Page returned"
+    },
+    {
+      "area": "Models",
+      "url": "https://ai.meta.com/",
+      "status": "Page returned"
+    },
+    {
+      "area": "Models",
+      "url": "https://ai21.com/",
+      "status": "Page returned"
+    },
+    {
+      "area": "Models",
+      "url": "https://cohere.com/",
+      "status": "Page returned"
+    },
+    {
+      "area": "Research",
+      "url": "https://arxiv.org/",
+      "status": "Page returned"
+    },
+    {
+      "area": "Research",
+      "url": "https://openreview.net/",
+      "status": "Page returned"
+    },
+    {
+      "area": "Research",
+      "url": "https://neurips.cc/",
+      "status": "Page returned"
+    },
+    {
+      "area": "Research",
+      "url": "https://icml.cc/",
+      "status": "Page returned"
+    },
+    {
+      "area": "Research",
+      "url": "https://iclr.cc/",
+      "status": "Page returned"
+    },
+    {
+      "area": "Research",
+      "url": "https://aclanthology.org/",
+      "status": "Page returned"
+    },
+    {
+      "area": "Research",
+      "url": "https://nature.com/",
+      "status": "Page returned"
+    },
+    {
+      "area": "Research",
+      "url": "https://science.org/",
+      "status": "Page returned"
+    },
+    {
+      "area": "Research",
+      "url": "https://research.google/",
+      "status": "Page returned"
+    },
+    {
+      "area": "Research",
+      "url": "https://microsoft.com/en-us/research/",
+      "status": "Page returned"
+    },
+    {
+      "area": "Research",
+      "url": "https://ai.stanford.edu/",
+      "status": "Page returned"
+    },
+    {
+      "area": "Research",
+      "url": "https://bair.berkeley.edu/",
+      "status": "Page returned"
+    },
+    {
+      "area": "Evaluation",
+      "url": "https://metr.org/",
+      "status": "Page returned"
+    },
+    {
+      "area": "Evaluation",
+      "url": "https://arcprize.org/",
+      "status": "Page returned"
+    },
+    {
+      "area": "Evaluation",
+      "url": "https://epoch.ai/",
+      "status": "Page returned"
+    },
+    {
+      "area": "Evaluation",
+      "url": "https://artificialanalysis.ai/",
+      "status": "Page returned"
+    },
+    {
+      "area": "Evaluation",
+      "url": "https://crfm.stanford.edu/",
+      "status": "Page returned"
+    },
+    {
+      "area": "Evaluation",
+      "url": "https://apolloresearch.ai/",
+      "status": "Page returned"
+    },
+    {
+      "area": "Evaluation",
+      "url": "https://safe.ai/",
+      "status": "Page returned"
+    },
+    {
+      "area": "Evaluation",
+      "url": "https://alignmentforum.org/",
+      "status": "Page returned"
+    },
+    {
+      "area": "Engineering",
+      "url": "https://cursor.com/",
+      "status": "Page returned"
+    },
+    {
+      "area": "Engineering",
+      "url": "https://github.blog/",
+      "status": "Page returned"
+    },
+    {
+      "area": "Engineering",
+      "url": "https://docs.github.com/",
+      "status": "Page returned"
+    },
+    {
+      "area": "Engineering",
+      "url": "https://developers.openai.com/",
+      "status": "Page returned"
+    },
+    {
+      "area": "Engineering",
+      "url": "https://code.claude.com/",
+      "status": "Page returned"
+    },
+    {
+      "area": "Engineering",
+      "url": "https://simonwillison.net/",
+      "status": "Page returned"
+    },
+    {
+      "area": "Engineering",
+      "url": "https://huyenchip.com/",
+      "status": "Page returned"
+    },
+    {
+      "area": "Engineering",
+      "url": "https://lilianweng.github.io/",
+      "status": "Page returned"
+    },
+    {
+      "area": "Engineering",
+      "url": "https://sebastianraschka.com/",
+      "status": "Page returned"
+    },
+    {
+      "area": "Engineering",
+      "url": "https://modelcontextprotocol.io/",
+      "status": "Page returned"
+    },
+    {
+      "area": "Engineering",
+      "url": "https://langchain.com/",
+      "status": "Page returned"
+    },
+    {
+      "area": "Engineering",
+      "url": "https://llamaindex.ai/",
+      "status": "Page returned"
+    },
+    {
+      "area": "Engineering",
+      "url": "https://ollama.com/",
+      "status": "Page returned"
+    },
+    {
+      "area": "Engineering",
+      "url": "https://vllm.ai/",
+      "status": "Page returned"
+    },
+    {
+      "area": "Infrastructure",
+      "url": "https://aws.amazon.com/",
+      "status": "Page returned"
+    },
+    {
+      "area": "Infrastructure",
+      "url": "https://azure.microsoft.com/",
+      "status": "Page returned"
+    },
+    {
+      "area": "Infrastructure",
+      "url": "https://cloud.google.com/",
+      "status": "Page returned"
+    },
+    {
+      "area": "Infrastructure",
+      "url": "https://blogs.nvidia.com/",
+      "status": "Page returned"
+    },
+    {
+      "area": "Infrastructure",
+      "url": "https://amd.com/",
+      "status": "Page returned"
+    },
+    {
+      "area": "Infrastructure",
+      "url": "https://groq.com/",
+      "status": "Page returned"
+    },
+    {
+      "area": "Infrastructure",
+      "url": "https://cerebras.ai/",
+      "status": "Page returned"
+    },
+    {
+      "area": "Infrastructure",
+      "url": "https://pytorch.org/",
+      "status": "Page returned"
+    },
+    {
+      "area": "Infrastructure",
+      "url": "https://triton-lang.org/",
+      "status": "Recheck"
+    },
+    {
+      "area": "Infrastructure",
+      "url": "https://kubernetes.io/",
+      "status": "Page returned"
+    },
+    {
+      "area": "Governance",
+      "url": "https://cnil.fr/",
+      "status": "Page returned"
+    },
+    {
+      "area": "Governance",
+      "url": "https://ftc.gov/",
+      "status": "Page returned"
+    },
+    {
+      "area": "Governance",
+      "url": "https://digital-strategy.ec.europa.eu/",
+      "status": "Page returned"
+    },
+    {
+      "area": "Governance",
+      "url": "https://nist.gov/",
+      "status": "Page returned"
+    },
+    {
+      "area": "Governance",
+      "url": "https://oecd.ai/",
+      "status": "Page returned"
+    },
+    {
+      "area": "Governance",
+      "url": "https://edpb.europa.eu/",
+      "status": "Page returned"
+    },
+    {
+      "area": "Governance",
+      "url": "https://ico.org.uk/",
+      "status": "Recheck"
+    },
+    {
+      "area": "Governance",
+      "url": "https://aisi.gov.uk/",
+      "status": "Recheck"
+    },
+    {
+      "area": "Business",
+      "url": "https://reuters.com/",
+      "status": "Page returned"
+    },
+    {
+      "area": "Business",
+      "url": "https://ft.com/",
+      "status": "Page returned"
+    },
+    {
+      "area": "Business",
+      "url": "https://bloomberg.com/",
+      "status": "Page returned"
+    },
+    {
+      "area": "Business",
+      "url": "https://techcrunch.com/",
+      "status": "Page returned"
+    },
+    {
+      "area": "Business",
+      "url": "https://theverge.com/",
+      "status": "Page returned"
+    },
+    {
+      "area": "Business",
+      "url": "https://arstechnica.com/",
+      "status": "Page returned"
+    },
+    {
+      "area": "Business",
+      "url": "https://technologyreview.com/",
+      "status": "Recheck"
+    },
+    {
+      "area": "Robotics",
+      "url": "https://figure.ai/",
+      "status": "Page returned"
+    },
+    {
+      "area": "Robotics",
+      "url": "https://bostondynamics.com/",
+      "status": "Page returned"
+    },
+    {
+      "area": "Robotics",
+      "url": "https://physicalintelligence.company/",
+      "status": "Page returned"
+    },
+    {
+      "area": "Robotics",
+      "url": "https://worldlabs.ai/",
+      "status": "Page returned"
+    },
+    {
+      "area": "Robotics",
+      "url": "https://robotics.stanford.edu/",
+      "status": "Page returned"
+    },
+    {
+      "area": "Society",
+      "url": "https://hai.stanford.edu/",
+      "status": "Page returned"
+    },
+    {
+      "area": "Society",
+      "url": "https://unesco.org/",
+      "status": "Page returned"
+    },
+    {
+      "area": "Society",
+      "url": "https://ilo.org/",
+      "status": "Page returned"
+    },
+    {
+      "area": "Society",
+      "url": "https://pewresearch.org/",
+      "status": "Page returned"
+    },
+    {
+      "area": "Society",
+      "url": "https://iea.org/",
+      "status": "Page returned"
+    },
+    {
+      "area": "Society",
+      "url": "https://ourworldindata.org/",
+      "status": "Page returned"
+    },
+    {
+      "area": "Security",
+      "url": "https://owasp.org/",
+      "status": "Page returned"
+    },
+    {
+      "area": "Security",
+      "url": "https://cisa.gov/",
+      "status": "Recheck"
+    },
+    {
+      "area": "Security",
+      "url": "https://mitre.org/",
+      "status": "Page returned"
+    },
+    {
+      "area": "Security",
+      "url": "https://enisa.europa.eu/",
+      "status": "Recheck"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+# Coverage log
+
+Search counts cover logged domain targets only. Archive counts include all editions. Missing logs remain unknown.
+
+## 2026-12-21 · Supplementary search, 22 Nov–21 Dec 2026
+
+| Topic | Domains searched | Selected in search | Archived | Status |
+|---|---|---:|---:|---|
+| agents | — | 1 | 14 | No search log |
+| agi | arcprize.org, metr.org | 0 | 5 | Checked, none retained |
+| ai-architecture | — | 0 | 0 | No search log |
+| ai-coding | — | 0 | 4 | No search log |
+| ai-product | — | 0 | 3 | No search log |
+| business | — | 1 | 2 | No search log |
+| energy | iea.org | 1 | 1 | Selected |
+| evals | — | 0 | 15 | No search log |
+| fine-tuning | — | 0 | 1 | No search log |
+| fundamentals | — | 0 | 0 | No search log |
+| governance | — | 0 | 8 | No search log |
+| inference | — | 0 | 9 | No search log |
+| infrastructure | — | 1 | 2 | No search log |
+| llm-ops | — | 0 | 3 | No search log |
+| llms | — | 0 | 7 | No search log |
+| multimodal | — | 1 | 7 | No search log |
+| open-data | — | 0 | 1 | No search log |
+| open-weights | — | 0 | 1 | No search log |
+| rag | — | 0 | 3 | No search log |
+| research | — | 0 | 6 | No search log |
+| robotics | figure.ai, bostondynamics.com | 1 | 1 | Selected |
+| security | — | 0 | 7 | No search log |
+| society | anthropic.com, ilo.org, blog.google | 1 | 1 | Selected |
+| world-models | worldlabs.ai, deepmind.google | 1 | 1 | Selected |
+
+### Reviewed links
+
+- Selected · <https://bostondynamics.com/news/boston-dynamics-and-veho-partner-to-bring-advanced-robotics-to-parcel-delivery>
+- Selected · <https://worldlabs.ai/blog/atlas-paper>
+- Selected · <https://www.anthropic.com/research/economic-index-data-release-december-2026>
+- Selected · <https://www.iea.org/news/iea-convenes-government-and-industry-leaders-to-address-key-issues-in-fast-moving-field-of-energy-and-ai>
+- Related · <https://blog.google/products-and-platforms/products/education/ai-products-controls/>
+- Excluded · <https://arcprize.org/results/openai-gpt-6-3-astra>

@@ -1,0 +1,63 @@
+# Evidence ledger
+
+- **Official** · Provider or institutional announcement
+- **Reported** · Journalistic reporting
+- **Research note** · Research summary without verified peer review
+- **Case study** · Customer example
+- **Regulator** · Authority statement or guidance
+- **Preprint** · Manuscript with unconfirmed peer review
+- **Peer reviewed** · Verified proceedings or journal publication
+- **Replicated** · Independent replication linked in related evidence
+- **Opinion** · Forecast or interpretation
+
+| Date | Publication | Evidence | Topics |
+|---|---|---|
+| 2026-12-21 | [KNIT — récupérer le passage manquant en RAG](https://arxiv.org/abs/2612.30020) | Preprint | rag, evals |
+| 2026-12-21 | [AICC Bench — mesurer le délai avant la bonne réponse](https://arxiv.org/abs/2612.30293) | Preprint | evals, multimodal |
+| 2026-12-21 | [Agents — localiser la faute quand elle change de position](https://arxiv.org/abs/2612.30344) | Preprint | agents, evals |
+| 2026-12-21 | [Recherche agentique — quand explorer plusieurs pistes ?](https://arxiv.org/abs/2612.30423) | Preprint | agents, inference |
+| 2026-12-21 | [MCP — aiguiller les requêtes multilingues avec un graphe](https://arxiv.org/abs/2612.29724) | Preprint | agents, rag |
+| 2026-12-21 | [Voyager ouvre un accès sélectif aux modèles internes](https://openai.com/index/voyager) | Official | llms, ai-product |
+| 2026-12-21 | [Puces IA et Chine — une proposition américaine à surveiller](https://www.reuters.com/business/retail-consumer/how-new-us-bill-aims-limit-chip-access-chinas-ai-giants-2026-12-21/) | Reported | inference, governance |
+| 2026-12-21 | [GPT-Ada et la simulation physique](https://openai.com/index/gpt-ada-physics) | Official | llms, research |
+| 2026-12-21 | [Claude change de constitution](https://www.anthropic.com/news/updating-claudes-constitution) | Official | governance, security |
+| 2026-12-19 | [Quand un agent obtient les points sans respecter la consigne](https://metr.org/five-basic-questions-about-reward-hacking.pdf) | Research note | agi, evals, agents |
+| 2026-12-18 | [Des garde-fous sur la recherche automatisée en IA](https://www.anthropic.com/news/expanding-safeguards-ai-research) | Official | security, agents |
+| 2026-12-18 | [Superviser les décisions expérimentales de Codex](https://openai.com/index/human-oversight-of-ai-research) | Research note | agents, evals, agi |
+| 2026-12-18 | [GPT-Live-1.2 ajoute la vidéo en duplex intégral](https://openai.com/index/introducing-gpt-live-1-2) | Official | multimodal |
+| 2026-12-18 | [Qodo et le coût de la revue de code](https://openai.com/business/customer-stories/qodo) | Case study | ai-coding, evals |
+| 2026-12-18 | [Etched et l’optimisation de noyaux d’inférence](https://openai.com/index/faster-inference-with-etched) | Official | inference |
+| 2026-12-18 | [Gemini Helium vise les traitements à fort volume](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/) | Research note | inference, llms |
+| 2026-12-18 | [Fair-LoRA évalue les écarts entre sous-groupes](https://arxiv.org/abs/2612.29898) | Preprint | fine-tuning, multimodal, evals |
+| 2026-12-17 | [Mistral 5 Nano et Flash, deux modèles ouverts](https://mistral.ai/news/mistral-5/) | Official | llms, inference, open-weights |
+| 2026-12-17 | [Claude Conjectures ouvre un catalogue d’hypothèses scientifiques](https://www.anthropic.com/conjectures) | Official | research, evals |
+| 2026-12-16 | [Gemini Live 1 et Live Duplex 1](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/) | Research note | multimodal |
+| 2026-12-16 | [Gemini et les contrôles parentaux : accord annoncé aux États-Unis](https://www.ftc.gov/legal-library/browse/cases-proceedings/2423011-google-gemini) | Regulator | governance, ai-product |
+| 2026-12-16 | [STMicroelectronics approvisionnera Amazon en composants optiques](https://www.reuters.com/business/retail-consumer/stmicroelectronics-strikes-multibillion-dollar-amazon-deal-ai-data-centre-laser-2026-12-16/) | Reported | infrastructure, business |
+| 2026-12-15 | [Spot et Veho visent les derniers mètres de la livraison](https://bostondynamics.com/news/boston-dynamics-and-veho-partner-to-bring-advanced-robotics-to-parcel-delivery) | Official | robotics, agents |
+| 2026-12-15 | [Economic Index : observer les usages de Claude au travail](https://www.anthropic.com/research/economic-index-data-release-december-2026) | Research note | society, business |
+| 2026-12-14 | [DeepSeek V4.1 Flash change de version](https://api-docs.deepseek.com/updates/) | Official | inference, llms |
+| 2026-12-11 | [Lancement de GPT-6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra) | Official | llms |
+| 2026-12-11 | [Grok 1.6T documente son corpus d’entraînement](https://media.x.ai/v1/website/public-summary-of-training-content-for-grok-1.6t-aeab7182.pdf#page=1) | Official | governance, llms |
+| 2026-12-11 | [Décisions automatisées : comment qualifier un parcours réel ?](https://cnil.fr/fr/decisions-automatisees-quelles-regles) | Regulator | governance, ai-product |
+| 2026-12-10 | [Mise à jour des évaluations de risque en R&D](https://www.anthropic.com/news/risk-report-updates) | Official | security, evals, agi |
+| 2026-12-10 | [Énergie et IA : la planification électrique réunit industrie et pouvoirs publics](https://www.iea.org/news/iea-convenes-government-and-industry-leaders-to-address-key-issues-in-fast-moving-field-of-energy-and-ai) | Official | energy, infrastructure |
+| 2026-12-09 | [Qwen-SVG unifie image, langage et audio par le code](https://qwen.ai/blog?id=qwen-svg) | Official | multimodal, research |
+| 2026-12-08 | [Muse Ember 1.1 cible le coût des longs contextes](https://research.meta.ai/blog/muse-ember-1-1) | Official | inference, ai-coding |
+| 2026-12-08 | [vLLM 0.35.0 et la maintenance du serveur d’inférence](https://github.com/vllm-project/vllm/releases/tag/v0.35.0) | Official | llm-ops, security |
+| 2026-12-08 | [Atlas rapproche reconstruction et génération de scènes](https://worldlabs.ai/blog/atlas-paper) | Research note | world-models, multimodal |
+| 2026-12-07 | [Plusieurs développeurs peuvent guider le même agent](https://cursor.com/changelog) | Official | agents, ai-coding |
+| 2026-12-04 | [Quels indicateurs pour suivre les modèles de pointe ?](https://www.anthropic.com/research/measuring-capabilities-pacing-frontier) | Research note | evals, research, agi |
+| 2026-12-04 | [ARC-AGI-3 et la mémoire entre deux actions](https://arcprize.org/blog/arc-prize-2026-results-analysis) | Research note | agi, evals, agents |
+| 2026-12-03 | [Mesurer l’alignement à plusieurs étapes](https://openai.com/index/how-we-measure-alignment) | Official | evals, security |
+| 2026-12-03 | [Crash Dynamics applique les modèles de fondation à la physique](https://mistral.ai/news/mistral-crash-dynamics/) | Official | research, evals |
+| 2026-12-02 | [Authenticité des contenus générés](https://mistral.ai/news/content-authenticity/) | Official | governance, security |
+| 2026-12-02 | [AWS Context et les données métier des agents](https://aws.amazon.com/blogs/aws/aws-helps-agents-do-more-with-your-data/) | Official | agents, rag |
+| 2026-12-02 | [UE : entrée en application d’une interdiction ciblée sur les images intimes](https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply) | Regulator | governance, security |
+| 2026-12-01 | [Voxtral Transcribe 3 et la diarisation](https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/) | Official | multimodal, evals |
+| 2026-12-01 | [Bedrock et Trainium au service des agents](https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents/) | Official | agents, inference |
+| 2026-12-01 | [Données cartographiques ouvertes pour GeoNeMo](https://www.linuxfoundation.org/press/overture-maps-foundation-brings-planetary-scale-trusted-geospatial-data-to-new-nvidia-geonemo-agentic-ai-toolkit) | Official | agents, open-data |
+| 2026-11-30 | [Kiro Crew et Amplify pour le développement en équipe](https://aws.amazon.com/blogs/aws/aws-builds-new-paths-from-idea-to-app-for-developers/) | Official | agents, ai-coding |
+| 2026-11-25 | [Migration de l’API Messages vers Rust](https://www.anthropic.com/research/migrating-api-to-rust) | Research note | llm-ops, inference |
+| 2026-11-24 | [Bedrock Runtime étend son offre dans AWS GovCloud](https://aws.amazon.com/about-aws/whats-new/2026/11/gpt-daybreak-red-runtime-govcloud/) | Official | llm-ops, governance |
+| 2026-11-23 | [Agents de recherche et vérification formelle](https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/) | Research note | agents, research, evals |

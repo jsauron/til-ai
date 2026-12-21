@@ -4,6 +4,7 @@ from datetime import datetime, timedelta
 from html import escape
 from pathlib import Path
 
+from scripts.evidence import build
 from scripts.models import Article, Story
 
 
@@ -75,11 +76,11 @@ def dashboard(root: Path, history: list[dict], now: datetime) -> dict[Path, str]
         -(x["score"] - 2 * (now.date() - datetime.fromisoformat(x["date"]).date()).days),
         x["url"]
     ))[:10]
-    lines = ["| Rank | Article | Source | Date |", "|---:|---|---|---|"]
+    lines = ["| Rank | Article | Source | Evidence | Date |", "|---:|---|---|---|---|"]
     for rank, item in enumerate(top, 1):
         title = md(item["title"]).replace("|", "&#124;")
         lines.append(f"| {rank} | [{title}](<{item['url']}>) | "
-                     f"{md(item['source'])} | {item['date']} |")
+                     f"{md(item['source'])} | {item.get('evidence','Pending')} | {item['date']} |")
     if not top:
         lines = ["No stories in this window."]
 
@@ -111,7 +112,20 @@ def dashboard(root: Path, history: list[dict], now: datetime) -> dict[Path, str]
     tags = Counter(t for i in recent for t in i["tags"])
     agi = sorted((i for i in recent if "agi" in i["tags"]), key=lambda i: i["date"], reverse=True)
     watch = [f"- {i['date']} · [{md(i['title'])}](<{i['url']}>) · {md(i['source'])}" for i in agi[:5]]
+    reports = sorted(root.glob("docs/brief-*.md"), reverse=True)
+    links = []
+    for label, files in [("Executive brief", reports), ("Engineering digest", paths),
+                         ("Deep dive", sorted(root.glob("docs/radar-*.md"), reverse=True))]:
+        if files:
+            doc = files[0]
+            minutes = max(1, (len(doc.read_text().split()) + 199) // 200)
+            links.append(f"[{label}]({doc.relative_to(root).as_posix()}) · ~{minutes} min")
+    papers = sum(x.get("evidence") in {"Preprint", "Peer reviewed"} for x in recent)
+    labs = sum(1 for path in root.glob("experiments/*/README.md") if path.is_file())
     body = "\n".join([
+        f"**Latest issue** · {paths[0].stem if paths else 'Pending'}  ·  "
+        f"**{len(recent)}** stories  ·  **{len(sources)}** sources  ·  **{len(tags)}** topics",
+        "", " &nbsp; / &nbsp; ".join(links), "",
         "## Briefings", "", *brief, "",
         "[Archive](digests/) · [Research protocol](docs/daily.md)", "",
         "## Top 10", "",
@@ -120,7 +134,7 @@ def dashboard(root: Path, history: list[dict], now: datetime) -> dict[Path, str]
         "[How to interpret these results](docs/agi.md) · Latest evidence from the 30-day sample", "",
         *(watch or ["No qualifying studies in the current sample."]), "",
         "## Coverage", "",
-        f"**{len(recent)} stories** · **{len(sources)} sources** · **{len(tags)} topics** "
+        f"**{papers} papers** · **{len(tils)} personal notes** · **{labs} experiment folders** · Story window "
         f"from {cutoff} to {now.date().isoformat()}", "",
         "This sample reflects editorial coverage. A story may have several topics.", "",
         "![Stories by source](assets/providers.svg)", "",
@@ -132,6 +146,7 @@ def dashboard(root: Path, history: list[dict], now: datetime) -> dict[Path, str]
                    lambda _: "<!-- GENERATED:START -->\n\n" + body + "\n<!-- GENERATED:END -->",
                    readme, flags=re.S)
     return {
+        **build(root, history),
         root / "README.md": readme,
         root / "assets/providers.svg": svg_chart(Counter(i["source"] for i in recent),
                                                   "Published stories by source · 30 days"),

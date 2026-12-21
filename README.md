@@ -1,6 +1,5 @@
-# TIL AI
+![TIL AI — Jeanne Sauron, AI engineering radar and field notes](assets/cover.svg)
 
-**AI engineering radar & field notes**
 [Briefings](#briefings) · [Top 10](#top-10) · [Coverage](#coverage) · [AGI Watch](#agi-watch) · [TIL](#today-i-learned) · [Lab](#engineering-lab)
 
 [![License: MIT](https://img.shields.io/badge/code-MIT-blue.svg)](LICENSE)
@@ -12,6 +11,10 @@ I'm Jeanne Sauron, an AI Solutions Engineer. I track changes in language models,
 Codex generates the French briefings from public sources. I write the **Today I Learned** notes myself. Briefings currently run on demand and may contain errors.
 
 <!-- GENERATED:START -->
+
+**Latest issue** · 2026-12-21  ·  **49** stories  ·  **24** sources  ·  **22** topics
+
+[Executive brief](docs/brief-2026-12-21.md) · ~1 min &nbsp; / &nbsp; [Engineering digest](digests/2026/12/2026-12-21.md) · ~4 min &nbsp; / &nbsp; [Deep dive](docs/radar-2026-12.md) · ~14 min
 
 ## Briefings
 
@@ -27,18 +30,18 @@ Codex generates the French briefings from public sources. I write the **Today I 
 
 Selected for engineering impact and recency. [Ranking method](docs/methodology.md)
 
-| Rank | Article | Source | Date |
-|---:|---|---|---|
-| 1 | [Voyager ouvre un accès sélectif aux modèles internes](<https://openai.com/index/voyager>) | OpenAI | 2026-12-21 |
-| 2 | [Claude change de constitution](<https://www.anthropic.com/news/updating-claudes-constitution>) | Anthropic | 2026-12-21 |
-| 3 | [Puces IA et Chine — une proposition américaine à surveiller](<https://www.reuters.com/business/retail-consumer/how-new-us-bill-aims-limit-chip-access-chinas-ai-giants-2026-12-21/>) | Reuters | 2026-12-21 |
-| 4 | [KNIT — récupérer le passage manquant en RAG](<https://arxiv.org/abs/2612.30020>) | arXiv cs.CL | 2026-12-21 |
-| 5 | [Des garde-fous sur la recherche automatisée en IA](<https://www.anthropic.com/news/expanding-safeguards-ai-research>) | Anthropic | 2026-12-18 |
-| 6 | [Quand un agent obtient les points sans respecter la consigne](<https://metr.org/five-basic-questions-about-reward-hacking.pdf>) | METR | 2026-12-19 |
-| 7 | [Superviser les décisions expérimentales de Codex](<https://openai.com/index/human-oversight-of-ai-research>) | OpenAI | 2026-12-18 |
-| 8 | [AICC Bench — mesurer le délai avant la bonne réponse](<https://arxiv.org/abs/2612.30293>) | arXiv cs.CL | 2026-12-21 |
-| 9 | [Gemini Helium vise les traitements à fort volume](<https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/>) | Google | 2026-12-18 |
-| 10 | [Mistral 5 Nano et Flash, deux modèles ouverts](<https://mistral.ai/news/mistral-5/>) | Mistral | 2026-12-17 |
+| Rank | Article | Source | Evidence | Date |
+|---:|---|---|---|---|
+| 1 | [Voyager ouvre un accès sélectif aux modèles internes](<https://openai.com/index/voyager>) | OpenAI | Official | 2026-12-21 |
+| 2 | [Claude change de constitution](<https://www.anthropic.com/news/updating-claudes-constitution>) | Anthropic | Official | 2026-12-21 |
+| 3 | [Puces IA et Chine — une proposition américaine à surveiller](<https://www.reuters.com/business/retail-consumer/how-new-us-bill-aims-limit-chip-access-chinas-ai-giants-2026-12-21/>) | Reuters | Reported | 2026-12-21 |
+| 4 | [KNIT — récupérer le passage manquant en RAG](<https://arxiv.org/abs/2612.30020>) | arXiv cs.CL | Preprint | 2026-12-21 |
+| 5 | [Des garde-fous sur la recherche automatisée en IA](<https://www.anthropic.com/news/expanding-safeguards-ai-research>) | Anthropic | Official | 2026-12-18 |
+| 6 | [Quand un agent obtient les points sans respecter la consigne](<https://metr.org/five-basic-questions-about-reward-hacking.pdf>) | METR | Research note | 2026-12-19 |
+| 7 | [Superviser les décisions expérimentales de Codex](<https://openai.com/index/human-oversight-of-ai-research>) | OpenAI | Research note | 2026-12-18 |
+| 8 | [AICC Bench — mesurer le délai avant la bonne réponse](<https://arxiv.org/abs/2612.30293>) | arXiv cs.CL | Preprint | 2026-12-21 |
+| 9 | [Gemini Helium vise les traitements à fort volume](<https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/>) | Google | Research note | 2026-12-18 |
+| 10 | [Mistral 5 Nano et Flash, deux modèles ouverts](<https://mistral.ai/news/mistral-5/>) | Mistral | Official | 2026-12-17 |
 
 ## AGI Watch
 
@@ -52,7 +55,7 @@ Selected for engineering impact and recency. [Ranking method](docs/methodology.m
 
 ## Coverage
 
-**45 stories** · **21 sources** · **18 topics** from 2026-11-22 to 2026-12-21
+**6 papers** · **0 personal notes** · **0 experiment folders** · Story window from 2026-11-22 to 2026-12-21
 
 This sample reflects editorial coverage. A story may have several topics.
 
@@ -65,6 +68,12 @@ This sample reflects editorial coverage. A story may have several topics.
 [Write a note](til/_TEMPLATE.md) · No personal notes published yet.
 
 <!-- GENERATED:END -->
+
+## Research library
+
+[Source directory](docs/sources.md) · [Search coverage](docs/coverage.md) · [Evidence ledger](docs/evidence.md) · [Knowledge graph](data/graph.json)
+
+Reading times assume 200 words per minute. Counts reflect the selected archive. The source directory includes additional candidates.
 
 ## Frontier AI research questions
 

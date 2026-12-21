@@ -16,3 +16,11 @@ Write a French briefing in digests/YYYY/MM/YYYY-MM-DD.md with three actionable t
 ## AGI coverage check
 
 Search ARC Prize, METR, independent evaluations and original lab papers separately. Check transfer to unseen domains, continual learning, autonomous task duration, self-directed research and oversight. For each candidate record the exact model, tools, memory, budget, task distribution, human help and validation method where reported. Use the agi tag only for evidence or explicit claims about generality, autonomy or evaluation validity. Label predictions and company claims. A release alone does not qualify. Report missing evidence and inaccessible sources. Never extrapolate a countdown or percentage toward AGI.
+
+## Publication checklist
+
+Use [the directory](sources.md) as a starting point. Record actual domain targets by topic, UTC cutoff, scope and reviewed URLs in data/checks.json before selecting stories. An empty query list means unknown coverage. Keep the public log free of personal queries. Include excluded candidates only if suitable for public sharing. Keep secondary accounts of one event under related. Use the evidence labels in [the ledger](evidence.md) and supply a replication reference before marking a finding replicated.
+
+Rotate coverage across robotics, spatial reasoning, world models, continual learning, self-improvement, collective intelligence, interpretability, alternative architectures, mixture of experts, scaling laws, test-time compute, synthetic data, reinforcement learning, distillation and computational neuroscience. Check energy, sovereignty, component supply, jobs, education, cognitive dependence, misinformation, ethics, existential risks and philosophy. Separate forecasts about AGI or ASI from measured performance.
+
+Write docs/brief-YYYY-MM-DD.md for decision makers and the matching engineering edition under digests. For each lead include sourced facts, technical and business implications, limits, next observable milestone and an experiment. Link to original work for further reading. Preserve the difference between archive and featured items. Add entities, authors and benchmarks only with evidence. Rebuild the index to update the graph, charts and audit.
