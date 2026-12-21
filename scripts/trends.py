@@ -7,9 +7,9 @@ from io import StringIO
 from pathlib import Path
 
 TOPICS = {
-    "agi": "AGI", "evals": "Evaluations", "agents": "Agents",
-    "ai-coding": "Coding tools", "llms": "LLMs", "rag": "RAG",
-    "fine-tuning": "Fine-tuning", "inference": "Inference", "governance": "Governance",
+    "agi": "AGI", "evals": "Évaluations", "agents": "Agents",
+    "ai-coding": "Outils de programmation", "llms": "LLM", "rag": "RAG",
+    "fine-tuning": "Ajustement fin", "inference": "Inférence", "governance": "Gouvernance",
 }
 
 
@@ -51,7 +51,7 @@ def trends(root: Path, history: list[dict], today: date) -> dict[Path, str]:
     rows = [("topic", tag) for tag in TOPICS] + sources[:6]
     height = 166 + len(rows) * 32
     svg = [f'<svg xmlns="http://www.w3.org/2000/svg" width="780" height="{height}" '
-           f'viewBox="0 0 780 {height}" role="img" aria-label="Weekly coverage by topic and source">',
+           f'viewBox="0 0 780 {height}" role="img" aria-label="Veille hebdomadaire par thème et par source">',
            f'<rect width="780" height="{height}" rx="14" fill="#101820"/>']
 
     def label(x: int, y: int, text: str, size: int = 15, color: str = "#e7eff6",
@@ -59,11 +59,11 @@ def trends(root: Path, history: list[dict], today: date) -> dict[Path, str]:
         svg.append(f'<text x="{x}" y="{y}" text-anchor="{align}" fill="{color}" '
                    f'font-size="{size}" font-family="sans-serif">{escape(text)}</text>')
 
-    label(24, 34, "Weekly coverage", 21)
-    label(756, 33, "Story counts   /   Darker cells indicate a smaller share", 14,
+    label(24, 34, "Veille hebdomadaire", 21)
+    label(756, 33, "Articles · Plus la case est foncée, plus la part est faible", 14,
           "#acc1cf", "end")
-    label(24, 70, "Week ending · UTC")
-    label(24, 94, "Stories in sample", 15, "#acc1cf")
+    label(24, 70, "Fin de semaine · UTC")
+    label(24, 94, "Articles retenus", 15, "#acc1cf")
     for j, (_, end) in enumerate(bounds[:4][::-1]):
         x = 299 + 130 * j
         label(x, 70, end.isoformat(), 15, "#e7eff6", "middle")
@@ -95,7 +95,7 @@ def trends(root: Path, history: list[dict], today: date) -> dict[Path, str]:
         topic = key[0] == "topic"
         y = 132 + i * 32 + (0 if topic else 24)
         if i == len(TOPICS):
-            label(24, y - 28, "TOP SOURCES", 12, "#91baff")
+            label(24, y - 28, "PRINCIPALES SOURCES", 12, "#91baff")
         name = TOPICS[key[1]] if topic else key[1]
         label(24, y, name if len(name) <= 23 else name[:22] + "…")
         palette = (["#1b2935", "#184342", "#216560", "#277e75", "#62cdb9", "#a0efdb"]

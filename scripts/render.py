@@ -6,7 +6,21 @@ from pathlib import Path
 
 from scripts.evidence import build
 from scripts.priority import selection
-from scripts.trends import trends
+from scripts.trends import TOPICS, trends
+
+THEMES = {
+    **TOPICS, "multimodal": "Multimodalité", "security": "Sécurité",
+    "research": "Recherche", "ai-product": "Produits IA", "llm-ops": "Exploitation des LLM",
+    "infrastructure": "Infrastructure", "business": "Économie", "open-weights": "Poids ouverts",
+    "open-data": "Données ouvertes", "robotics": "Robotique", "world-models": "Modèles du monde",
+    "society": "Société", "energy": "Énergie",
+}
+PREUVES = {
+    "Official": "Annonce officielle", "Regulator": "Autorité publique",
+    "Preprint": "Prépublication", "Research note": "Note de recherche",
+    "Case study": "Étude de cas", "Reported": "Presse", "Opinion": "Opinion",
+    "Peer reviewed": "Évaluation par les pairs", "Replicated": "Réplication indépendante",
+}
 from scripts.models import Article, Story
 
 
@@ -59,7 +73,7 @@ def svg_chart(counts: Counter, title: str) -> str:
              f'font-family="sans-serif">{escape(title)}</text>']
     peak = max(counts.values(), default=1)
     if not rows:
-        parts.append('<text x="24" y="68" fill="#aab5c4" font-size="14">No data yet</text>')
+        parts.append('<text x="24" y="68" fill="#aab5c4" font-size="14">Aucune donnée</text>')
     for i, (name, value) in enumerate(rows):
         y = 52 + i * 32
         width = 410 * value / peak
@@ -75,38 +89,39 @@ def dashboard(root: Path, history: list[dict], now: datetime) -> dict[Path, str]
     cutoff = (now - timedelta(days=29)).date().isoformat()
     recent = [item for item in history if cutoff <= item["date"] <= now.date().isoformat()]
     top, audit = selection(recent, now.date())
-    lines = ["| Rank | Article | Source | Evidence | Date | Score /100 |",
+    lines = ["| Rang | Article | Source | Niveau de preuve | Date | Note /100 |",
              "|---:|---|---|---|---|---:|"]
     for rank, item in enumerate(top, 1):
         title = md(item["title"]).replace("|", "&#124;")
+        note = format(item["priority"], ".1f").replace(".", ",")
         lines.append(f"| {rank} | [{title}](<{item['url']}>) | "
-                     f"{md(item['source'])} | {item.get('evidence','Pending')} | {item['date']} | **{item['priority']:.1f}** |")
+                     f"{md(item['source'])} | {PREUVES.get(item.get('evidence'), 'À vérifier')} | {item['date']} | **{note}** |")
     if not top:
-        lines = ["No stories in this window."]
+        lines = ["Aucun article sur cette période."]
 
     paths = sorted(root.glob("digests/*/*/*.md"), reverse=True)[:7]
     issues = [f"[{p.stem}]({p.relative_to(root).as_posix()})" for p in paths]
-    brief = [f"**Latest edition · {issues[0]}**"] if issues else ["No editions yet."]
+    brief = [f"**Dernière édition · {issues[0]}**"] if issues else ["Aucune édition publiée."]
     if paths:
         headings = re.findall(r"^#{2,3} (\[.*?\]\(https?://.*?\))$",
                               paths[0].read_text(), re.M)
         brief.extend(["", *[f"- {heading}" for heading in headings[:3]]])
     if len(issues) > 1:
-        brief.extend(["", "Earlier editions · " + " · ".join(issues[1:])])
+        brief.extend(["", "Éditions précédentes · " + " · ".join(issues[1:])])
 
     tils = sorted(p for p in root.glob("til/*/*.md") if not p.name.startswith("_"))
-    notes = ["[Write a note](til/_TEMPLATE.md) · No personal notes published yet."]
+    notes = ["[Rédiger une note](til/_TEMPLATE.md) · Aucune note personnelle publiée pour le moment."]
     if tils:
         notes = []
         for theme in sorted({p.parent.name for p in tils}):
-            notes.extend([f"### {theme}", ""])
+            notes.extend([f"### {THEMES.get(theme, theme)}", ""])
             for path in tils:
                 if path.parent.name == theme:
                     heading = re.search(r"^# (.+)$", path.read_text(), re.M)
                     label = heading[1] if heading else path.stem.replace("-", " ")
                     notes.append(f"- [{md(label)}]({path.relative_to(root).as_posix()})")
             notes.append("")
-        notes.append("![Notes by topic](assets/learning.svg)")
+        notes.append("![Notes par thème](assets/learning.svg)")
 
     sources = Counter(i["source"] for i in recent)
     tags = Counter(t for i in recent for t in i["tags"])
@@ -114,8 +129,8 @@ def dashboard(root: Path, history: list[dict], now: datetime) -> dict[Path, str]
     watch = [f"- {i['date']} · [{md(i['title'])}](<{i['url']}>) · {md(i['source'])}" for i in agi[:5]]
     reports = sorted(root.glob("docs/brief-*.md"), reverse=True)
     links = []
-    for label, files in [("Executive brief", reports), ("Engineering digest", paths),
-                         ("Deep dive", sorted(root.glob("docs/radar-*.md"), reverse=True))]:
+    for label, files in [("Synthèse", reports), ("Bulletin technique", paths),
+                         ("Analyse approfondie", sorted(root.glob("docs/radar-*.md"), reverse=True))]:
         if files:
             doc = files[0]
             minutes = max(1, (len(doc.read_text().split()) + 199) // 200)
@@ -123,28 +138,28 @@ def dashboard(root: Path, history: list[dict], now: datetime) -> dict[Path, str]
     papers = sum(x.get("evidence") in {"Preprint", "Peer reviewed"} for x in recent)
     labs = sum(1 for path in root.glob("experiments/*/README.md") if path.is_file())
     body = "\n".join([
-        f"**Latest issue** · {paths[0].stem if paths else 'Pending'}  ·  "
-        f"**{len(recent)}** stories  ·  **{len(sources)}** sources  ·  **{len(tags)}** topics",
+        f"**Dernier bulletin** · {paths[0].stem if paths else 'En attente'}  ·  "
+        f"**{len(recent)}** articles  ·  **{len(sources)}** sources  ·  **{len(tags)}** thèmes",
         "", " &nbsp; / &nbsp; ".join(links), "",
-        "## Briefings", "", *brief, "",
-        "[Archive](digests/) · [Research protocol](docs/daily.md)", "",
+        "## Bulletins", "", *brief, "",
+        "[Archives](digests/) · [Méthode de veille](docs/daily.md)", "",
         "## Top 10", "",
-        "30 days · Up to two stories per source group. [Score breakdown](docs/ranking.md) · [Ranking method](docs/methodology.md)", "",
-        *lines, "", "## AGI Watch", "",
-        "[How to interpret these results](docs/agi.md) · Latest evidence from the 30-day sample", "",
-        *(watch or ["No qualifying studies in the current sample."]), "",
-        "## Trends", "",
-        "Four rolling weeks by publication date. Counts reflect a partial archive. "
-        "A dash marks an empty sample. A zero means no match in that sample.", "",
-        "![Weekly topic and source counts](assets/trends.svg)", "",
-        "[Counts and shares](docs/trends.md) · [Full history CSV](data/trends.csv)", "",
-        "## Coverage", "",
-        f"**{papers} papers** · **{len(tils)} personal notes** · **{labs} experiment folders** · Story window "
-        f"from {cutoff} to {now.date().isoformat()}", "",
-        "This sample reflects editorial coverage. A story may have several topics.", "",
-        "![Stories by source](assets/providers.svg)", "",
-        "![Stories by topic](assets/topics.svg)", "",
-        "## Today I Learned", "", *notes, ""
+        "Sur 30 jours · Deux articles maximum par groupe de sources. [Détail des notes](docs/ranking.md) · [Méthode de classement](docs/methodology.md)", "",
+        *lines, "", "## Veille AGI", "",
+        "[Comment interpréter ces résultats ?](docs/agi.md) · Publications des 30 derniers jours sur l’intelligence artificielle générale", "",
+        *(watch or ["Aucune étude retenue sur cette période."]), "",
+        "## Tendances", "",
+        "Les articles sont regroupés par date de publication sur quatre semaines glissantes. Les archives sont partielles. "
+        "Un tiret indique une semaine sans données. Un zéro indique qu’aucun article retenu ne correspond à la ligne.", "",
+        "![Articles par semaine, par thème et par source](assets/trends.svg)", "",
+        "[Effectifs et proportions](docs/trends.md) · [Historique complet au format CSV](data/trends.csv)", "",
+        "## Couverture", "",
+        f"**Études et prépublications** · {papers} · **Notes personnelles** · {len(tils)} · **Expériences** · {labs} · Période "
+        f"du {cutoff} au {now.date().isoformat()}", "",
+        "Ces chiffres reflètent la sélection éditoriale. Un article peut couvrir plusieurs thèmes.", "",
+        "![Articles par source](assets/providers.svg)", "",
+        "![Articles par thème](assets/topics.svg)", "",
+        "## Notes TIL", "", *notes, ""
     ])
     readme = (root / "README.md").read_text()
     readme = re.sub(r"<!-- GENERATED:START -->.*?<!-- GENERATED:END -->",
@@ -156,9 +171,9 @@ def dashboard(root: Path, history: list[dict], now: datetime) -> dict[Path, str]
         root / "docs/ranking.md": audit,
         root / "README.md": readme,
         root / "assets/providers.svg": svg_chart(Counter(i["source"] for i in recent),
-                                                  "Published stories by source · 30 days"),
-        root / "assets/topics.svg": svg_chart(Counter(t for i in recent for t in i["tags"]),
-                                               "Topics covered · 30 days"),
-        root / "assets/learning.svg": svg_chart(Counter(p.parent.name for p in tils),
-                                                 "Personal notes by topic"),
+                                                  "Articles par source · 30 jours"),
+        root / "assets/topics.svg": svg_chart(Counter(THEMES.get(t, t) for i in recent for t in i["tags"]),
+                                               "Thèmes abordés · 30 jours"),
+        root / "assets/learning.svg": svg_chart(Counter(THEMES.get(p.parent.name, p.parent.name) for p in tils),
+                                                 "Notes personnelles par thème"),
     }

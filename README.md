@@ -1,51 +1,51 @@
-![TIL AI — Jeanne Sauron, AI engineering radar and field notes](assets/cover.svg)
+![TIL AI — Jeanne Sauron, veille et carnet de terrain en IA](assets/cover.svg)
 
-[Briefings](#briefings) · [Top 10](#top-10) · [Trends](#trends) · [Coverage](#coverage) · [AGI Watch](#agi-watch) · [TIL](#today-i-learned) · [Lab](#engineering-lab)
+[Bulletins](#bulletins) · [Top 10](#top-10) · [Veille AGI](#veille-agi) · [Tendances](#tendances) · [Couverture](#couverture) · [Notes TIL](#notes-til) · [Laboratoire](#laboratoire)
 
-[![License: MIT](https://img.shields.io/badge/code-MIT-blue.svg)](LICENSE)
-[![Content: CC BY 4.0](https://img.shields.io/badge/content-CC%20BY%204.0-blue.svg)](LICENSE-CONTENT.md)
-[![Stars](https://img.shields.io/github/stars/jsauron/til-ai)](https://github.com/jsauron/til-ai/stargazers)
+[![Licence du code MIT](https://img.shields.io/badge/code-MIT-blue.svg)](LICENSE)
+[![Licence des textes CC BY 4.0](https://img.shields.io/badge/textes-CC%20BY%204.0-blue.svg)](LICENSE-CONTENT.md)
+[![Étoiles sur GitHub](https://img.shields.io/github/stars/jsauron/til-ai?label=%C3%A9toiles)](https://github.com/jsauron/til-ai/stargazers)
 
-I'm Jeanne Sauron, an AI Solutions Engineer. I track changes in language models, retrieval, fine-tuning and coding agents to decide which claims are worth testing.
+Je suis Jeanne Sauron, ingénieure en solutions d’IA. Je suis les avancées des modèles de langage, de la recherche documentaire, de l’ajustement fin et des agents de programmation pour choisir ce qui mérite d’être testé en pratique.
 
-Codex generates the French briefings from public sources. I write the **Today I Learned** notes myself. Daily research is scheduled for 06:00 UTC. Publication depends on repository access. Verify claims against the linked sources.
+**Codex génère les bulletins à partir de sources publiques. Je rédige moi-même les notes TIL** sur ce que j’apprends au fil de mes expériences. La veille est programmée chaque jour à 6 h UTC. Sa publication dépend de l’accès au dépôt. Pour vérifier une information, consultez la source liée.
 
 <!-- GENERATED:START -->
 
-**Latest issue** · 2026-12-21  ·  **49** stories  ·  **24** sources  ·  **22** topics
+**Dernier bulletin** · 2026-12-21  ·  **49** articles  ·  **24** sources  ·  **22** thèmes
 
-[Executive brief](docs/brief-2026-12-21.md) · ~1 min &nbsp; / &nbsp; [Engineering digest](digests/2026/12/2026-12-21.md) · ~4 min &nbsp; / &nbsp; [Deep dive](docs/radar-2026-12.md) · ~14 min
+[Synthèse](docs/brief-2026-12-21.md) · ~1 min &nbsp; / &nbsp; [Bulletin technique](digests/2026/12/2026-12-21.md) · ~4 min &nbsp; / &nbsp; [Analyse approfondie](docs/radar-2026-12.md) · ~14 min
 
-## Briefings
+## Bulletins
 
-**Latest edition · [2026-12-21](digests/2026/12/2026-12-21.md)**
+**Dernière édition · [2026-12-21](digests/2026/12/2026-12-21.md)**
 
 - [Voyager ouvre un accès sélectif aux modèles internes](https://openai.com/index/voyager)
 - [Puces IA et Chine — une proposition américaine à surveiller](https://www.reuters.com/business/retail-consumer/how-new-us-bill-aims-limit-chip-access-chinas-ai-giants-2026-12-21/)
 - [GPT-Ada et la simulation physique](https://openai.com/index/gpt-ada-physics)
 
-[Archive](digests/) · [Research protocol](docs/daily.md)
+[Archives](digests/) · [Méthode de veille](docs/daily.md)
 
 ## Top 10
 
-30 days · Up to two stories per source group. [Score breakdown](docs/ranking.md) · [Ranking method](docs/methodology.md)
+Sur 30 jours · Deux articles maximum par groupe de sources. [Détail des notes](docs/ranking.md) · [Méthode de classement](docs/methodology.md)
 
-| Rank | Article | Source | Evidence | Date | Score /100 |
+| Rang | Article | Source | Niveau de preuve | Date | Note /100 |
 |---:|---|---|---|---|---:|
-| 1 | [Voyager ouvre un accès sélectif aux modèles internes](<https://openai.com/index/voyager>) | OpenAI | Official | 2026-12-21 | **96.4** |
-| 2 | [Des garde-fous sur la recherche automatisée en IA](<https://www.anthropic.com/news/expanding-safeguards-ai-research>) | Anthropic | Official | 2026-12-18 | **93.0** |
-| 3 | [KNIT — récupérer le passage manquant en RAG](<https://arxiv.org/abs/2612.30020>) | arXiv cs.CL | Preprint | 2026-12-21 | **92.6** |
-| 4 | [GPT-Ada et la simulation physique](<https://openai.com/index/gpt-ada-physics>) | OpenAI | Official | 2026-12-21 | **92.4** |
-| 5 | [Quand un agent obtient les points sans respecter la consigne](<https://metr.org/five-basic-questions-about-reward-hacking.pdf>) | METR | Research note | 2026-12-19 | **91.8** |
-| 6 | [Mistral 5 Nano et Flash, deux modèles ouverts](<https://mistral.ai/news/mistral-5/>) | Mistral | Official | 2026-12-17 | **91.6** |
-| 7 | [AICC Bench — mesurer le délai avant la bonne réponse](<https://arxiv.org/abs/2612.30293>) | arXiv cs.CL | Preprint | 2026-12-21 | **91.4** |
-| 8 | [Claude change de constitution](<https://www.anthropic.com/news/updating-claudes-constitution>) | Anthropic | Official | 2026-12-21 | **91.2** |
-| 9 | [Puces IA et Chine — une proposition américaine à surveiller](<https://www.reuters.com/business/retail-consumer/how-new-us-bill-aims-limit-chip-access-chinas-ai-giants-2026-12-21/>) | Reuters | Reported | 2026-12-21 | **91.0** |
-| 10 | [Gemini Helium vise les traitements à fort volume](<https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/>) | Google | Research note | 2026-12-18 | **90.8** |
+| 1 | [Voyager ouvre un accès sélectif aux modèles internes](<https://openai.com/index/voyager>) | OpenAI | Annonce officielle | 2026-12-21 | **96,4** |
+| 2 | [Des garde-fous sur la recherche automatisée en IA](<https://www.anthropic.com/news/expanding-safeguards-ai-research>) | Anthropic | Annonce officielle | 2026-12-18 | **93,0** |
+| 3 | [KNIT — récupérer le passage manquant en RAG](<https://arxiv.org/abs/2612.30020>) | arXiv cs.CL | Prépublication | 2026-12-21 | **92,6** |
+| 4 | [GPT-Ada et la simulation physique](<https://openai.com/index/gpt-ada-physics>) | OpenAI | Annonce officielle | 2026-12-21 | **92,4** |
+| 5 | [Quand un agent obtient les points sans respecter la consigne](<https://metr.org/five-basic-questions-about-reward-hacking.pdf>) | METR | Note de recherche | 2026-12-19 | **91,8** |
+| 6 | [Mistral 5 Nano et Flash, deux modèles ouverts](<https://mistral.ai/news/mistral-5/>) | Mistral | Annonce officielle | 2026-12-17 | **91,6** |
+| 7 | [AICC Bench — mesurer le délai avant la bonne réponse](<https://arxiv.org/abs/2612.30293>) | arXiv cs.CL | Prépublication | 2026-12-21 | **91,4** |
+| 8 | [Claude change de constitution](<https://www.anthropic.com/news/updating-claudes-constitution>) | Anthropic | Annonce officielle | 2026-12-21 | **91,2** |
+| 9 | [Puces IA et Chine — une proposition américaine à surveiller](<https://www.reuters.com/business/retail-consumer/how-new-us-bill-aims-limit-chip-access-chinas-ai-giants-2026-12-21/>) | Reuters | Presse | 2026-12-21 | **91,0** |
+| 10 | [Gemini Helium vise les traitements à fort volume](<https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/>) | Google | Note de recherche | 2026-12-18 | **90,8** |
 
-## AGI Watch
+## Veille AGI
 
-[How to interpret these results](docs/agi.md) · Latest evidence from the 30-day sample
+[Comment interpréter ces résultats ?](docs/agi.md) · Publications des 30 derniers jours sur l’intelligence artificielle générale
 
 - 2026-12-19 · [Quand un agent obtient les points sans respecter la consigne](<https://metr.org/five-basic-questions-about-reward-hacking.pdf>) · METR
 - 2026-12-18 · [Superviser les décisions expérimentales de Codex](<https://openai.com/index/human-oversight-of-ai-research>) · OpenAI
@@ -53,83 +53,83 @@ Codex generates the French briefings from public sources. I write the **Today I 
 - 2026-12-04 · [Quels indicateurs pour suivre les modèles de pointe ?](<https://www.anthropic.com/research/measuring-capabilities-pacing-frontier>) · Anthropic
 - 2026-12-04 · [ARC-AGI-3 et la mémoire entre deux actions](<https://arcprize.org/blog/arc-prize-2026-results-analysis>) · ARC Prize
 
-## Trends
+## Tendances
 
-Four rolling weeks by publication date. Counts reflect a partial archive. A dash marks an empty sample. A zero means no match in that sample.
+Les articles sont regroupés par date de publication sur quatre semaines glissantes. Les archives sont partielles. Un tiret indique une semaine sans données. Un zéro indique qu’aucun article retenu ne correspond à la ligne.
 
-![Weekly topic and source counts](assets/trends.svg)
+![Articles par semaine, par thème et par source](assets/trends.svg)
 
-[Counts and shares](docs/trends.md) · [Full history CSV](data/trends.csv)
+[Effectifs et proportions](docs/trends.md) · [Historique complet au format CSV](data/trends.csv)
 
-## Coverage
+## Couverture
 
-**6 papers** · **0 personal notes** · **0 experiment folders** · Story window from 2026-11-22 to 2026-12-21
+**Études et prépublications** · 6 · **Notes personnelles** · 0 · **Expériences** · 0 · Période du 2026-11-22 au 2026-12-21
 
-This sample reflects editorial coverage. A story may have several topics.
+Ces chiffres reflètent la sélection éditoriale. Un article peut couvrir plusieurs thèmes.
 
-![Stories by source](assets/providers.svg)
+![Articles par source](assets/providers.svg)
 
-![Stories by topic](assets/topics.svg)
+![Articles par thème](assets/topics.svg)
 
-## Today I Learned
+## Notes TIL
 
-[Write a note](til/_TEMPLATE.md) · No personal notes published yet.
+[Rédiger une note](til/_TEMPLATE.md) · Aucune note personnelle publiée pour le moment.
 
 <!-- GENERATED:END -->
 
-## Research library
+## Ressources
 
-[Source directory](docs/sources.md) · [Search coverage](docs/coverage.md) · [Evidence ledger](docs/evidence.md) · [Knowledge graph](data/graph.json)
+[Répertoire des sources](docs/sources.md) · [Journal des recherches](docs/coverage.md) · [Niveaux de preuve](docs/evidence.md) · [Graphe de connaissances](data/graph.json)
 
-Reading times assume 200 words per minute. Counts reflect the selected archive. The source directory includes additional candidates.
+Les temps de lecture supposent un rythme de 200 mots par minute. Les statistiques portent sur les publications retenues. Le répertoire recense aussi les sources explorées.
 
-## Frontier AI research questions
+## Comment évaluer les capacités des modèles avancés ?
 
-| Research question | Evidence to look for |
+| Question | Indicateurs à examiner |
 |---|---|
-| Can an agent finish longer tasks independently? | Completion rate at a fixed budget and number of human interventions |
-| Can it transfer a skill? | Performance on unfamiliar tasks with held-out examples |
-| Can people supervise its decisions? | Missed errors and time spent reviewing tool calls |
-| Can a scientific result be reproduced? | Independent replication with accessible data and code |
+| Un agent peut-il mener seul des tâches plus longues ? | Taux de réussite à budget constant et nombre d’interventions humaines |
+| Peut-il transférer une compétence ? | Résultats sur des tâches inédites avec des exemples réservés à l’évaluation |
+| Peut-on superviser ses décisions ? | Erreurs passées inaperçues et temps consacré à vérifier les appels d’outils |
+| Peut-on reproduire un résultat scientifique ? | Réplication indépendante avec des données et du code accessibles |
 
-[Provider map and model registry](docs/landscape.md) · [December 2026 timeline](docs/radar-2026-12.md)
+[Panorama des fournisseurs et des modèles](docs/landscape.md) · [Chronologie de décembre 2026](docs/radar-2026-12.md)
 
-## Engineering lab
+## Laboratoire
 
-[Experiment template](experiments/_TEMPLATE.md) · [Lab index](experiments/README.md)
+[Modèle de fiche expérimentale](experiments/_TEMPLATE.md) · [Index des expériences](experiments/README.md)
 
-### Questions from the first edition
+### Pistes issues du premier bulletin
 
-- **RAG** — At a fixed context budget, does [KNIT](https://arxiv.org/abs/2612.30020) retrieve every passage needed for a multi-hop answer?
-- **Voice** — With [AICC Bench](https://arxiv.org/abs/2612.30293) as a starting point, compare time to first audio with time to a correct answer.
-- **Agents** — [Move a fault between two traces](https://arxiv.org/abs/2612.30344) and check whether the diagnosis follows it.
+- **RAG** — À taille de contexte constante, [KNIT](https://arxiv.org/abs/2612.30020) retrouve-t-il tous les passages nécessaires à un raisonnement en plusieurs étapes ?
+- **Voix** — À partir d’[AICC Bench](https://arxiv.org/abs/2612.30293), comparer le délai avant le premier son et le délai avant la première réponse correcte.
+- **Agents** — [Déplacer une erreur entre deux traces d’exécution](https://arxiv.org/abs/2612.30344) et vérifier si le diagnostic identifie son nouvel emplacement.
 
 <details>
-<summary>Roadmap and local setup</summary>
+<summary>Feuille de route et utilisation en local</summary>
 
-### Roadmap
+### Feuille de route
 
-- [x] Linked daily brief, rolling Top 10, topic and source charts
-- [ ] Verify scheduled local Codex research and GitHub delivery
-- [ ] Populate the model registry with dated evidence and track release changes
-- [ ] Compare 7, 30 and 90 days of coverage as the archive grows
-- [ ] Publish reproducible experiments and link them to personal notes
+- [x] Relier les bulletins, le Top 10 glissant et les graphiques par thème et par source
+- [ ] Vérifier la veille planifiée et sa publication automatique sur GitHub
+- [ ] Documenter les modèles à partir de sources datées et suivre les changements de version
+- [ ] Comparer la couverture sur 7, 30 et 90 jours lorsque les archives le permettront
+- [ ] Publier des expériences reproductibles et les relier aux notes personnelles
 
-### Rebuild the dashboard
+### Régénérer le tableau de bord
 
-From the repository root with Python 3.12, run
+Depuis la racine du dépôt, exécutez ces commandes avec Python 3.12.
 
 ```bash
 python3.12 -m scripts.main --index-only
 python3.12 -m unittest discover -s tests
 ```
 
-These commands rebuild the README and charts from saved records and run offline tests. Codex handles [web research and writing](docs/daily.md) separately. No API key is required.
+La première commande régénère le README et les graphiques à partir des archives. La seconde lance les tests hors ligne. Codex assure séparément [la recherche sur le Web et la rédaction](docs/daily.md). Aucune clé API n’est nécessaire.
 
 </details>
 
-## Contribute
+## Contribuer
 
-See [CONTRIBUTING.md](CONTRIBUTING.md). Suggest sources, report errors, share a learning note, or propose a benchmark.
+Consultez le [guide de contribution](CONTRIBUTING.md) pour suggérer une source, signaler une erreur, partager une note ou proposer un protocole d’évaluation.
 
-Code: MIT. Original human-authored text: CC BY 4.0 where rights permit. Third-party publications retain their own rights.
+Le code est sous licence MIT. Les textes originaux rédigés par des personnes sont sous licence CC BY 4.0 lorsque les droits le permettent. Les publications tierces restent soumises à leurs propres licences.
