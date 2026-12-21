@@ -1,6 +1,6 @@
 ![TIL AI — Jeanne Sauron, AI engineering radar and field notes](assets/cover.svg)
 
-[Briefings](#briefings) · [Top 10](#top-10) · [Coverage](#coverage) · [AGI Watch](#agi-watch) · [TIL](#today-i-learned) · [Lab](#engineering-lab)
+[Briefings](#briefings) · [Top 10](#top-10) · [Trends](#trends) · [Coverage](#coverage) · [AGI Watch](#agi-watch) · [TIL](#today-i-learned) · [Lab](#engineering-lab)
 
 [![License: MIT](https://img.shields.io/badge/code-MIT-blue.svg)](LICENSE)
 [![Content: CC BY 4.0](https://img.shields.io/badge/content-CC%20BY%204.0-blue.svg)](LICENSE-CONTENT.md)
@@ -52,6 +52,14 @@ Codex generates the French briefings from public sources. I write the **Today I 
 - 2026-12-10 · [Mise à jour des évaluations de risque en R&D](<https://www.anthropic.com/news/risk-report-updates>) · Anthropic
 - 2026-12-04 · [Quels indicateurs pour suivre les modèles de pointe ?](<https://www.anthropic.com/research/measuring-capabilities-pacing-frontier>) · Anthropic
 - 2026-12-04 · [ARC-AGI-3 et la mémoire entre deux actions](<https://arcprize.org/blog/arc-prize-2026-results-analysis>) · ARC Prize
+
+## Trends
+
+Four rolling weeks by publication date. Counts reflect a partial archive. A dash marks an empty sample. A zero means no match in that sample.
+
+![Weekly topic and source counts](assets/trends.svg)
+
+[Counts and shares](docs/trends.md) · [Full history CSV](data/trends.csv)
 
 ## Coverage
 

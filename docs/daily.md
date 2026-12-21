@@ -28,3 +28,9 @@ Write docs/brief-YYYY-MM-DD.md for decision makers and the matching engineering 
 ## Ranking review
 
 Apply the [editorial rubric](methodology.md) to each new web story. Store its impact alone in score and its original publication date in date. Keep the evidence category and tags precise. For multiple accounts of one event, prefer one canonical record with secondary links. If separate records are necessary, give them the same stable event_id. Without it, the URL is the event key. Inspect docs/ranking.md after regeneration for duplicate events, missing evidence and unexpected exclusions. The daily briefing retains its own 24-hour window.
+
+## Weekly coverage
+
+The index refresh also rebuilds the four-week chart and full CSV from publication dates.
+Check each denominator before commenting on shifts. Mention retrospective additions,
+small samples and gaps. Do not infer adoption, market share or AGI progress from counts.

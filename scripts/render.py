@@ -6,6 +6,7 @@ from pathlib import Path
 
 from scripts.evidence import build
 from scripts.priority import selection
+from scripts.trends import trends
 from scripts.models import Article, Story
 
 
@@ -132,6 +133,11 @@ def dashboard(root: Path, history: list[dict], now: datetime) -> dict[Path, str]
         *lines, "", "## AGI Watch", "",
         "[How to interpret these results](docs/agi.md) · Latest evidence from the 30-day sample", "",
         *(watch or ["No qualifying studies in the current sample."]), "",
+        "## Trends", "",
+        "Four rolling weeks by publication date. Counts reflect a partial archive. "
+        "A dash marks an empty sample. A zero means no match in that sample.", "",
+        "![Weekly topic and source counts](assets/trends.svg)", "",
+        "[Counts and shares](docs/trends.md) · [Full history CSV](data/trends.csv)", "",
         "## Coverage", "",
         f"**{papers} papers** · **{len(tils)} personal notes** · **{labs} experiment folders** · Story window "
         f"from {cutoff} to {now.date().isoformat()}", "",
@@ -146,6 +152,7 @@ def dashboard(root: Path, history: list[dict], now: datetime) -> dict[Path, str]
                    readme, flags=re.S)
     return {
         **build(root, history),
+        **trends(root, history, now.date()),
         root / "docs/ranking.md": audit,
         root / "README.md": readme,
         root / "assets/providers.svg": svg_chart(Counter(i["source"] for i in recent),
