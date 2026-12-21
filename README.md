@@ -28,20 +28,20 @@ Codex generates the French briefings from public sources. I write the **Today I 
 
 ## Top 10
 
-Selected for engineering impact and recency. [Ranking method](docs/methodology.md)
+30 days · Up to two stories per source group. [Score breakdown](docs/ranking.md) · [Ranking method](docs/methodology.md)
 
-| Rank | Article | Source | Evidence | Date |
-|---:|---|---|---|---|
-| 1 | [Voyager ouvre un accès sélectif aux modèles internes](<https://openai.com/index/voyager>) | OpenAI | Official | 2026-12-21 |
-| 2 | [Claude change de constitution](<https://www.anthropic.com/news/updating-claudes-constitution>) | Anthropic | Official | 2026-12-21 |
-| 3 | [Puces IA et Chine — une proposition américaine à surveiller](<https://www.reuters.com/business/retail-consumer/how-new-us-bill-aims-limit-chip-access-chinas-ai-giants-2026-12-21/>) | Reuters | Reported | 2026-12-21 |
-| 4 | [KNIT — récupérer le passage manquant en RAG](<https://arxiv.org/abs/2612.30020>) | arXiv cs.CL | Preprint | 2026-12-21 |
-| 5 | [Des garde-fous sur la recherche automatisée en IA](<https://www.anthropic.com/news/expanding-safeguards-ai-research>) | Anthropic | Official | 2026-12-18 |
-| 6 | [Quand un agent obtient les points sans respecter la consigne](<https://metr.org/five-basic-questions-about-reward-hacking.pdf>) | METR | Research note | 2026-12-19 |
-| 7 | [Superviser les décisions expérimentales de Codex](<https://openai.com/index/human-oversight-of-ai-research>) | OpenAI | Research note | 2026-12-18 |
-| 8 | [AICC Bench — mesurer le délai avant la bonne réponse](<https://arxiv.org/abs/2612.30293>) | arXiv cs.CL | Preprint | 2026-12-21 |
-| 9 | [Gemini Helium vise les traitements à fort volume](<https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/>) | Google | Research note | 2026-12-18 |
-| 10 | [Mistral 5 Nano et Flash, deux modèles ouverts](<https://mistral.ai/news/mistral-5/>) | Mistral | Official | 2026-12-17 |
+| Rank | Article | Source | Evidence | Date | Score /100 |
+|---:|---|---|---|---|---:|
+| 1 | [Voyager ouvre un accès sélectif aux modèles internes](<https://openai.com/index/voyager>) | OpenAI | Official | 2026-12-21 | **96.4** |
+| 2 | [Des garde-fous sur la recherche automatisée en IA](<https://www.anthropic.com/news/expanding-safeguards-ai-research>) | Anthropic | Official | 2026-12-18 | **93.0** |
+| 3 | [KNIT — récupérer le passage manquant en RAG](<https://arxiv.org/abs/2612.30020>) | arXiv cs.CL | Preprint | 2026-12-21 | **92.6** |
+| 4 | [GPT-Ada et la simulation physique](<https://openai.com/index/gpt-ada-physics>) | OpenAI | Official | 2026-12-21 | **92.4** |
+| 5 | [Quand un agent obtient les points sans respecter la consigne](<https://metr.org/five-basic-questions-about-reward-hacking.pdf>) | METR | Research note | 2026-12-19 | **91.8** |
+| 6 | [Mistral 5 Nano et Flash, deux modèles ouverts](<https://mistral.ai/news/mistral-5/>) | Mistral | Official | 2026-12-17 | **91.6** |
+| 7 | [AICC Bench — mesurer le délai avant la bonne réponse](<https://arxiv.org/abs/2612.30293>) | arXiv cs.CL | Preprint | 2026-12-21 | **91.4** |
+| 8 | [Claude change de constitution](<https://www.anthropic.com/news/updating-claudes-constitution>) | Anthropic | Official | 2026-12-21 | **91.2** |
+| 9 | [Puces IA et Chine — une proposition américaine à surveiller](<https://www.reuters.com/business/retail-consumer/how-new-us-bill-aims-limit-chip-access-chinas-ai-giants-2026-12-21/>) | Reuters | Reported | 2026-12-21 | **91.0** |
+| 10 | [Gemini Helium vise les traitements à fort volume](<https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/>) | Google | Research note | 2026-12-18 | **90.8** |
 
 ## AGI Watch
 

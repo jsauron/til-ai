@@ -5,6 +5,7 @@ from html import escape
 from pathlib import Path
 
 from scripts.evidence import build
+from scripts.priority import selection
 from scripts.models import Article, Story
 
 
@@ -72,15 +73,13 @@ def svg_chart(counts: Counter, title: str) -> str:
 def dashboard(root: Path, history: list[dict], now: datetime) -> dict[Path, str]:
     cutoff = (now - timedelta(days=29)).date().isoformat()
     recent = [item for item in history if cutoff <= item["date"] <= now.date().isoformat()]
-    top = sorted(recent, key=lambda x: (
-        -(x["score"] - 2 * (now.date() - datetime.fromisoformat(x["date"]).date()).days),
-        x["url"]
-    ))[:10]
-    lines = ["| Rank | Article | Source | Evidence | Date |", "|---:|---|---|---|---|"]
+    top, audit = selection(recent, now.date())
+    lines = ["| Rank | Article | Source | Evidence | Date | Score /100 |",
+             "|---:|---|---|---|---|---:|"]
     for rank, item in enumerate(top, 1):
         title = md(item["title"]).replace("|", "&#124;")
         lines.append(f"| {rank} | [{title}](<{item['url']}>) | "
-                     f"{md(item['source'])} | {item.get('evidence','Pending')} | {item['date']} |")
+                     f"{md(item['source'])} | {item.get('evidence','Pending')} | {item['date']} | **{item['priority']:.1f}** |")
     if not top:
         lines = ["No stories in this window."]
 
@@ -129,7 +128,7 @@ def dashboard(root: Path, history: list[dict], now: datetime) -> dict[Path, str]
         "## Briefings", "", *brief, "",
         "[Archive](digests/) · [Research protocol](docs/daily.md)", "",
         "## Top 10", "",
-        "Selected for engineering impact and recency. [Ranking method](docs/methodology.md)", "",
+        "30 days · Up to two stories per source group. [Score breakdown](docs/ranking.md) · [Ranking method](docs/methodology.md)", "",
         *lines, "", "## AGI Watch", "",
         "[How to interpret these results](docs/agi.md) · Latest evidence from the 30-day sample", "",
         *(watch or ["No qualifying studies in the current sample."]), "",
@@ -147,6 +146,7 @@ def dashboard(root: Path, history: list[dict], now: datetime) -> dict[Path, str]
                    readme, flags=re.S)
     return {
         **build(root, history),
+        root / "docs/ranking.md": audit,
         root / "README.md": readme,
         root / "assets/providers.svg": svg_chart(Counter(i["source"] for i in recent),
                                                   "Published stories by source · 30 days"),
