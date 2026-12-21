@@ -106,7 +106,8 @@
       "url": "https://openai.com/index/human-oversight-of-ai-research",
       "tags": [
         "agents",
-        "evals"
+        "evals",
+        "agi"
       ],
       "score": 94
     },
@@ -235,7 +236,8 @@
       "url": "https://www.anthropic.com/news/risk-report-updates",
       "tags": [
         "security",
-        "evals"
+        "evals",
+        "agi"
       ],
       "score": 82
     },
@@ -268,7 +270,8 @@
       "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
       "tags": [
         "evals",
-        "research"
+        "research",
+        "agi"
       ],
       "score": 85
     },
@@ -471,6 +474,30 @@
       "score": 84,
       "date": "2026-12-08",
       "url": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0"
+    },
+    {
+      "date": "2026-12-19",
+      "source": "METR",
+      "title": "Quand un agent obtient les points sans respecter la consigne",
+      "url": "https://metr.org/five-basic-questions-about-reward-hacking.pdf",
+      "score": 92,
+      "tags": [
+        "agi",
+        "evals",
+        "agents"
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "source": "ARC Prize",
+      "title": "ARC-AGI-3 et la mémoire entre deux actions",
+      "url": "https://arcprize.org/blog/arc-prize-2026-results-analysis",
+      "score": 94,
+      "tags": [
+        "agi",
+        "evals",
+        "agents"
+      ]
     }
   ],
   "urls": [
@@ -516,7 +543,9 @@
     "https://www.reuters.com/business/retail-consumer/stmicroelectronics-strikes-multibillion-dollar-amazon-deal-ai-data-centre-laser-2026-12-16/",
     "https://aws.amazon.com/about-aws/whats-new/2026/11/gpt-daybreak-red-runtime-govcloud/",
     "https://www.anthropic.com/research/migrating-api-to-rust",
-    "https://github.com/vllm-project/vllm/releases/tag/v0.35.0"
+    "https://github.com/vllm-project/vllm/releases/tag/v0.35.0",
+    "https://metr.org/five-basic-questions-about-reward-hacking.pdf",
+    "https://arcprize.org/blog/arc-prize-2026-results-analysis"
   ],
   "last_success": null
 }

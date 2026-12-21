@@ -19,7 +19,7 @@ Add a row only after verifying official documentation; unknown fields remain unk
 | Provider | Model | Release date | Modalities | Access | Context | Pricing | Evidence |
 |---|---|---|---|---|---|---|---|
 
-The daily dashboard measures the collected RSS corpus; it does not measure progress toward AGI.
+The daily dashboard measures the selected publications; it does not measure progress toward AGI.
 
 ## Research map
 

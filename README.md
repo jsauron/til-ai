@@ -1,7 +1,7 @@
 # TIL AI
 
 **AI engineering radar & field notes**
-[Briefings](#briefings) · [Top 10](#top-10) · [Coverage](#coverage) · [Frontier AI](#frontier-ai) · [TIL](#today-i-learned) · [Lab](#engineering-lab)
+[Briefings](#briefings) · [Top 10](#top-10) · [Coverage](#coverage) · [AGI Watch](#agi-watch) · [TIL](#today-i-learned) · [Lab](#engineering-lab)
 
 [![License: MIT](https://img.shields.io/badge/code-MIT-blue.svg)](LICENSE)
 [![Content: CC BY 4.0](https://img.shields.io/badge/content-CC%20BY%204.0-blue.svg)](LICENSE-CONTENT.md)
@@ -34,15 +34,25 @@ Selected for engineering impact and recency. [Ranking method](docs/methodology.m
 | 3 | [Puces IA et Chine — une proposition américaine à surveiller](<https://www.reuters.com/business/retail-consumer/how-new-us-bill-aims-limit-chip-access-chinas-ai-giants-2026-12-21/>) | Reuters | 2026-12-21 |
 | 4 | [KNIT — récupérer le passage manquant en RAG](<https://arxiv.org/abs/2612.30020>) | arXiv cs.CL | 2026-12-21 |
 | 5 | [Des garde-fous sur la recherche automatisée en IA](<https://www.anthropic.com/news/expanding-safeguards-ai-research>) | Anthropic | 2026-12-18 |
-| 6 | [Superviser les décisions expérimentales de Codex](<https://openai.com/index/human-oversight-of-ai-research>) | OpenAI | 2026-12-18 |
-| 7 | [AICC Bench — mesurer le délai avant la bonne réponse](<https://arxiv.org/abs/2612.30293>) | arXiv cs.CL | 2026-12-21 |
-| 8 | [Gemini Helium vise les traitements à fort volume](<https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/>) | Google | 2026-12-18 |
-| 9 | [Mistral 5 Nano et Flash, deux modèles ouverts](<https://mistral.ai/news/mistral-5/>) | Mistral | 2026-12-17 |
-| 10 | [GPT-Ada et la simulation physique](<https://openai.com/index/gpt-ada-physics>) | OpenAI | 2026-12-21 |
+| 6 | [Quand un agent obtient les points sans respecter la consigne](<https://metr.org/five-basic-questions-about-reward-hacking.pdf>) | METR | 2026-12-19 |
+| 7 | [Superviser les décisions expérimentales de Codex](<https://openai.com/index/human-oversight-of-ai-research>) | OpenAI | 2026-12-18 |
+| 8 | [AICC Bench — mesurer le délai avant la bonne réponse](<https://arxiv.org/abs/2612.30293>) | arXiv cs.CL | 2026-12-21 |
+| 9 | [Gemini Helium vise les traitements à fort volume](<https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/>) | Google | 2026-12-18 |
+| 10 | [Mistral 5 Nano et Flash, deux modèles ouverts](<https://mistral.ai/news/mistral-5/>) | Mistral | 2026-12-17 |
+
+## AGI Watch
+
+[How to interpret these results](docs/agi.md) · Latest evidence from the 30-day sample
+
+- 2026-12-19 · [Quand un agent obtient les points sans respecter la consigne](<https://metr.org/five-basic-questions-about-reward-hacking.pdf>) · METR
+- 2026-12-18 · [Superviser les décisions expérimentales de Codex](<https://openai.com/index/human-oversight-of-ai-research>) · OpenAI
+- 2026-12-10 · [Mise à jour des évaluations de risque en R&D](<https://www.anthropic.com/news/risk-report-updates>) · Anthropic
+- 2026-12-04 · [Quels indicateurs pour suivre les modèles de pointe ?](<https://www.anthropic.com/research/measuring-capabilities-pacing-frontier>) · Anthropic
+- 2026-12-04 · [ARC-AGI-3 et la mémoire entre deux actions](<https://arcprize.org/blog/arc-prize-2026-results-analysis>) · ARC Prize
 
 ## Coverage
 
-**43 stories** · **19 sources** · **17 topics** from 2026-11-22 to 2026-12-21
+**45 stories** · **21 sources** · **18 topics** from 2026-11-22 to 2026-12-21
 
 This sample reflects editorial coverage. A story may have several topics.
 
@@ -56,7 +66,7 @@ This sample reflects editorial coverage. A story may have several topics.
 
 <!-- GENERATED:END -->
 
-## Frontier AI
+## Frontier AI research questions
 
 | Research question | Evidence to look for |
 |---|---|

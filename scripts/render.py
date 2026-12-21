@@ -109,12 +109,17 @@ def dashboard(root: Path, history: list[dict], now: datetime) -> dict[Path, str]
 
     sources = Counter(i["source"] for i in recent)
     tags = Counter(t for i in recent for t in i["tags"])
+    agi = sorted((i for i in recent if "agi" in i["tags"]), key=lambda i: i["date"], reverse=True)
+    watch = [f"- {i['date']} · [{md(i['title'])}](<{i['url']}>) · {md(i['source'])}" for i in agi[:5]]
     body = "\n".join([
         "## Briefings", "", *brief, "",
         "[Archive](digests/) · [Research protocol](docs/daily.md)", "",
         "## Top 10", "",
         "Selected for engineering impact and recency. [Ranking method](docs/methodology.md)", "",
-        *lines, "", "## Coverage", "",
+        *lines, "", "## AGI Watch", "",
+        "[How to interpret these results](docs/agi.md) · Latest evidence from the 30-day sample", "",
+        *(watch or ["No qualifying studies in the current sample."]), "",
+        "## Coverage", "",
         f"**{len(recent)} stories** · **{len(sources)} sources** · **{len(tags)} topics** "
         f"from {cutoff} to {now.date().isoformat()}", "",
         "This sample reflects editorial coverage. A story may have several topics.", "",

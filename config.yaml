@@ -8,7 +8,8 @@
   "max_feed_bytes": 3000000,
   "top_window_days": 30,
   "topics": {
-    "llms": ["llm", "language model", "reasoning", "transformer", "foundation model", "gpt", "claude", "gemini", "llama", "mistral", "agi", "deepseek", "qwen", "frontier model"],
+    "agi": ["agi", "artificial general intelligence", "arc-agi", "task horizon", "cross-domain transfer"],
+    "llms": ["llm", "language model", "reasoning", "transformer", "foundation model", "gpt", "claude", "gemini", "llama", "mistral", "deepseek", "qwen", "frontier model"],
     "rag": ["rag", "retrieval augmented", "retrieval-augmented", "embedding", "rerank", "graphrag", "vector search"],
     "fine-tuning": ["fine-tun", "finetun", "lora", "qlora", "sft", "dpo", "distillation"],
     "agents": ["agent", "tool calling", "tool use", "model context protocol", "mcp", "agentic", "a2a"],
