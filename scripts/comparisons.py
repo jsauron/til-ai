@@ -46,13 +46,17 @@ def chart(key: str, panel: dict) -> str:
 
 def comparisons(root: Path) -> tuple[list[str], dict[Path, str]]:
     data = json.loads((root / "data/comparisons.json").read_text())
+    def stamp(key: str) -> str:
+        value = data["verified"][key]
+        return value if value == data["checked"] else value + " · à revérifier"
+
     lines = ["## Modèles et coûts", "",
-             f"Tarifs standard en dollars américains, relevés le {data['checked']}. "
+             f"Tarifs standard en dollars américains · [Historique](data/releves/) · Contrôle du {data['checked']}. "
              "Entrée et sortie par million de jetons. Cliquez sur un fournisseur pour vérifier son tarif.", "",
-             "| Fournisseur | Modèle | Entrée | Sortie | 1 000 requêtes |", "|---|---|---:|---:|---:|"]
+             "| Fournisseur | Modèle | Entrée | Sortie | 1 000 requêtes | Vérifié le |", "|---|---|---:|---:|---:|---|"]
     for provider, model, incoming, outgoing in sorted(data["prices"], key=lambda r: cost(*r[2:])):
         lines.append(f"| [{provider}]({data['links'][provider]}) | {model} | {incoming} $ | "
-                     f"{outgoing} $ | **{fr(cost(incoming, outgoing))} $** |")
+                     f"{outgoing} $ | **{fr(cost(incoming, outgoing))} $** | {stamp(provider)} |")
     lines += ["", "Chaque requête comprend 2 000 jetons en entrée et 500 jetons facturés en sortie. "
               "Simulation en contexte court, hors cache, outils et suppléments. "
               "Comparez ensuite le coût par réponse correcte sur vos propres cas.", "",
@@ -63,7 +67,7 @@ def comparisons(root: Path) -> tuple[list[str], dict[Path, str]]:
     for key, panel in data["panels"].items():
         path = f"assets/comparaison-{key}.svg"
         assets[root / path] = chart(key, panel)
-        lines += [f"### {panel['title'].split(' · ')[0]}", "", f"![{panel['title']}]({path})", "",
+        lines += [f"### {panel['title'].split(' · ')[0]}", "", f"Vérifié le {stamp(key)}", "", f"![{panel['title']}]({path})", "",
                   f"{panel['note']} [Protocole et résultats]({panel['source']})", ""]
         if key == "agi":
             lines.extend(["[Dernières publications sur l’AGI](docs/statistiques.md#veille-agi)", ""])

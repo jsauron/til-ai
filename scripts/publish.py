@@ -6,6 +6,7 @@ from datetime import date, datetime, time, timedelta, UTC
 from pathlib import Path
 from urllib.parse import urlsplit
 
+from scripts.references import CURRENT, archive, reviewed
 from scripts.render import dashboard
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -69,7 +70,14 @@ def main() -> None:
     require(logs == json.loads(git("show", "HEAD:" + checks)), "Search archive changed")
     validate(old, new, log, day, (ROOT / issue).read_text(), (ROOT / brief).read_text())
     outputs = dashboard(ROOT, new["history"], datetime.combine(day, time(6), UTC))
-    paths = [issue, brief, state, checks]
+    previous = json.loads(git("show", "HEAD:" + CURRENT))
+    current = json.loads((ROOT / CURRENT).read_text())
+    verified = {k for k, v in current["verified"].items() if v == key}
+    require(reviewed(previous, current, day, verified) == current, "Invalid daily review")
+    snapshot = archive(day)
+    require(not git("ls-tree", "--name-only", "HEAD", "--", snapshot), "Existing snapshot")
+    require(json.loads((ROOT / snapshot).read_text()) == current, "Mismatched snapshot")
+    paths = [issue, brief, state, checks, CURRENT, snapshot]
     for path, content in outputs.items():
         require(path.read_text() == content, f"Stale output {path.name}")
         paths.append(str(path.relative_to(ROOT)))

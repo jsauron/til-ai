@@ -1,6 +1,6 @@
 ![TIL AI — Jeanne Sauron, veille et carnet de terrain en IA](assets/cover.svg)
 
-[À retenir](#bulletins) · [Modèles et coûts](#modèles-et-coûts) · [AGI](#agi) · [Ajustement fin](#ajustement-fin) · [RAG](#rag) · [LLM](#llm) · [Top 10](#top-10) · [Laboratoire](#laboratoire)
+[À retenir](#bulletins) · [Modèles et coûts](#modèles-et-coûts) · [AGI](#agi) · [Ajustement fin](#ajustement-fin) · [RAG](#rag) · [LLM](#llm) · [Top 10](#top-10)
 
 [![Licence du code MIT](https://img.shields.io/badge/code-MIT-blue.svg)](LICENSE)
 [![Licence des textes CC BY 4.0](https://img.shields.io/badge/textes-CC%20BY%204.0-blue.svg)](LICENSE-CONTENT.md)
@@ -24,15 +24,15 @@ Codex prépare la veille à 6 h UTC à partir de sources publiques. La publicati
 
 ## Modèles et coûts
 
-Tarifs standard en dollars américains, relevés le 2026-12-21. Entrée et sortie par million de jetons. Cliquez sur un fournisseur pour vérifier son tarif.
+Tarifs standard en dollars américains · [Historique](data/releves/) · Contrôle du 2026-12-21. Entrée et sortie par million de jetons. Cliquez sur un fournisseur pour vérifier son tarif.
 
-| Fournisseur | Modèle | Entrée | Sortie | 1 000 requêtes |
-|---|---|---:|---:|---:|
-| [OpenAI](https://developers.openai.com/api/docs/pricing) | GPT-6.2 Sol | 2 $ | 10 $ | **9,0 $** |
-| [Anthropic](https://platform.claude.com/docs/en/about-claude/pricing) | Claude Sonnet 5.5 | 2 $ | 10 $ | **9,0 $** |
-| [Google](https://ai.google.dev/gemini-api/docs/pricing#gemini-4-carbon) | Gemini 4 Carbon | 4 $ | 20 $ | **18,0 $** |
-| [Anthropic](https://platform.claude.com/docs/en/about-claude/pricing) | Claude Fable 5.2 | 8 $ | 40 $ | **36,0 $** |
-| [OpenAI](https://developers.openai.com/api/docs/pricing) | GPT-6.3 Astra | 8 $ | 40 $ | **36,0 $** |
+| Fournisseur | Modèle | Entrée | Sortie | 1 000 requêtes | Vérifié le |
+|---|---|---:|---:|---:|---|
+| [OpenAI](https://developers.openai.com/api/docs/pricing) | GPT-6.2 Sol | 2 $ | 10 $ | **9,0 $** | 2026-12-21 |
+| [Anthropic](https://platform.claude.com/docs/en/about-claude/pricing) | Claude Sonnet 5.5 | 2 $ | 10 $ | **9,0 $** | 2026-12-21 |
+| [Google](https://ai.google.dev/gemini-api/docs/pricing#gemini-4-carbon) | Gemini 4 Carbon | 4 $ | 20 $ | **18,0 $** | 2026-12-21 |
+| [Anthropic](https://platform.claude.com/docs/en/about-claude/pricing) | Claude Fable 5.2 | 8 $ | 40 $ | **36,0 $** | 2026-12-21 |
+| [OpenAI](https://developers.openai.com/api/docs/pricing) | GPT-6.3 Astra | 8 $ | 40 $ | **36,0 $** | 2026-12-21 |
 
 Chaque requête comprend 2 000 jetons en entrée et 500 jetons facturés en sortie. Simulation en contexte court, hors cache, outils et suppléments. Comparez ensuite le coût par réponse correcte sur vos propres cas.
 
@@ -42,6 +42,8 @@ Chaque graphique répond à une question distincte. Les barres vont de 0 à 100.
 
 ### AGI
 
+Vérifié le 2026-12-21
+
 ![AGI · Résolution de tâches interactives](assets/comparaison-agi.svg)
 
 GPT-6.3 Astra dépasse GPT-6.2 Astra de 12,7 points dans ce protocole. Les budgets diffèrent. Ce test ne mesure ni la distance à l’AGI ni l’autonomie en production. [Protocole et résultats](https://arcprize.org/leaderboard)
@@ -50,17 +52,23 @@ GPT-6.3 Astra dépasse GPT-6.2 Astra de 12,7 points dans ce protocole. Les budge
 
 ### Ajustement fin
 
+Vérifié le 2026-12-21
+
 ![Ajustement fin · Entraînement complet ou LoRA](assets/comparaison-adaptation.svg)
 
 Sur GPT-2 Medium, LoRA entraîne 0,35 million de paramètres contre 354,92 millions pour l’ajustement complet. Le tableau 3 de l’étude LoRA reprend les références complètes de travaux antérieurs. Cette expérience historique ne prédit pas le gain sur un modèle récent. [Protocole et résultats](https://arxiv.org/html/2106.09685v2)
 
 ### RAG
 
+Vérifié le 2026-12-21
+
 ![RAG · Retrouver tous les passages nécessaires](assets/comparaison-rag.svg)
 
 La recherche hybride gagne le plus, tandis que PropRAG conserve le meilleur résultat final. Le tableau 22 de cette prépublication mesure la présence des passages nécessaires parmi les cinq retenus. La qualité de la réponse finale reste à tester. [Protocole et résultats](https://arxiv.org/html/2612.30020v1)
 
 ### LLM
+
+Vérifié le 2026-12-21
 
 ![LLM · Connaissances et raisonnement](assets/comparaison-llm.svg)
 
@@ -86,16 +94,6 @@ Priorité de lecture sur 30 jours · Deux articles maximum par groupe de sources
 [Tendances et couverture](docs/statistiques.md) · [Archives](digests/) · [Méthode de veille](docs/daily.md)
 
 <!-- GENERATED:END -->
-
-## Laboratoire
-
-[Modèle de fiche expérimentale](experiments/_TEMPLATE.md) · [Index des expériences](experiments/README.md)
-
-### Pistes issues du premier bulletin
-
-- **RAG** — À taille de contexte constante, [KNIT](https://arxiv.org/abs/2612.30020) retrouve-t-il tous les passages nécessaires à un raisonnement en plusieurs étapes ?
-- **Voix** — À partir d’[AICC Bench](https://arxiv.org/abs/2612.30293), comparer le délai avant le premier son et le délai avant la première réponse correcte.
-- **Agents** — [Déplacer une erreur entre deux traces d’exécution](https://arxiv.org/abs/2612.30344) et vérifier si le diagnostic identifie son nouvel emplacement.
 
 <details>
 <summary>Sources, méthode et documentation</summary>

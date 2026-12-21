@@ -1,0 +1,19 @@
+#!/bin/sh
+set -eu
+# Check the staged version only. Never stage unrelated local work.
+tmp=$(mktemp -d)
+trap 'rm -rf "$tmp"' EXIT
+git checkout-index --prefix="$tmp/" -- scripts/__init__.py scripts/comparisons.py data/comparisons.json README.md assets/comparaison-*.svg
+cd "$tmp"
+python3.12 - <<'PY'
+import json
+from pathlib import Path
+from scripts.comparisons import comparisons
+
+root = Path.cwd()
+lines, assets = comparisons(root)
+if "\n".join(lines) not in (root / "README.md").read_text() or any(
+    path.read_text() != svg for path, svg in assets.items()
+):
+    raise SystemExit("Comparaisons périmées. Régénérer avec python3.12 -m scripts.main --index-only et indexer les fichiers.")
+PY

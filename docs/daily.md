@@ -53,7 +53,22 @@ Only the final command commits and pushes. Report success only after matching th
 
 ## Comparaisons du README
 
-Les graphiques et les simulations reprennent le relevé daté de data/comparisons.json.
-La régénération ne rafraîchit pas les valeurs. Signaler les changements de prix et de protocole
-dans le bulletin. Préparer séparément la mise à jour des références après vérification des
-sources, des versions et des unités. Ne pas modifier la date de relevé sans nouvelle vérification.
+À chaque veille, ouvrir les liens de data/comparisons.json et rechercher les nouvelles versions.
+Contrôler chaque prix par million de jetons en contexte court, hors cache, et chaque résultat
+avec sa version, sa métrique et son protocole. Comparer les lignes du classement ARC-AGI-3
+standard et les études originales. Ne pas substituer une étude incompatible à la série.
+Documenter les écarts et les échecs dans le bulletin. Un changement de date seul ne suffit pas.
+
+Pour une nouvelle édition, copier data/comparisons.json dans un fichier temporaire hors dépôt.
+Y reporter les nouvelles valeurs confirmées, les liens et les conclusions corrigées.
+Laisser chaque rubrique non vérifiée intacte. Avant la reconstruction de l’index, exécuter
+la commande suivante en retirant de la liste chaque clé dont une valeur reste incertaine.
+
+```sh
+python3.12 -m scripts.references AAAA-MM-JJ /chemin/candidat.json --verified OpenAI Google Anthropic agi adaptation rag llm
+```
+
+Le script date les rubriques contrôlées et crée un relevé dans data/releves/.
+Une clé omise conserve sa date avec un avertissement. La publication compare le relevé,
+les données et les graphiques. Conserver les anciens relevés et les notes TIL.
+Le README ne doit pas comporter de rubrique Laboratoire.
