@@ -1,0 +1,6 @@
+<?xml version="1.0"?>
+<rss version="2.0"><channel><title>Synthetic fixture</title><link>https://example.org</link>
+<item><title>Example: evaluating a retrieval-augmented generation pipeline</title><link>https://example.org/rag?utm_source=sample</link><pubDate>Sun, 20 Dec 2026 18:00:00 GMT</pubDate><description>Fictional test fixture about RAG evaluation and reranking; not a real news article.</description></item>
+<item><title>Example: coding agent latency benchmark</title><link>https://example.org/agents</link><pubDate>Sun, 20 Dec 2026 20:00:00 GMT</pubDate><description>Synthetic fixture about inference latency and evaluation.</description></item>
+<item><title>Cryptocurrency exchange and LLM</title><link>https://example.org/excluded</link><pubDate>Sun, 20 Dec 2026 22:00:00 GMT</pubDate><description>Excluded by policy.</description></item>
+</channel></rss>

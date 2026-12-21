@@ -1,0 +1,25 @@
+{
+  "lookback_hours": 36,
+  "max_catchup_hours": 168,
+  "max_candidates": 30,
+  "max_topics": 8,
+  "max_input_chars": 42000,
+  "max_output_tokens": 4000,
+  "max_feed_bytes": 3000000,
+  "top_window_days": 30,
+  "topics": {
+    "llms": ["llm", "language model", "reasoning", "transformer", "foundation model", "gpt", "claude", "gemini", "llama", "mistral", "agi", "deepseek", "qwen", "frontier model"],
+    "rag": ["rag", "retrieval augmented", "retrieval-augmented", "embedding", "rerank", "graphrag", "vector search"],
+    "fine-tuning": ["fine-tun", "finetun", "lora", "qlora", "sft", "dpo", "distillation"],
+    "agents": ["agent", "tool calling", "tool use", "model context protocol", "mcp", "agentic", "a2a"],
+    "ai-coding": ["coding agent", "codex", "claude code", "copilot", "ai coding", "cursor"],
+    "evals": ["benchmark", "evaluation", "evals", "hallucination", "swe-bench", "reliability"],
+    "llm-ops": ["observability", "llmops", "llm-ops", "deployment", "monitoring"],
+    "inference": ["inference", "quantization", "kv cache", "latency", "vllm", "token cost"],
+    "security": ["prompt injection", "guardrail", "ai safety", "model safety", "jailbreak", "alignment"],
+    "multimodal": ["multimodal", "vision model", "speech model", "transcription", "realtime", "text-to-image"],
+    "ai-architecture": ["orchestration", "context engineering", "model architecture", "mixture of experts"],
+    "ai-product": ["ai adoption", "ai product", "ai governance", "ai roi"]
+  },
+  "excluded": ["crypto exchange", "cryptocurrency exchange", "binance", "coinbase", "kraken exchange", "okx", "bybit"]
+}

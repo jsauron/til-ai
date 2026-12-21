@@ -1,0 +1,19 @@
+{
+  "sources": [
+    {"name":"OpenAI","url":"https://openai.com/news/rss.xml","type":"official","weight":5},
+    {"name":"Google DeepMind","url":"https://deepmind.google/blog/rss.xml","type":"official","weight":5},
+    {"name":"Mistral AI","url":"https://mistral.ai/news/rss","type":"official","weight":5},
+    {"name":"Hugging Face","url":"https://huggingface.co/blog/feed.xml","type":"official","weight":5},
+    {"name":"Anthropic Engineering","url":"https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_engineering.xml","type":"community","weight":4},
+    {"name":"Anthropic News","url":"https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_news.xml","type":"community","weight":4},
+    {"name":"Meta AI (coverage)","url":"https://news.google.com/rss/search?q=Meta+AI+Llama+research&hl=en-US&gl=US&ceid=US:en","type":"aggregator","weight":2},
+    {"name":"arXiv cs.CL","url":"https://rss.arxiv.org/rss/cs.CL","type":"preprint","weight":4},
+    {"name":"arXiv cs.LG","url":"https://rss.arxiv.org/rss/cs.LG","type":"preprint","weight":4},
+    {"name":"arXiv cs.AI","url":"https://rss.arxiv.org/rss/cs.AI","type":"preprint","weight":4},
+    {"name":"Simon Willison","url":"https://simonwillison.net/atom/everything/","type":"engineering","weight":4},
+    {"name":"GitHub Changelog","url":"https://github.blog/changelog/feed/","type":"official","weight":4},
+    {"name":"Hacker News","url":"https://news.ycombinator.com/rss","type":"community","weight":2},
+    {"name":"vLLM Releases","url":"https://github.com/vllm-project/vllm/releases.atom","type":"official","weight":4},
+    {"name":"LangChain Blog","url":"https://blog.langchain.com/rss/","type":"engineering","weight":3}
+  ]
+}
