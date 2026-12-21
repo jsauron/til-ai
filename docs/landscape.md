@@ -20,3 +20,18 @@ Add a row only after verifying official documentation; unknown fields remain unk
 |---|---|---|---|---|---|---|---|
 
 The daily dashboard measures the collected RSS corpus; it does not measure progress toward AGI.
+
+## Research map
+
+```mermaid
+flowchart LR
+  A[Frontier AI] --> B[Models and reasoning]
+  A --> C[Agent autonomy and tools]
+  A --> D[Multimodal systems]
+  A --> E[Efficiency and infrastructure]
+  A --> F[Evaluation and safety]
+  B --> G[OpenAI / Anthropic / DeepMind / open-weight labs]
+  C --> H[MCP / orchestration / coding agents]
+  E --> I[Inference / hardware / caching]
+  F --> J[Benchmarks / security / reliability]
+```

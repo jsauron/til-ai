@@ -46,11 +46,12 @@ def digest(date: str, stories: list[Story], articles: list[Article], mode: str,
 
 
 def svg_chart(counts: Counter, title: str) -> str:
+    accent = "#58d6bd" if "source" in title else "#91baff"
     rows = counts.most_common(12)
     height = 68 + 32 * max(1, len(rows))
     parts = [f'<svg xmlns="http://www.w3.org/2000/svg" width="780" height="{height}" '
              f'viewBox="0 0 780 {height}" role="img" aria-label="{escape(title)}">',
-             f'<rect width="780" height="{height}" rx="14" fill="#101722"/>',
+             f'<rect width="780" height="{height}" rx="14" fill="#101820"/>',
              f'<text x="24" y="34" fill="#f3f5f7" font-size="18" '
              f'font-family="sans-serif">{escape(title)}</text>']
     peak = max(counts.values(), default=1)
@@ -59,43 +60,67 @@ def svg_chart(counts: Counter, title: str) -> str:
     for i, (name, value) in enumerate(rows):
         y = 52 + i * 32
         width = 410 * value / peak
-        parts += [f'<text x="24" y="{y+17}" fill="#dbe4ed" font-size="13" '
-                  f'font-family="sans-serif">{escape(str(name)[:35])}</text>',
-                  f'<rect x="295" y="{y}" width="{width:.1f}" height="22" rx="4" fill="#60a5fa"/>',
+        parts += [f'<text x="24" y="{y+17}" fill="#dbe4ed" font-size="16" '
+                  f'font-family="sans-serif">{escape(str(name)[:26])}</text>',
+                  f'<rect x="295" y="{y+4}" width="{width:.1f}" height="15" rx="4" fill="{accent}"/>',
                   f'<text x="{305+width:.1f}" y="{y+16}" fill="#f3f5f7" '
-                  f'font-size="13">{value}</text>']
+                  f'font-size="16">{value}</text>']
     return "\n".join(parts + ["</svg>"]) + "\n"
 
 
 def dashboard(root: Path, history: list[dict], now: datetime) -> dict[Path, str]:
     cutoff = (now - timedelta(days=29)).date().isoformat()
-    recent = [item for item in history if item["date"] >= cutoff]
+    recent = [item for item in history if cutoff <= item["date"] <= now.date().isoformat()]
     top = sorted(recent, key=lambda x: (
         -(x["score"] - 2 * (now.date() - datetime.fromisoformat(x["date"]).date()).days),
         x["url"]
     ))[:10]
-    lines = ["| Date | Article | Source | Editorial score |",
-             "|---|---|---|---:|"]
-    for item in top:
-        lines.append(f"| {item['date']} | [{md(item['title'])}](<{item['url']}>) | "
-                     f"{md(item['source'])} | {item['score']} |")
+    lines = ["| Rank | Article | Source | Date |", "|---:|---|---|---|"]
+    for rank, item in enumerate(top, 1):
+        title = md(item["title"]).replace("|", "&#124;")
+        lines.append(f"| {rank} | [{title}](<{item['url']}>) | "
+                     f"{md(item['source'])} | {item['date']} |")
     if not top:
-        lines = ["No published stories yet."]
-    digest_paths = sorted(root.glob("digests/*/*/*.md"), reverse=True)[:7]
-    index = [f"- [{path.stem}]({path.relative_to(root).as_posix()})" for path in digest_paths]
-    tils = sorted(root.glob("til/*/*.md"))
-    til_index = [f"- [{path.stem.replace('-', ' ')}]({path.relative_to(root).as_posix()}) "
-                 f"· {path.parent.name}" for path in tils if not path.name.startswith("_")]
+        lines = ["No stories in this window."]
+
+    paths = sorted(root.glob("digests/*/*/*.md"), reverse=True)[:7]
+    issues = [f"[{p.stem}]({p.relative_to(root).as_posix()})" for p in paths]
+    brief = [f"**Latest edition · {issues[0]}**"] if issues else ["No editions yet."]
+    if paths:
+        headings = re.findall(r"^#{2,3} (\[.*?\]\(https?://.*?\))$",
+                              paths[0].read_text(), re.M)
+        brief.extend(["", *[f"- {heading}" for heading in headings[:3]]])
+    if len(issues) > 1:
+        brief.extend(["", "Earlier editions · " + " · ".join(issues[1:])])
+
+    tils = sorted(p for p in root.glob("til/*/*.md") if not p.name.startswith("_"))
+    notes = ["[Write a note](til/_TEMPLATE.md) · No personal notes published yet."]
+    if tils:
+        notes = []
+        for theme in sorted({p.parent.name for p in tils}):
+            notes.extend([f"### {theme}", ""])
+            for path in tils:
+                if path.parent.name == theme:
+                    heading = re.search(r"^# (.+)$", path.read_text(), re.M)
+                    label = heading[1] if heading else path.stem.replace("-", " ")
+                    notes.append(f"- [{md(label)}]({path.relative_to(root).as_posix()})")
+            notes.append("")
+        notes.append("![Notes by topic](assets/learning.svg)")
+
+    sources = Counter(i["source"] for i in recent)
+    tags = Counter(t for i in recent for t in i["tags"])
     body = "\n".join([
-        "## Global AI Top 10", "",
-        "Selected over 30 days. Ranking subtracts two points per day of age from the editorial score shown below.",
-        "", *lines, "", "## AI landscape activity (30 days)", "",
-        "![Story coverage by source](assets/providers.svg)",
-        "![Topics covered](assets/topics.svg)", "",
-        "Counts represent sampled published stories, not provider performance.",
-        "", "## Latest seven digests", "", *(index or ["No digests yet."]),
-        "", "## Today I Learned", "", *(til_index or ["No personal notes yet."]),
-        "", "![Personal TILs by topic](assets/learning.svg)", ""
+        "## Briefings", "", *brief, "",
+        "[Archive](digests/) · [Research protocol](docs/daily.md)", "",
+        "## Top 10", "",
+        "Selected for engineering impact and recency. [Ranking method](docs/methodology.md)", "",
+        *lines, "", "## Coverage", "",
+        f"**{len(recent)} stories** · **{len(sources)} sources** · **{len(tags)} topics** "
+        f"from {cutoff} to {now.date().isoformat()}", "",
+        "This sample reflects editorial coverage. A story may have several topics.", "",
+        "![Stories by source](assets/providers.svg)", "",
+        "![Stories by topic](assets/topics.svg)", "",
+        "## Today I Learned", "", *notes, ""
     ])
     readme = (root / "README.md").read_text()
     readme = re.sub(r"<!-- GENERATED:START -->.*?<!-- GENERATED:END -->",
