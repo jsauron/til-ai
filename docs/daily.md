@@ -34,3 +34,19 @@ Apply the [editorial rubric](methodology.md) to each new web story. Store its im
 The index refresh also rebuilds the four-week chart and full CSV from publication dates.
 Check each denominator before commenting on shifts. Mention retrospective additions,
 small samples and gaps. Do not infer adoption, market share or AGI progress from counts.
+
+## Publication gate
+
+Start on a clean main branch synchronized with jsauron/til-ai. If unavailable, deliver the briefing in chat and report the blocker. Never discard changes or force a push. Skip existing editions and empty selections.
+
+Use a half-open UTC window ending at 06:00. Append only verified new records. Store the source timestamp with timezone in published_at, its UTC date in date and the ISO cutoff in the dated checks entry under cutoff. Keep date-only sources outside the timed selection unless a timestamp is verified. Include the edition date in both documents, every selected URL in the digest and at least one in the executive brief. Review facts and links manually. The script checks structure and dates only.
+
+Replace YYYY-MM-DD with the edition date in these commands.
+
+```sh
+python3.12 -m scripts.main --index-only --now YYYY-MM-DDT06:00:00Z
+python3.12 -m scripts.publish YYYY-MM-DD
+python3.12 -m scripts.publish YYYY-MM-DD --publish
+```
+
+Only the final command commits and pushes. Report success only after matching the remote SHA. If interrupted after committing, compare local and remote before retrying the same commit. Never regenerate a second edition.

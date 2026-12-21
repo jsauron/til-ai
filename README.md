@@ -8,7 +8,7 @@
 
 I'm Jeanne Sauron, an AI Solutions Engineer. I track changes in language models, retrieval, fine-tuning and coding agents to decide which claims are worth testing.
 
-Codex generates the French briefings from public sources. I write the **Today I Learned** notes myself. Briefings currently run on demand and may contain errors.
+Codex generates the French briefings from public sources. I write the **Today I Learned** notes myself. Daily research is scheduled for 06:00 UTC. Publication depends on repository access. Verify claims against the linked sources.
 
 <!-- GENERATED:START -->
 
