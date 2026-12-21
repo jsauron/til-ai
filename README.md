@@ -42,7 +42,7 @@ Selected for engineering impact and recency. [Ranking method](docs/methodology.m
 
 ## Coverage
 
-**32 stories** · **11 sources** · **13 topics** from 2026-11-22 to 2026-12-21
+**43 stories** · **19 sources** · **17 topics** from 2026-11-22 to 2026-12-21
 
 This sample reflects editorial coverage. A story may have several topics.
 

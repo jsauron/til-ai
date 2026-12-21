@@ -349,6 +349,128 @@
         "evals"
       ],
       "score": 82
+    },
+    {
+      "source": "DeepSeek",
+      "title": "DeepSeek V4.1 Flash change de version",
+      "tags": [
+        "inference",
+        "llms"
+      ],
+      "score": 90,
+      "date": "2026-12-14",
+      "url": "https://api-docs.deepseek.com/updates/"
+    },
+    {
+      "source": "Qwen",
+      "title": "Qwen-SVG unifie image, langage et audio par le code",
+      "tags": [
+        "multimodal",
+        "research"
+      ],
+      "score": 85,
+      "date": "2026-12-09",
+      "url": "https://qwen.ai/blog?id=qwen-svg"
+    },
+    {
+      "source": "xAI",
+      "title": "Grok 1.6T documente son corpus d’entraînement",
+      "tags": [
+        "governance",
+        "llms"
+      ],
+      "score": 80,
+      "date": "2026-12-11",
+      "url": "https://media.x.ai/v1/website/public-summary-of-training-content-for-grok-1.6t-aeab7182.pdf#page=1"
+    },
+    {
+      "source": "arXiv",
+      "title": "Fair-LoRA évalue les écarts entre sous-groupes",
+      "tags": [
+        "fine-tuning",
+        "multimodal",
+        "evals"
+      ],
+      "score": 86,
+      "date": "2026-12-18",
+      "url": "https://arxiv.org/abs/2612.29898"
+    },
+    {
+      "source": "CNIL",
+      "title": "Décisions automatisées : comment qualifier un parcours réel ?",
+      "tags": [
+        "governance",
+        "ai-product"
+      ],
+      "score": 89,
+      "date": "2026-12-11",
+      "url": "https://cnil.fr/fr/decisions-automatisees-quelles-regles"
+    },
+    {
+      "source": "FTC",
+      "title": "Gemini et les contrôles parentaux : accord annoncé aux États-Unis",
+      "tags": [
+        "governance",
+        "ai-product"
+      ],
+      "score": 92,
+      "date": "2026-12-16",
+      "url": "https://www.ftc.gov/legal-library/browse/cases-proceedings/2423011-google-gemini"
+    },
+    {
+      "source": "Commission européenne",
+      "title": "UE : entrée en application d’une interdiction ciblée sur les images intimes",
+      "tags": [
+        "governance",
+        "security"
+      ],
+      "score": 88,
+      "date": "2026-12-02",
+      "url": "https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply"
+    },
+    {
+      "source": "Reuters",
+      "title": "STMicroelectronics approvisionnera Amazon en composants optiques",
+      "tags": [
+        "infrastructure",
+        "business"
+      ],
+      "score": 82,
+      "date": "2026-12-16",
+      "url": "https://www.reuters.com/business/retail-consumer/stmicroelectronics-strikes-multibillion-dollar-amazon-deal-ai-data-centre-laser-2026-12-16/"
+    },
+    {
+      "source": "AWS",
+      "title": "Bedrock Runtime étend son offre dans AWS GovCloud",
+      "tags": [
+        "llm-ops",
+        "governance"
+      ],
+      "score": 72,
+      "date": "2026-11-24",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/gpt-daybreak-red-runtime-govcloud/"
+    },
+    {
+      "source": "Anthropic",
+      "title": "Migration de l’API Messages vers Rust",
+      "tags": [
+        "llm-ops",
+        "inference"
+      ],
+      "score": 80,
+      "date": "2026-11-25",
+      "url": "https://www.anthropic.com/research/migrating-api-to-rust"
+    },
+    {
+      "source": "vLLM",
+      "title": "vLLM 0.35.0 et la maintenance du serveur d’inférence",
+      "tags": [
+        "llm-ops",
+        "security"
+      ],
+      "score": 84,
+      "date": "2026-12-08",
+      "url": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0"
     }
   ],
   "urls": [
@@ -383,7 +505,18 @@
     "https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents/",
     "https://www.linuxfoundation.org/press/overture-maps-foundation-brings-planetary-scale-trusted-geospatial-data-to-new-nvidia-geonemo-agentic-ai-toolkit",
     "https://aws.amazon.com/blogs/aws/aws-builds-new-paths-from-idea-to-app-for-developers/",
-    "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/"
+    "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
+    "https://api-docs.deepseek.com/updates/",
+    "https://qwen.ai/blog?id=qwen-svg",
+    "https://media.x.ai/v1/website/public-summary-of-training-content-for-grok-1.6t-aeab7182.pdf#page=1",
+    "https://arxiv.org/abs/2612.29898",
+    "https://cnil.fr/fr/decisions-automatisees-quelles-regles",
+    "https://www.ftc.gov/legal-library/browse/cases-proceedings/2423011-google-gemini",
+    "https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply",
+    "https://www.reuters.com/business/retail-consumer/stmicroelectronics-strikes-multibillion-dollar-amazon-deal-ai-data-centre-laser-2026-12-16/",
+    "https://aws.amazon.com/about-aws/whats-new/2026/11/gpt-daybreak-red-runtime-govcloud/",
+    "https://www.anthropic.com/research/migrating-api-to-rust",
+    "https://github.com/vllm-project/vllm/releases/tag/v0.35.0"
   ],
   "last_success": null
 }

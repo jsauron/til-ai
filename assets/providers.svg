@@ -1,27 +1,27 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="780" height="420" viewBox="0 0 780 420" role="img" aria-label="Published stories by source · 30 days">
-<rect width="780" height="420" rx="14" fill="#101820"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="676" viewBox="0 0 780 676" role="img" aria-label="Published stories by source · 30 days">
+<rect width="780" height="676" rx="14" fill="#101820"/>
 <text x="24" y="34" fill="#f3f5f7" font-size="18" font-family="sans-serif">Published stories by source · 30 days</text>
 <text x="24" y="69" fill="#dbe4ed" font-size="16" font-family="sans-serif">OpenAI</text>
 <rect x="295" y="56" width="410.0" height="15" rx="4" fill="#58d6bd"/>
 <text x="715.0" y="68" fill="#f3f5f7" font-size="16">8</text>
-<text x="24" y="101" fill="#dbe4ed" font-size="16" font-family="sans-serif">arXiv cs.CL</text>
-<rect x="295" y="88" width="256.2" height="15" rx="4" fill="#58d6bd"/>
-<text x="561.2" y="100" fill="#f3f5f7" font-size="16">5</text>
-<text x="24" y="133" fill="#dbe4ed" font-size="16" font-family="sans-serif">Anthropic</text>
+<text x="24" y="101" fill="#dbe4ed" font-size="16" font-family="sans-serif">Anthropic</text>
+<rect x="295" y="88" width="307.5" height="15" rx="4" fill="#58d6bd"/>
+<text x="612.5" y="100" fill="#f3f5f7" font-size="16">6</text>
+<text x="24" y="133" fill="#dbe4ed" font-size="16" font-family="sans-serif">arXiv cs.CL</text>
 <rect x="295" y="120" width="256.2" height="15" rx="4" fill="#58d6bd"/>
 <text x="561.2" y="132" fill="#f3f5f7" font-size="16">5</text>
 <text x="24" y="165" fill="#dbe4ed" font-size="16" font-family="sans-serif">Mistral</text>
 <rect x="295" y="152" width="205.0" height="15" rx="4" fill="#58d6bd"/>
 <text x="510.0" y="164" fill="#f3f5f7" font-size="16">4</text>
 <text x="24" y="197" fill="#dbe4ed" font-size="16" font-family="sans-serif">AWS</text>
-<rect x="295" y="184" width="153.8" height="15" rx="4" fill="#58d6bd"/>
-<text x="458.8" y="196" fill="#f3f5f7" font-size="16">3</text>
-<text x="24" y="229" fill="#dbe4ed" font-size="16" font-family="sans-serif">Google</text>
+<rect x="295" y="184" width="205.0" height="15" rx="4" fill="#58d6bd"/>
+<text x="510.0" y="196" fill="#f3f5f7" font-size="16">4</text>
+<text x="24" y="229" fill="#dbe4ed" font-size="16" font-family="sans-serif">Reuters</text>
 <rect x="295" y="216" width="102.5" height="15" rx="4" fill="#58d6bd"/>
 <text x="407.5" y="228" fill="#f3f5f7" font-size="16">2</text>
-<text x="24" y="261" fill="#dbe4ed" font-size="16" font-family="sans-serif">Reuters</text>
-<rect x="295" y="248" width="51.2" height="15" rx="4" fill="#58d6bd"/>
-<text x="356.2" y="260" fill="#f3f5f7" font-size="16">1</text>
+<text x="24" y="261" fill="#dbe4ed" font-size="16" font-family="sans-serif">Google</text>
+<rect x="295" y="248" width="102.5" height="15" rx="4" fill="#58d6bd"/>
+<text x="407.5" y="260" fill="#f3f5f7" font-size="16">2</text>
 <text x="24" y="293" fill="#dbe4ed" font-size="16" font-family="sans-serif">Meta</text>
 <rect x="295" y="280" width="51.2" height="15" rx="4" fill="#58d6bd"/>
 <text x="356.2" y="292" fill="#f3f5f7" font-size="16">1</text>
@@ -34,4 +34,28 @@
 <text x="24" y="389" fill="#dbe4ed" font-size="16" font-family="sans-serif">Google DeepMind</text>
 <rect x="295" y="376" width="51.2" height="15" rx="4" fill="#58d6bd"/>
 <text x="356.2" y="388" fill="#f3f5f7" font-size="16">1</text>
+<text x="24" y="421" fill="#dbe4ed" font-size="16" font-family="sans-serif">DeepSeek</text>
+<rect x="295" y="408" width="51.2" height="15" rx="4" fill="#58d6bd"/>
+<text x="356.2" y="420" fill="#f3f5f7" font-size="16">1</text>
+<text x="24" y="453" fill="#dbe4ed" font-size="16" font-family="sans-serif">Qwen</text>
+<rect x="295" y="440" width="51.2" height="15" rx="4" fill="#58d6bd"/>
+<text x="356.2" y="452" fill="#f3f5f7" font-size="16">1</text>
+<text x="24" y="485" fill="#dbe4ed" font-size="16" font-family="sans-serif">xAI</text>
+<rect x="295" y="472" width="51.2" height="15" rx="4" fill="#58d6bd"/>
+<text x="356.2" y="484" fill="#f3f5f7" font-size="16">1</text>
+<text x="24" y="517" fill="#dbe4ed" font-size="16" font-family="sans-serif">arXiv</text>
+<rect x="295" y="504" width="51.2" height="15" rx="4" fill="#58d6bd"/>
+<text x="356.2" y="516" fill="#f3f5f7" font-size="16">1</text>
+<text x="24" y="549" fill="#dbe4ed" font-size="16" font-family="sans-serif">CNIL</text>
+<rect x="295" y="536" width="51.2" height="15" rx="4" fill="#58d6bd"/>
+<text x="356.2" y="548" fill="#f3f5f7" font-size="16">1</text>
+<text x="24" y="581" fill="#dbe4ed" font-size="16" font-family="sans-serif">FTC</text>
+<rect x="295" y="568" width="51.2" height="15" rx="4" fill="#58d6bd"/>
+<text x="356.2" y="580" fill="#f3f5f7" font-size="16">1</text>
+<text x="24" y="613" fill="#dbe4ed" font-size="16" font-family="sans-serif">Commission européenne</text>
+<rect x="295" y="600" width="51.2" height="15" rx="4" fill="#58d6bd"/>
+<text x="356.2" y="612" fill="#f3f5f7" font-size="16">1</text>
+<text x="24" y="645" fill="#dbe4ed" font-size="16" font-family="sans-serif">vLLM</text>
+<rect x="295" y="632" width="51.2" height="15" rx="4" fill="#58d6bd"/>
+<text x="356.2" y="644" fill="#f3f5f7" font-size="16">1</text>
 </svg>
