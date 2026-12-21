@@ -51,10 +51,6 @@ class PipelineTests(unittest.TestCase):
         self.assertIn("&lt;test&gt;", svg_chart(Counter({"<test>": 1}), "Example"))
 
     def test_feed_fixture(self):
-        try:
-            import feedparser  # noqa: F401
-        except ModuleNotFoundError:
-            self.skipTest("feedparser unavailable in offline environment")
         source = {"name": "Fixture", "type": "synthetic"}
         entries = parse_entries((ROOT / "tests/fixtures/sample.xml").read_bytes(), source)
         self.assertEqual(len(entries), 3)

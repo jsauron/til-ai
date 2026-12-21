@@ -63,14 +63,32 @@ def parse_date(value: str) -> datetime | None:
         return None
 
 
-def parse_entries(payload: bytes, source: dict) -> list[Article]:
-    import feedparser
+def fixture_entries(payload: bytes) -> list[dict]:
+    """Minimal RSS parser for trusted, local fixture testing only."""
+    from xml.etree import ElementTree
 
-    feed = feedparser.parse(payload)
-    if feed.bozo and not feed.entries:
-        raise ValueError("Invalid or empty feed")
+    root = ElementTree.fromstring(payload)
+    return [{"title": item.findtext("title", ""),
+             "link": item.findtext("link", ""),
+             "published": item.findtext("pubDate", ""),
+             "summary": item.findtext("description", "")}
+            for item in root.findall("./channel/item")]
+
+
+def parse_entries(payload: bytes, source: dict) -> list[Article]:
+    try:
+        import feedparser
+    except ModuleNotFoundError:
+        if source["type"] != "synthetic":
+            raise
+        entries = fixture_entries(payload)
+    else:
+        feed = feedparser.parse(payload)
+        if feed.bozo and not feed.entries:
+            raise ValueError("Invalid or empty feed")
+        entries = feed.entries
     articles = []
-    for entry in feed.entries:
+    for entry in entries:
         title = clean_text(entry.get("title", ""), 350)
         url = canonical_url(entry.get("link", ""))
         date = parse_date(entry.get("published", "") or entry.get("updated", ""))
