@@ -21,7 +21,7 @@ class PublicationFlow(unittest.TestCase):
     def test_gate(self, output):
         for conclusion in ["failure", "success"]:
             def git(*args):
-                return {"branch":"veille/test", "remote":pr.ORIGIN, "rev-parse":"abc"}.get(args[0], "")
+                return {"log":pr.CREDIT,"branch":"veille/test", "remote":pr.ORIGIN, "rev-parse":"abc"}.get(args[0], "")
             def cli(cmd, **kwargs):
                 return {"api":"jsauron", "list":"", "create":"https://github.com/jsauron/til-ai/pull/1",
                         "merge":"", "view":"MERGED"}[cmd[2] if cmd[1]=="pr" else "api"] if cmd[1]!="run" else conclusion
@@ -32,6 +32,8 @@ class PublicationFlow(unittest.TestCase):
                         pr.submit()
                 else:
                     pr.submit()
+                create = next(c.args[0] for c in calls.call_args_list if c.args[0][1:3]==["pr","create"])
+                self.assertIn(pr.CREDIT, create[-1].splitlines())
                 merges = [c.args[0] for c in calls.call_args_list if c.args[0][1:3]==["pr","merge"]]
                 self.assertEqual(len(merges), int(conclusion=="success"))
                 if merges:

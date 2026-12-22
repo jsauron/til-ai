@@ -15,6 +15,9 @@ BOT = "github-actions[bot]"
 MAIL = "41898283+github-actions[bot]@users.noreply.github.com"
 
 
+CREDIT = "Co-authored-by: Codex <codex@openai.com>"
+
+
 def git(*args: str) -> str:
     return subprocess.check_output(["git", *args], cwd=ROOT, text=True).strip()
 
@@ -50,6 +53,11 @@ def validate(old: dict, new: dict, log: dict, day: date, digest: str, brief: str
         require(stamp.astimezone(UTC).date().isoformat() == row["date"], "Wrong source date")
 
 
+def commit_daily(key: str) -> None:
+    git("-c", "user.name=" + BOT, "-c", "user.email=" + MAIL, "commit",
+        "--author", f"{BOT} <{MAIL}>", "-m", f"Daily AI briefing {key} (Codex)", "-m", CREDIT)
+
+
 def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("day", type=date.fromisoformat)
@@ -70,7 +78,6 @@ def main() -> None:
     log = logs.pop(key)
     require(logs == json.loads(git("show", "HEAD:" + checks)), "Search archive changed")
     validate(old, new, log, day, (ROOT / issue).read_text(), (ROOT / brief).read_text())
-    outputs = dashboard(ROOT, new["history"], datetime.combine(day, time(6), UTC))
     previous = json.loads(git("show", "HEAD:" + CURRENT))
     prior_path = archive(date.fromisoformat(previous["checked"]))
     require(json.loads(git("show", "HEAD:" + prior_path)) == previous,
@@ -81,6 +88,10 @@ def main() -> None:
     snapshot = archive(day)
     require(not git("ls-tree", "--name-only", "HEAD", "--", snapshot), "Existing snapshot")
     require(json.loads((ROOT / snapshot).read_text()) == current, "Mismatched snapshot")
+    if args.publish:
+        subprocess.run(["python3.12", "-m", "scripts.main", "--index-only",
+                        "--now", key + "T06:00:00Z"], cwd=ROOT, check=True)
+    outputs = dashboard(ROOT, new["history"], datetime.combine(day, time(6), UTC))
     paths = [issue, brief, state, checks, CURRENT, snapshot, "data/benchmarks.json"]
     for key_name in current["panels"]:
         svg = f"assets/comparaison-{key_name}.svg"
@@ -104,8 +115,7 @@ def main() -> None:
     start("veille/" + key)
     git("add", "--", *paths)
     git("diff", "--cached", "--check")
-    git("-c", "user.name=" + BOT, "-c", "user.email=" + MAIL, "commit",
-        "--author", f"{BOT} <{MAIL}>", "-m", f"Daily AI briefing {key} (Codex)")
+    commit_daily(key)
     submit()
 
 

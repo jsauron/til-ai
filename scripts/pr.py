@@ -3,7 +3,7 @@ import os
 import subprocess
 import sys
 import time
-from scripts.publish import git, require, ROOT, ORIGIN
+from scripts.publish import git, require, ROOT, ORIGIN, CREDIT
 
 REPO = "jsauron/til-ai"
 
@@ -37,9 +37,12 @@ def submit():
     url = gh("pr", "list", "--head", branch, "--base", "main", "--json", "url",
              "--jq", ".[0].url // empty")
     if not url:
+        body = "Préparé avec Codex. Tests locaux réussis. Voir les commits pour les contributions."
+        if CREDIT in git("log", "-1", "--format=%(trailers:key=Co-authored-by)").splitlines():
+            body += "\n\n" + CREDIT
         url = gh("pr", "create", "--head", branch, "--base", "main",
                  "--title", git("log", "-1", "--format=%s"),
-                 "--body", "Préparé avec Codex. Tests locaux réussis. Voir les commits pour les contributions.")
+                 "--body", body)
     print(url, flush=True)
     for _ in range(90):
         run = gh("run", "list", "--event", "pull_request", "--commit", sha,
