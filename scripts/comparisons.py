@@ -26,7 +26,7 @@ def chart(key: str, panel: dict) -> str:
                      f'font-size="{size}" fill="{color}">{escape(value)}</text>')
 
     label(24, 35, panel["title"], 22)
-    label(24, 62, panel["subtitle"], 16, "#b8cce1")
+    label(24, 62, panel["subtitle"], 14 if len(panel["subtitle"]) > 85 else 16, "#b8cce1")
     def score(row):
         return round(row[1] + (row[2] if key == "rag" else 0), 8)
 
@@ -36,13 +36,14 @@ def chart(key: str, panel: dict) -> str:
             rank = i + 1
         y = 101 + i * 37
         label(12, y, f"{rank}.", 13, "#91baff")
-        label(39, y, name, 14)
+        label(39, y, name, 12 if len(name) > 30 else 14)
         gain = extra if key == "rag" else 0
         if not 0 <= value <= value + gain <= 100:
             raise ValueError(name)
-        for start, width, color in [(0, 100, "#243448"), (0, value, "#79b6ff"),
+        scale = 350 / panel.get("scale", 100)
+        for start, width, color in [(0, panel.get("scale", 100), "#243448"), (0, value, "#79b6ff"),
                                     (value, gain, "#54dfbe")]:
-            parts.append(f'<rect x="{285 + start*3.5}" y="{y-13}" width="{width*3.5}" '
+            parts.append(f'<rect x="{285 + start*scale}" y="{y-13}" width="{width*scale}" '
                          f'height="14" rx="3" fill="{color}"/>')
         if key == "rag":
             label(650, y, f"{fr(value)} → {fr(value + gain)}")
@@ -88,19 +89,17 @@ def consensus(studies, day):
         checked = date.fromisoformat(study["checked"])
         if not published <= checked <= day:
             raise ValueError("Dates de benchmark incohérentes")
-        if (day - published).days > 90 or checked != day:
-            continue
         host = urlsplit(study["url"]).hostname
         if not host or not study["url"].startswith("https://"):
             raise ValueError("Source invalide")
         lab = study["lab"].strip().casefold()
-        if not lab or lab in labs or host in hosts:
-            continue
-        labs.add(lab)
-        hosts.add(host)
         scores = dict(study["rows"])
         if len(scores) != len(study["rows"]) or not all(0 <= v <= 100 for v in scores.values()):
             raise ValueError("Série invalide")
+        if (day - published).days > 90 or checked != day or not lab or lab in labs or host in hosts:
+            continue
+        labs.add(lab)
+        hosts.add(host)
         current.append(scores)
     if len(current) < 2 or len({s["protocol"] for s in studies}) != 1:
         return []
@@ -159,44 +158,105 @@ def comparisons(root: Path) -> tuple[list[str], dict[Path, str]]:
               "Simulation en contexte court, hors cache, outils et suppléments. "
               "Comparez ensuite le coût par réponse correcte sur vos propres cas.", "",
               *changes(root, data), "## Capacités des modèles", "",
-              "Les graphiques de performance exigent deux évaluations indépendantes de moins de 91 jours, "
-              "revérifiées le jour du relevé sur le même protocole. Les scores isolés restent en référence.", ""]
+              ]
     assets = {root / "assets/comparaison-couts.svg": price_chart(data)}
     lines[2:2] = ["![Coût des modèles par ordre croissant](assets/comparaison-couts.svg)", "",
                   "Les dates en jaune signalent les tarifs à revérifier. Le classement porte uniquement sur le coût.", ""]
     file = root / "data/benchmarks.json"
     registry = json.loads(file.read_text()) if file.exists() else {}
-    for key, panel in data["panels"].items():
-        title = panel["title"].split(" · ")[0]
-        lines.extend([f"### {title}", ""])
+    day = date.fromisoformat(data["checked"])
+    summary = ["## Classements IA", "",
+               "Chaque ligne compare les candidats d’un même test. Les scores ne se comparent pas entre lignes.", "",
+               "| Domaine | 1er | 2e | 3e | Niveau · dernier contrôle |",
+               "|---|---|---|---|---|"]
+    history = sorted(p for p in (root / "data/releves").glob("????-??-??.json") if p.stem < data["checked"])
+    old = json.loads(history[-1].read_text()) if history else {}
+
+    def show(key, title, panel, level, checked, kind="", delta=None):
+        path = f"assets/comparaison-{key}.svg"
+        assets[root / path] = chart(kind, panel)
+        lines.extend([f"**{level}** · Dernier contrôle le {checked}", "",
+                      f"![{panel['title']}]({path})", ""])
+        scores = {}
+        for name, value, extra in panel["rows"]:
+            score = round(value + (extra if kind == "rag" else 0), 8)
+            scores.setdefault(score, []).append(name)
+        podium = []
+        for score in sorted(scores, reverse=True):
+            if len(podium) >= 3:
+                break
+            names = scores[score]
+            suffix = "×" if key.startswith("speed") else ""
+            change = delta.get(names[0]) if delta and len(names) == 1 else None
+            movement = f" ({change:+.1f})".replace(".", ",") if change else ""
+            podium.append(f"{' / '.join(names)} **{fr(score)}{suffix}**{movement}")
+            podium.extend(["—"] * (len(names) - 1))
+        cells = " | ".join((podium + ["—"] * 3)[:3])
+        anchor = title.lower().replace(" ", "-")
+        summary.append(f"| [{title}](#{anchor}) | {cells} | {level} · {checked} |")
+
+    for key in dict.fromkeys([*data["panels"], *registry]):
+        panel = data["panels"].get(key)
         studies = registry.get(key, [])
-        rows = consensus(studies, date.fromisoformat(data["checked"]))
+        if not panel and not studies:
+            continue
+        title = panel["title"].split(" · ")[0] if panel else studies[0]["title"]
+        lines.extend([f"### {title}", ""])
+        rows = consensus(studies, day)
         if rows:
-            path = f"assets/comparaison-{key}.svg"
-            assets[root / path] = chart("mean", dict(title=title + " · Moyenne des scores",
-                                                    subtitle=studies[0]["protocol"], rows=rows))
-            lines.extend([f"![{title}]({path})", ""])
-        else:
-            lines.extend(["Classement multi-études en attente de résultats comparables.", ""])
-        if key == "adaptation":
-            lines.extend(["TinkerBench évalue le couple modèle et agent qui réalise le finetuning. "
-                          "Le score combine qualité et coût. Il ne départage pas LoRA et QLoRA.", ""])
-        for study in studies:
+            show(key + "-moyenne", title, dict(title=title + " · Moyenne des scores",
+                 subtitle=studies[0]["protocol"], rows=rows), "Consolidé", day)
+        if studies and key == "adaptation":
+            lines.extend(["TinkerBench compare des couples modèle-agent selon la qualité et le coût de l’entraînement.", ""])
+        for i, study in enumerate(sorted(studies, key=lambda s: s["date"], reverse=True)):
+            if not rows and i == 0:
+                recent = (day - date.fromisoformat(study["date"])).days <= 90 and study["checked"] == str(day)
+                unit = "×" if key.startswith("speed") else ""
+                show(key + "-etude", title, dict(title=title + " · " + study["lab"],
+                     subtitle=study["protocol"], rows=[(n, v, unit) for n, v in study["rows"]],
+                     scale=max(1, max(v for _, v in study["rows"])) if key == "speed" else 100),
+                     "Indicatif" if recent else "Historique", study["checked"])
             lines.extend([f"[{study['lab']}]({study['url']}) · {study['protocol']} · "
                           f"Publié le {study['date']} · Vérifié le {study['checked']}", "",
-                          "| Rang | Modèle et outil | Score |", "|---:|---|---:|"])
-            for i, (name, value) in enumerate(sorted(study["rows"], key=lambda r: -r[1])):
-                if not i or value != last:
-                    rank = i+1
+                          "<details><summary>Scores de l’étude</summary>", "",
+                          "| Rang | Candidat | Score |", "|---:|---|---:|"])
+            for j, (name, value) in enumerate(sorted(study["rows"], key=lambda r: -r[1])):
+                if not j or value != last:
+                    rank = j + 1
                 last = value
                 lines.append(f"| {rank} | {name} | {fr(value)} |")
-            lines.append("")
-        lines.extend([f"Référence · [{panel['subtitle']}]({panel['source']}) · {stamp(key)}", "",
-                      "<details><summary>Résultats de la source</summary>", "", panel["note"], ""])
+            lines.extend(["", "</details>", ""])
+        if not panel:
+            continue
+        if key == "adaptation":
+            title = "LoRA et entraînement complet"
+            lines.extend([f"### {title}", ""])
+        previous = old.get("panels", {}).get(key)
+        delta = {}
+        if previous and all(previous[k] == panel[k] for k in ("source", "subtitle")):
+            before = {n: v + (x if key == "rag" else 0) for n, v, x in previous["rows"]}
+            delta = {n: round(v + (x if key == "rag" else 0) - before[n], 1)
+                     for n, v, x in panel["rows"] if n in before}
+        level = "Historique" if key in ("adaptation", "llm") or data["verified"][key] != str(day) else "Indicatif"
+        show(key, title, panel, level, data["verified"][key], key, delta)
+        lines.extend([f"[{panel['subtitle']}]({panel['source']}) · {stamp(key)}", "",
+                      panel["note"], "", "<details><summary>Résultats de la source</summary>", ""])
         for name, value, extra in sorted(panel["rows"], key=lambda r: -(r[1]+(r[2] if key=="rag" else 0))):
             result = f"{fr(value)} → {fr(value+extra)}" if key=="rag" else f"{fr(value)} {extra}".strip()
             lines.append(f"- {name} — {result}")
         lines.extend(["", "</details>", ""])
         if key == "agi":
             lines.extend(["[Dernières publications sur l’AGI](docs/statistiques.md#veille-agi)", ""])
-    return lines, assets
+    prices = sorted(data["prices"], key=lambda r: cost(*r[2:]))
+    places = []
+    for amount in sorted({cost(a, b) for _, _, a, b in prices}):
+        tied = [model for _, model, a, b in prices if cost(a, b) == amount]
+        places.extend([f"{' / '.join(tied)} **{fr(amount)} $**"] + ["—"] * (len(tied) - 1))
+    cells = " | ".join((places + ["—"] * 3)[:3])
+    summary.append(f"| [Coût de 1 000 requêtes](#modèles-et-coûts) | {cells} | Simulation · {day} |")
+    summary.extend(["", "🟢 **Consolidé** · Au moins deux équipes indépendantes sur le même protocole, études de 90 jours maximum revérifiées le jour du relevé.<br>"
+                    "\n🟡 **Indicatif** · Une source vérifiée pour cette édition.<br>"
+                    "\n⚪ **Historique** · Étude ancienne ou contrôle antérieur. Les dates indiquent le dernier contrôle de la source.", ""])
+    if history:
+        summary.extend([f"Les variations entre parenthèses indiquent les écarts non nuls depuis le [relevé du {history[-1].stem}](data/releves/{history[-1].name}) pour les tests suivis à protocole identique.", ""])
+    return summary + lines, assets
