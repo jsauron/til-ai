@@ -52,7 +52,7 @@
 <text x="24" y="581" fill="#dbe4ed" font-size="16" font-family="sans-serif">Données ouvertes</text>
 <rect x="295" y="568" width="27.3" height="15" rx="4" fill="#91baff"/>
 <text x="332.3" y="580" fill="#f3f5f7" font-size="16">1</text>
-<text x="24" y="613" fill="#dbe4ed" font-size="16" font-family="sans-serif">Ajustement fin</text>
+<text x="24" y="613" fill="#dbe4ed" font-size="16" font-family="sans-serif">Finetuning</text>
 <rect x="295" y="600" width="27.3" height="15" rx="4" fill="#91baff"/>
 <text x="332.3" y="612" fill="#f3f5f7" font-size="16">1</text>
 <text x="24" y="645" fill="#dbe4ed" font-size="16" font-family="sans-serif">Robotique</text>

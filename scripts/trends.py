@@ -9,7 +9,7 @@ from pathlib import Path
 TOPICS = {
     "agi": "AGI", "evals": "Évaluations", "agents": "Agents",
     "ai-coding": "Outils de programmation", "llms": "LLM", "rag": "RAG",
-    "fine-tuning": "Ajustement fin", "inference": "Inférence", "governance": "Gouvernance",
+    "fine-tuning": "Finetuning", "inference": "Inférence", "governance": "Gouvernance",
 }
 
 

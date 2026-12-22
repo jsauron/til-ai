@@ -82,7 +82,7 @@
       ]
     },
     "adaptation": {
-      "title": "Ajustement fin · Entraînement complet ou LoRA",
+      "title": "Finetuning · Entraînement complet ou LoRA",
       "subtitle": "OpenAI GPT-2 · E2E NLG · Score BLEU et millions de paramètres entraînés",
       "source": "https://arxiv.org/html/2106.09685v2",
       "note": "Sur GPT-2 Medium, LoRA entraîne 0,35 million de paramètres contre 354,92 millions pour l’ajustement complet. Le tableau 3 de l’étude LoRA reprend les références complètes de travaux antérieurs. Cette expérience historique ne prédit pas le gain sur un modèle récent.",
