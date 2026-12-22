@@ -159,6 +159,12 @@ def dashboard(root: Path, history: list[dict], now: datetime) -> dict[Path, str]
         "[Détail des notes](docs/ranking.md) · [Méthode](docs/methodology.md)", "",
         *lines, "", "[Tendances et couverture](docs/statistiques.md) · "
         "[Archives](digests/) · [Méthode de veille](docs/daily.md)", "",
+        "## Couverture de la veille", "",
+        "Les volumes indiquent les sujets couverts et les sources consultées. "
+        "Ils ne mesurent ni la performance ni la popularité des modèles.", "",
+        "![Couverture hebdomadaire](assets/trends.svg)", "",
+        "<details><summary>Classements par thème et par source sur 30 jours</summary>", "",
+        "![Thèmes](assets/topics.svg)", "", "![Sources](assets/providers.svg)", "", "</details>", "",
         *(["## Notes TIL", "", *notes, ""] if tils else [])
     ])
     readme = (root / "README.md").read_text()
