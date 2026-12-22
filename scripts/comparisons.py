@@ -44,6 +44,33 @@ def chart(key: str, panel: dict) -> str:
     return "\n".join(parts + ["</svg>", ""])
 
 
+def changes(root, data):
+    history = root / "data/releves"
+    earlier = sorted(p for p in history.glob("????-??-??.json") if p.stem < data["checked"])
+    if not earlier:
+        return ["Premier relevé. Les variations apparaîtront après un deuxième contrôle.", ""]
+    path = earlier[-1]
+    old = json.loads(path.read_text())
+    if old["checked"] != path.stem:
+        raise ValueError("Date du relevé incohérente")
+    before = {(p, m): (a, b) for p, m, a, b in old["prices"]}
+    rows = []
+    for p, m, a, b in data["prices"]:
+        if data["verified"][p] != data["checked"]:
+            continue
+        if (p, m) not in before:
+            rows.append(f"- {p} · {m} ajouté au comparatif.")
+        elif before[p, m] != (a, b):
+            x, y = before[p, m]
+            rows.append(f"- {p} · {m} depuis le {old['verified'][p]} — entrée {x} → {a} $, "
+                        f"sortie {y} → {b} $ par million de jetons.")
+    if not rows:
+        return [f"Aucun changement relevé parmi les tarifs revérifiés depuis le {path.stem}.", ""] if any(
+            data["verified"][p] == data["checked"] for p in data["links"]) else [
+            "Aucun fournisseur revérifié pour cette édition.", ""]
+    return [f"**Évolution depuis le [relevé du {path.stem}](data/releves/{path.name})**", "", *rows, ""]
+
+
 def comparisons(root: Path) -> tuple[list[str], dict[Path, str]]:
     data = json.loads((root / "data/comparisons.json").read_text())
     def stamp(key: str) -> str:
@@ -60,7 +87,7 @@ def comparisons(root: Path) -> tuple[list[str], dict[Path, str]]:
     lines += ["", "Chaque requête comprend 2 000 jetons en entrée et 500 jetons facturés en sortie. "
               "Simulation en contexte court, hors cache, outils et suppléments. "
               "Comparez ensuite le coût par réponse correcte sur vos propres cas.", "",
-              "## Capacités des modèles", "",
+              *changes(root, data), "## Capacités des modèles", "",
               "Chaque graphique répond à une question distincte. Les barres vont de 0 à 100. "
               "Les résultats proviennent des sources citées et n’ont pas été reproduits ici.", ""]
     assets = {}

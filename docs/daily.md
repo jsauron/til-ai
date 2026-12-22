@@ -72,3 +72,13 @@ Le script date les rubriques contrôlées et crée un relevé dans data/releves/
 Une clé omise conserve sa date avec un avertissement. La publication compare le relevé,
 les données et les graphiques. Conserver les anciens relevés et les notes TIL.
 Le README ne doit pas comporter de rubrique Laboratoire.
+
+## Contrôle de publication
+
+Avant de préparer une édition et après le push, lancer `python3.12 -m scripts.status YYYY-MM-DD` avec la date UTC de l’édition.
+
+- Code 0 — bulletin, synthèse et relevé présents sur la branche distante. Ne pas republier.
+- Code 1 — consulter la liste des fichiers manquants. Si certains existent déjà, examiner l’édition partielle avant toute reprise.
+- Code 2 — accès impossible ou versions différentes. Ne pas créer de doublon. Comparer les versions et signaler le blocage dans la conversation avec la veille disponible.
+
+En l’absence de nouveauté vérifiée, ne pas créer d’édition vide. Le contrôle vérifie la présence des fichiers, sans juger leur contenu.

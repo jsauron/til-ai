@@ -34,6 +34,7 @@ def validate(old: dict, new: dict, log: dict, day: date, digest: str, brief: str
     urls = {row["url"] for row in added}
     seen = set(old["urls"])
     require(bool(added) and len(urls) == len(added) and not seen & urls, "No unique news")
+    require(len(new["urls"]) == len(set(new["urls"])), "Duplicate URL index")
     require(set(new["urls"]) == seen | urls, "URL index mismatch")
     require(day.isoformat() in digest and day.isoformat() in brief, "Missing edition date")
     require(any(url in brief for url in urls), "Missing brief source")
@@ -71,6 +72,9 @@ def main() -> None:
     validate(old, new, log, day, (ROOT / issue).read_text(), (ROOT / brief).read_text())
     outputs = dashboard(ROOT, new["history"], datetime.combine(day, time(6), UTC))
     previous = json.loads(git("show", "HEAD:" + CURRENT))
+    prior_path = archive(date.fromisoformat(previous["checked"]))
+    require(json.loads(git("show", "HEAD:" + prior_path)) == previous,
+            "Previous snapshot mismatch")
     current = json.loads((ROOT / CURRENT).read_text())
     verified = {k for k, v in current["verified"].items() if v == key}
     require(reviewed(previous, current, day, verified) == current, "Invalid daily review")

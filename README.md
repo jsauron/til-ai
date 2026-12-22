@@ -36,6 +36,8 @@ Tarifs standard en dollars américains · [Historique](data/releves/) · Contrô
 
 Chaque requête comprend 2 000 jetons en entrée et 500 jetons facturés en sortie. Simulation en contexte court, hors cache, outils et suppléments. Comparez ensuite le coût par réponse correcte sur vos propres cas.
 
+Premier relevé. Les variations apparaîtront après un deuxième contrôle.
+
 ## Capacités des modèles
 
 Chaque graphique répond à une question distincte. Les barres vont de 0 à 100. Les résultats proviennent des sources citées et n’ont pas été reproduits ici.
