@@ -45,9 +45,29 @@ class ReviewTests(unittest.TestCase):
         with TemporaryDirectory() as tmp:
             root = Path(tmp)
             (root / "data").mkdir()
+            self.new["checked"] = "2025-01-02"
             self.new["panels"]["agi"]["rows"][0][1] = 12.34
             (root / CURRENT).write_text(json.dumps(self.new))
             lines, assets = comparisons(root)
             path = Path("assets/comparaison-agi.svg")
-            self.assertNotIn(root / path, assets)
+            self.assertIn(root / path, assets)
+            self.assertIn("Historique · 2025-01-01", "\n".join(lines))
             self.assertIn("12,3", "\n".join(lines))
+
+    def test_single_study_survives_next_review(self):
+        with TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root / "data").mkdir()
+            (root / CURRENT).write_text(json.dumps(self.old))
+            study = dict(lab="Lab", url="https://example.org", title="Code",
+                         date="2025-01-01", checked="2025-01-01", protocol="Test",
+                         rows=[["A", 30], ["B", 50]])
+            (root / "data/benchmarks.json").write_text(json.dumps({"coding": [study]}))
+            lines, assets = comparisons(root)
+            self.assertIn("Indicatif · 2025-01-01", "\n".join(lines))
+            self.old["checked"] = "2025-01-02"
+            (root / CURRENT).write_text(json.dumps(self.old))
+            lines, updated = comparisons(root)
+            self.assertIn("[Code](#code) | B **50,0** | A **30,0** | — | Historique", "\n".join(lines))
+            path = root / "assets/comparaison-coding-etude.svg"
+            self.assertEqual(assets[path], updated[path])
