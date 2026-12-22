@@ -25,9 +25,16 @@ def chart(key: str, panel: dict) -> str:
 
     label(24, 35, panel["title"], 22)
     label(24, 62, panel["subtitle"], 16, "#b8cce1")
-    for i, (name, value, extra) in enumerate(panel["rows"]):
+    def score(row):
+        return round(row[1] + (row[2] if key == "rag" else 0), 8)
+
+    rows = sorted(panel["rows"], key=score, reverse=True)
+    for i, (name, value, extra) in enumerate(rows):
+        if not i or score(rows[i]) != score(rows[i-1]):
+            rank = i + 1
         y = 101 + i * 37
-        label(24, y, name)
+        label(12, y, f"{rank}.", 13, "#91baff")
+        label(39, y, name, 14)
         gain = extra if key == "rag" else 0
         if not 0 <= value <= value + gain <= 100:
             raise ValueError(name)
@@ -96,6 +103,17 @@ def comparisons(root: Path) -> tuple[list[str], dict[Path, str]]:
         assets[root / path] = chart(key, panel)
         lines += [f"### {panel['title'].split(' · ')[0]}", "", f"Vérifié le {stamp(key)}", "", f"![{panel['title']}]({path})", "",
                   f"{panel['note']} [Protocole et résultats]({panel['source']})", ""]
+        if key == "adaptation":
+            glue = json.loads((Path(__file__).resolve().parents[1] / "data/glue.json").read_text())
+            graphic = "assets/comparaison-glue.svg"
+            assets[root / graphic] = chart("glue", glue)
+            lines.extend(["#### RoBERTa et DeBERTa sur GLUE", "",
+                          f"![{glue['title']}]({graphic})", "",
+                          "La moyenne sur huit tâches GLUE se lit séparément du BLEU de GPT-2. "
+                          "Pour DeBERTa XXL, LoRA entraîne 4,7 millions de paramètres contre "
+                          "1,5 milliard en entraînement complet. Un faible écart de score ne suffit "
+                          "pas à établir une supériorité statistique. "
+                          f"[Étude LoRA, tableau 2]({glue['source']})", ""])
         if key == "agi":
             lines.extend(["[Dernières publications sur l’AGI](docs/statistiques.md#veille-agi)", ""])
     return lines, assets

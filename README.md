@@ -63,6 +63,12 @@ Vérifié le 2026-12-21 · à revérifier
 
 Sur GPT-2 Medium, LoRA entraîne 0,35 million de paramètres contre 354,92 millions pour l’ajustement complet. Le tableau 3 de l’étude LoRA reprend les références complètes de travaux antérieurs. Cette expérience historique ne prédit pas le gain sur un modèle récent. [Protocole et résultats](https://arxiv.org/html/2106.09685v2)
 
+#### RoBERTa et DeBERTa sur GLUE
+
+![Finetuning · Classement sur GLUE](assets/comparaison-glue.svg)
+
+La moyenne sur huit tâches GLUE se lit séparément du BLEU de GPT-2. Pour DeBERTa XXL, LoRA entraîne 4,7 millions de paramètres contre 1,5 milliard en entraînement complet. Un faible écart de score ne suffit pas à établir une supériorité statistique. [Étude LoRA, tableau 2](https://arxiv.org/html/2106.09685v2)
+
 ### RAG
 
 Vérifié le 2026-12-21 · à revérifier

@@ -3,7 +3,7 @@ set -eu
 # Check the staged version only. Never stage unrelated local work.
 tmp=$(mktemp -d)
 trap 'rm -rf "$tmp"' EXIT
-git checkout-index --prefix="$tmp/" -- scripts/__init__.py scripts/comparisons.py data/comparisons.json README.md assets/comparaison-*.svg
+git checkout-index --prefix="$tmp/" -- scripts/__init__.py scripts/comparisons.py data/comparisons.json data/glue.json README.md assets/comparaison-*.svg
 git ls-files -z -- data/releves/ | git checkout-index --prefix="$tmp/" -z --stdin
 cd "$tmp"
 python3.12 - <<'PY'
