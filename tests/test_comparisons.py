@@ -34,3 +34,12 @@ class ComparisonTests(unittest.TestCase):
         self.assertLess(svg.index(">B<"), svg.index(">A<"))
         self.assertEqual(svg.count(">1.<"), 2)
         self.assertIn(">3.<", svg)
+
+    def test_cost_order_and_ties(self):
+        from scripts.comparisons import price_chart
+        svg = price_chart(dict(prices=[["Z","B",3,10],["A","M",2,10],["A","N",1,14]],
+                               verified={"A":"2026-12-22","Z":"2026-12-21"}, checked="2026-12-22"))
+        self.assertEqual(svg.count(">1. A"), 2)
+        self.assertLess(svg.index("1. A"), svg.index("3. Z"))
+        self.assertIn("#facc15", svg)
+        ElementTree.fromstring(svg)

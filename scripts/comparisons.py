@@ -111,6 +111,37 @@ def consensus(studies, day):
             for name in sorted(common)]
 
 
+def price_chart(data):
+    rows = sorted(data["prices"], key=lambda row: cost(*row[2:]))
+    peak = max((cost(a,b) for _,_,a,b in rows), default=0) or 1
+    height = 112 + 45 * len(rows)
+    parts = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 {height}" role="img" aria-labelledby="title">',
+             '<title id="title">Coût de 1 000 requêtes en dollars, du moins cher au plus cher</title>',
+             '<rect width="100%" height="100%" rx="16" fill="#101b29"/>',
+             '<g font-family="Arial,sans-serif" fill="#ecf4ff" font-size="16">',
+             '<text x="24" y="34" font-size="22" font-weight="bold">Coût de 1 000 requêtes · USD</text>',
+             '<text x="24" y="62" fill="#93c5fd">Entrée · 2 000 jetons</text>',
+             '<text x="220" y="62" fill="#5eead4">Sortie · 500 jetons</text>',
+             '<text x="872" y="62" text-anchor="end">Dernier contrôle</text>']
+    previous = None
+    for i, (provider, model, a, b) in enumerate(rows):
+        total = cost(a,b)
+        if total != previous:
+            rank = i+1
+        previous = total
+        y = 100 + 45*i
+        w = 350 * 2*a / peak
+        h = 350 * 0.5*b / peak
+        stamp = data["verified"][provider]
+        color = "#facc15" if stamp != data["checked"] else "#bdcce1"
+        parts.extend([f'<text x="24" y="{y}">{rank}. {escape(provider)} · {escape(model)}</text>',
+                      f'<rect x="302" y="{y-14}" width="{w}" height="16" fill="#93c5fd"/>',
+                      f'<rect x="{302+w}" y="{y-14}" width="{h}" height="16" fill="#5eead4"/>',
+                      f'<text x="737" y="{y}" text-anchor="end">{fr(total)} $</text>',
+                      f'<text x="872" y="{y}" text-anchor="end" fill="{color}">{escape(stamp)}</text>'])
+    return "\n".join(parts+["</g></svg>", ""])
+
+
 def comparisons(root: Path) -> tuple[list[str], dict[Path, str]]:
     data = json.loads((root / "data/comparisons.json").read_text())
     def stamp(key: str) -> str:
@@ -130,7 +161,9 @@ def comparisons(root: Path) -> tuple[list[str], dict[Path, str]]:
               *changes(root, data), "## Capacités des modèles", "",
               "Les graphiques de performance exigent deux évaluations indépendantes de moins de 91 jours, "
               "revérifiées le jour du relevé sur le même protocole. Les scores isolés restent en référence.", ""]
-    assets = {}
+    assets = {root / "assets/comparaison-couts.svg": price_chart(data)}
+    lines[2:2] = ["![Coût des modèles par ordre croissant](assets/comparaison-couts.svg)", "",
+                  "Les dates en jaune signalent les tarifs à revérifier. Le classement porte uniquement sur le coût.", ""]
     file = root / "data/benchmarks.json"
     registry = json.loads(file.read_text()) if file.exists() else {}
     for key, panel in data["panels"].items():

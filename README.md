@@ -1,6 +1,6 @@
 ![TIL AI — Jeanne Sauron, veille et carnet de terrain en IA](assets/cover.svg)
 
-[À retenir](#bulletins) · [Modèles et coûts](#modèles-et-coûts) · [AGI](#agi) · [Finetuning](#finetuning) · [RAG](#rag) · [LLM](#llm) · [Top 10](#top-10)
+[À retenir](#bulletins) · [Modèles et coûts](#modèles-et-coûts) · [AGI](#agi) · [Finetuning](#finetuning) · [RAG](#rag) · [LLM](#llm) · [Top 10](#top-10) · [Couverture](#couverture-de-la-veille)
 
 [![Licence du code MIT](https://img.shields.io/badge/code-MIT-blue.svg)](LICENSE)
 [![Licence des textes CC BY 4.0](https://img.shields.io/badge/textes-CC%20BY%204.0-blue.svg)](LICENSE-CONTENT.md)
@@ -22,6 +22,10 @@ Codex prépare la veille à 6 h UTC à partir de sources publiques. La publicati
 [Synthèse](docs/brief-2026-12-22.md) · ~1 min &nbsp; / &nbsp; [Bulletin technique](digests/2026/12/2026-12-22.md) · ~2 min &nbsp; / &nbsp; [Analyse approfondie](docs/radar-2026-12.md) · ~14 min
 
 ## Modèles et coûts
+
+![Coût des modèles par ordre croissant](assets/comparaison-couts.svg)
+
+Les dates en jaune signalent les tarifs à revérifier. Le classement porte uniquement sur le coût.
 
 Tarifs standard en dollars américains · [Historique](data/releves/) · Contrôle du 2026-12-22. Entrée et sortie par million de jetons. Cliquez sur un fournisseur pour vérifier son tarif.
 
@@ -160,6 +164,20 @@ Priorité de lecture sur 30 jours · Deux articles maximum par groupe de sources
 | 10 | [Gemini Helium vise les traitements à fort volume](<https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/>) | Google | Note de recherche | 2026-12-18 | **89,8** |
 
 [Tendances et couverture](docs/statistiques.md) · [Archives](digests/) · [Méthode de veille](docs/daily.md)
+
+## Couverture de la veille
+
+Les volumes indiquent les sujets couverts et les sources consultées. Ils ne mesurent ni la performance ni la popularité des modèles.
+
+![Couverture hebdomadaire](assets/trends.svg)
+
+<details><summary>Classements par thème et par source sur 30 jours</summary>
+
+![Thèmes](assets/topics.svg)
+
+![Sources](assets/providers.svg)
+
+</details>
 
 <!-- GENERATED:END -->
 
