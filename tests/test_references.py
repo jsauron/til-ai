@@ -47,6 +47,7 @@ class ReviewTests(unittest.TestCase):
             (root / "data").mkdir()
             self.new["panels"]["agi"]["rows"][0][1] = 12.34
             (root / CURRENT).write_text(json.dumps(self.new))
-            _, assets = comparisons(root)
+            lines, assets = comparisons(root)
             path = Path("assets/comparaison-agi.svg")
-            self.assertNotEqual(assets[root / path], (ROOT / path).read_text())
+            self.assertNotIn(root / path, assets)
+            self.assertIn("12,3", "\n".join(lines))

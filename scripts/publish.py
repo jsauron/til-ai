@@ -81,7 +81,12 @@ def main() -> None:
     snapshot = archive(day)
     require(not git("ls-tree", "--name-only", "HEAD", "--", snapshot), "Existing snapshot")
     require(json.loads((ROOT / snapshot).read_text()) == current, "Mismatched snapshot")
-    paths = [issue, brief, state, checks, CURRENT, snapshot]
+    paths = [issue, brief, state, checks, CURRENT, snapshot, "data/benchmarks.json"]
+    for key_name in current["panels"]:
+        svg = f"assets/comparaison-{key_name}.svg"
+        if ROOT / svg not in outputs and git("ls-tree", "--name-only", "HEAD", "--", svg):
+            require(not (ROOT / svg).exists(), "Retirer le graphique périmé " + svg)
+            paths.append(svg)
     for path, content in outputs.items():
         require(path.read_text() == content, f"Stale output {path.name}")
         paths.append(str(path.relative_to(ROOT)))
@@ -95,14 +100,13 @@ def main() -> None:
         return
     require(git("ls-remote", "origin", "refs/heads/main").split()[0] == git("rev-parse", "HEAD"),
             "Local and remote main differ")
+    from scripts.pr import start, submit
+    start("veille/" + key)
     git("add", "--", *paths)
     git("diff", "--cached", "--check")
     git("-c", "user.name=" + BOT, "-c", "user.email=" + MAIL, "commit",
         "--author", f"{BOT} <{MAIL}>", "-m", f"Daily AI briefing {key} (Codex)")
-    git("push", "origin", "HEAD:refs/heads/main")
-    sha = git("rev-parse", "HEAD")
-    require(git("ls-remote", "origin", "refs/heads/main").split()[0] == sha, "Unverified push")
-    print(f"Verified {sha}")
+    submit()
 
 
 if __name__ == "__main__":

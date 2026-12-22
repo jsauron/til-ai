@@ -1,5 +1,7 @@
 """Render independently sourced, dated comparisons for the French README."""
 import json
+from datetime import date
+from urllib.parse import urlsplit
 from html import escape
 from pathlib import Path
 
@@ -78,6 +80,37 @@ def changes(root, data):
     return [f"**Évolution depuis le [relevé du {path.stem}](data/releves/{path.name})**", "", *rows, ""]
 
 
+def consensus(studies, day):
+    current = []
+    labs, hosts = set(), set()
+    for study in studies:
+        published = date.fromisoformat(study["date"])
+        checked = date.fromisoformat(study["checked"])
+        if not published <= checked <= day:
+            raise ValueError("Dates de benchmark incohérentes")
+        if (day - published).days > 90 or checked != day:
+            continue
+        host = urlsplit(study["url"]).hostname
+        if not host or not study["url"].startswith("https://"):
+            raise ValueError("Source invalide")
+        lab = study["lab"].strip().casefold()
+        if not lab or lab in labs or host in hosts:
+            continue
+        labs.add(lab)
+        hosts.add(host)
+        scores = dict(study["rows"])
+        if len(scores) != len(study["rows"]) or not all(0 <= v <= 100 for v in scores.values()):
+            raise ValueError("Série invalide")
+        current.append(scores)
+    if len(current) < 2 or len({s["protocol"] for s in studies}) != 1:
+        return []
+    common = set.intersection(*(set(c) for c in current))
+    if len(common) < 2:
+        return []
+    return [(name, sum(c[name] for c in current)/len(current), f"{len(current)} études")
+            for name in sorted(common)]
+
+
 def comparisons(root: Path) -> tuple[list[str], dict[Path, str]]:
     data = json.loads((root / "data/comparisons.json").read_text())
     def stamp(key: str) -> str:
@@ -95,25 +128,42 @@ def comparisons(root: Path) -> tuple[list[str], dict[Path, str]]:
               "Simulation en contexte court, hors cache, outils et suppléments. "
               "Comparez ensuite le coût par réponse correcte sur vos propres cas.", "",
               *changes(root, data), "## Capacités des modèles", "",
-              "Chaque graphique répond à une question distincte. Les barres vont de 0 à 100. "
-              "Les résultats proviennent des sources citées et n’ont pas été reproduits ici.", ""]
+              "Les graphiques de performance exigent deux évaluations indépendantes de moins de 91 jours, "
+              "revérifiées le jour du relevé sur le même protocole. Les scores isolés restent en référence.", ""]
     assets = {}
+    file = root / "data/benchmarks.json"
+    registry = json.loads(file.read_text()) if file.exists() else {}
     for key, panel in data["panels"].items():
-        path = f"assets/comparaison-{key}.svg"
-        assets[root / path] = chart(key, panel)
-        lines += [f"### {panel['title'].split(' · ')[0]}", "", f"Vérifié le {stamp(key)}", "", f"![{panel['title']}]({path})", "",
-                  f"{panel['note']} [Protocole et résultats]({panel['source']})", ""]
+        title = panel["title"].split(" · ")[0]
+        lines.extend([f"### {title}", ""])
+        studies = registry.get(key, [])
+        rows = consensus(studies, date.fromisoformat(data["checked"]))
+        if rows:
+            path = f"assets/comparaison-{key}.svg"
+            assets[root / path] = chart("mean", dict(title=title + " · Moyenne des scores",
+                                                    subtitle=studies[0]["protocol"], rows=rows))
+            lines.extend([f"![{title}]({path})", ""])
+        else:
+            lines.extend(["Classement multi-études en attente de résultats comparables.", ""])
         if key == "adaptation":
-            glue = json.loads((Path(__file__).resolve().parents[1] / "data/glue.json").read_text())
-            graphic = "assets/comparaison-glue.svg"
-            assets[root / graphic] = chart("glue", glue)
-            lines.extend(["#### RoBERTa et DeBERTa sur GLUE", "",
-                          f"![{glue['title']}]({graphic})", "",
-                          "La moyenne sur huit tâches GLUE se lit séparément du BLEU de GPT-2. "
-                          "Pour DeBERTa XXL, LoRA entraîne 4,7 millions de paramètres contre "
-                          "1,5 milliard en entraînement complet. Un faible écart de score ne suffit "
-                          "pas à établir une supériorité statistique. "
-                          f"[Étude LoRA, tableau 2]({glue['source']})", ""])
+            lines.extend(["TinkerBench évalue le couple modèle et agent qui réalise le finetuning. "
+                          "Le score combine qualité et coût. Il ne départage pas LoRA et QLoRA.", ""])
+        for study in studies:
+            lines.extend([f"[{study['lab']}]({study['url']}) · {study['protocol']} · "
+                          f"Publié le {study['date']} · Vérifié le {study['checked']}", "",
+                          "| Rang | Modèle et outil | Score |", "|---:|---|---:|"])
+            for i, (name, value) in enumerate(sorted(study["rows"], key=lambda r: -r[1])):
+                if not i or value != last:
+                    rank = i+1
+                last = value
+                lines.append(f"| {rank} | {name} | {fr(value)} |")
+            lines.append("")
+        lines.extend([f"Référence · [{panel['subtitle']}]({panel['source']}) · {stamp(key)}", "",
+                      "<details><summary>Résultats de la source</summary>", "", panel["note"], ""])
+        for name, value, extra in sorted(panel["rows"], key=lambda r: -(r[1]+(r[2] if key=="rag" else 0))):
+            result = f"{fr(value)} → {fr(value+extra)}" if key=="rag" else f"{fr(value)} {extra}".strip()
+            lines.append(f"- {name} — {result}")
+        lines.extend(["", "</details>", ""])
         if key == "agi":
             lines.extend(["[Dernières publications sur l’AGI](docs/statistiques.md#veille-agi)", ""])
     return lines, assets

@@ -1,0 +1,18 @@
+{
+  "adaptation": [{
+    "lab": "Thinking Machines Lab",
+    "url": "https://thinkingmachines.ai/news/tinkerbench/",
+    "date": "2026-12-18",
+    "checked": "2026-12-22",
+    "protocol": "TinkerBench · Pareto lift sur 100 · 250 $ · 3 essais",
+    "rows": [
+      ["GPT-6.3 Astra · Codex",31.4],["Fable 5.2 · Claude Code",28.7],
+      ["Opus 5.5 · Claude Code",26.9],["GPT-6.2 Astra · Codex",24.6],
+      ["Gemini 4 Neon · Antigravity",24.2],["GPT-6.2 Sol · Codex",19.7],
+      ["Gemini 4 Carbon · Antigravity",18.2],["Haiku 5.5 · Claude Code",16.5],
+      ["Kimi K3.1 Pro · Kimi Code",12.4],["Amazon Ergo 1.0 · OpenCode",11.4],
+      ["Sonnet 5 · Claude Code",11.2],["DeepSeek V4.1 Flash 1214 · OpenCode",11.1],
+      ["Inkling 2 Small · OpenCode",11.0]
+    ]
+  }]
+}
