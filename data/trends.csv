@@ -18,6 +18,7 @@ start_utc,end_utc,kind,label,count,stories,share_pct
 2026-11-18,2026-11-24,source,OpenAI,0,2,0.0
 2026-11-18,2026-11-24,source,Qwen,0,2,0.0
 2026-11-18,2026-11-24,source,Reuters,0,2,0.0
+2026-11-18,2026-11-24,source,TechCrunch,0,2,0.0
 2026-11-18,2026-11-24,source,World Labs,0,2,0.0
 2026-11-18,2026-11-24,source,arXiv,0,2,0.0
 2026-11-18,2026-11-24,source,arXiv cs.CL,0,2,0.0
@@ -34,6 +35,7 @@ start_utc,end_utc,kind,label,count,stories,share_pct
 2026-11-18,2026-11-24,topic,governance,1,2,50.0
 2026-11-18,2026-11-24,topic,inference,0,2,0.0
 2026-11-18,2026-11-24,topic,infrastructure,0,2,0.0
+2026-11-18,2026-11-24,topic,llm,0,2,0.0
 2026-11-18,2026-11-24,topic,llm-ops,1,2,50.0
 2026-11-18,2026-11-24,topic,llms,0,2,0.0
 2026-11-18,2026-11-24,topic,multimodal,0,2,0.0
@@ -65,6 +67,7 @@ start_utc,end_utc,kind,label,count,stories,share_pct
 2026-11-25,2026-12-01,source,OpenAI,0,5,0.0
 2026-11-25,2026-12-01,source,Qwen,0,5,0.0
 2026-11-25,2026-12-01,source,Reuters,0,5,0.0
+2026-11-25,2026-12-01,source,TechCrunch,0,5,0.0
 2026-11-25,2026-12-01,source,World Labs,0,5,0.0
 2026-11-25,2026-12-01,source,arXiv,0,5,0.0
 2026-11-25,2026-12-01,source,arXiv cs.CL,0,5,0.0
@@ -81,6 +84,7 @@ start_utc,end_utc,kind,label,count,stories,share_pct
 2026-11-25,2026-12-01,topic,governance,0,5,0.0
 2026-11-25,2026-12-01,topic,inference,2,5,40.0
 2026-11-25,2026-12-01,topic,infrastructure,0,5,0.0
+2026-11-25,2026-12-01,topic,llm,0,5,0.0
 2026-11-25,2026-12-01,topic,llm-ops,1,5,20.0
 2026-11-25,2026-12-01,topic,llms,0,5,0.0
 2026-11-25,2026-12-01,topic,multimodal,1,5,20.0
@@ -112,6 +116,7 @@ start_utc,end_utc,kind,label,count,stories,share_pct
 2026-12-02,2026-12-08,source,OpenAI,1,11,9.09
 2026-12-02,2026-12-08,source,Qwen,0,11,0.0
 2026-12-02,2026-12-08,source,Reuters,0,11,0.0
+2026-12-02,2026-12-08,source,TechCrunch,0,11,0.0
 2026-12-02,2026-12-08,source,World Labs,1,11,9.09
 2026-12-02,2026-12-08,source,arXiv,0,11,0.0
 2026-12-02,2026-12-08,source,arXiv cs.CL,0,11,0.0
@@ -128,6 +133,7 @@ start_utc,end_utc,kind,label,count,stories,share_pct
 2026-12-02,2026-12-08,topic,governance,2,11,18.18
 2026-12-02,2026-12-08,topic,inference,1,11,9.09
 2026-12-02,2026-12-08,topic,infrastructure,0,11,0.0
+2026-12-02,2026-12-08,topic,llm,0,11,0.0
 2026-12-02,2026-12-08,topic,llm-ops,1,11,9.09
 2026-12-02,2026-12-08,topic,llms,0,11,0.0
 2026-12-02,2026-12-08,topic,multimodal,1,11,9.09
@@ -159,6 +165,7 @@ start_utc,end_utc,kind,label,count,stories,share_pct
 2026-12-09,2026-12-15,source,OpenAI,1,9,11.11
 2026-12-09,2026-12-15,source,Qwen,1,9,11.11
 2026-12-09,2026-12-15,source,Reuters,0,9,0.0
+2026-12-09,2026-12-15,source,TechCrunch,0,9,0.0
 2026-12-09,2026-12-15,source,World Labs,0,9,0.0
 2026-12-09,2026-12-15,source,arXiv,0,9,0.0
 2026-12-09,2026-12-15,source,arXiv cs.CL,0,9,0.0
@@ -175,6 +182,7 @@ start_utc,end_utc,kind,label,count,stories,share_pct
 2026-12-09,2026-12-15,topic,governance,2,9,22.22
 2026-12-09,2026-12-15,topic,inference,1,9,11.11
 2026-12-09,2026-12-15,topic,infrastructure,1,9,11.11
+2026-12-09,2026-12-15,topic,llm,0,9,0.0
 2026-12-09,2026-12-15,topic,llm-ops,0,9,0.0
 2026-12-09,2026-12-15,topic,llms,3,9,33.33
 2026-12-09,2026-12-15,topic,multimodal,1,9,11.11
@@ -187,50 +195,52 @@ start_utc,end_utc,kind,label,count,stories,share_pct
 2026-12-09,2026-12-15,topic,society,1,9,11.11
 2026-12-09,2026-12-15,topic,world-models,0,9,0.0
 2026-12-09,2026-12-15,total,stories,9,9,100.0
-2026-12-16,2026-12-22,source,AIE,0,22,0.0
-2026-12-16,2026-12-22,source,ARC Prize,0,22,0.0
-2026-12-16,2026-12-22,source,AWS,0,22,0.0
-2026-12-16,2026-12-22,source,Anthropic,3,22,13.64
-2026-12-16,2026-12-22,source,Boston Dynamics,0,22,0.0
-2026-12-16,2026-12-22,source,CNIL,0,22,0.0
-2026-12-16,2026-12-22,source,Commission européenne,0,22,0.0
-2026-12-16,2026-12-22,source,Cursor,0,22,0.0
-2026-12-16,2026-12-22,source,DeepSeek,0,22,0.0
-2026-12-16,2026-12-22,source,FTC,1,22,4.55
-2026-12-16,2026-12-22,source,Google,2,22,9.09
-2026-12-16,2026-12-22,source,Google DeepMind,0,22,0.0
-2026-12-16,2026-12-22,source,Linux Foundation,0,22,0.0
-2026-12-16,2026-12-22,source,METR,1,22,4.55
-2026-12-16,2026-12-22,source,Meta,0,22,0.0
-2026-12-16,2026-12-22,source,Mistral,1,22,4.55
-2026-12-16,2026-12-22,source,OpenAI,6,22,27.27
-2026-12-16,2026-12-22,source,Qwen,0,22,0.0
-2026-12-16,2026-12-22,source,Reuters,2,22,9.09
-2026-12-16,2026-12-22,source,World Labs,0,22,0.0
-2026-12-16,2026-12-22,source,arXiv,1,22,4.55
-2026-12-16,2026-12-22,source,arXiv cs.CL,5,22,22.73
-2026-12-16,2026-12-22,source,vLLM,0,22,0.0
-2026-12-16,2026-12-22,source,xAI,0,22,0.0
-2026-12-16,2026-12-22,topic,agents,6,22,27.27
-2026-12-16,2026-12-22,topic,agi,2,22,9.09
-2026-12-16,2026-12-22,topic,ai-coding,1,22,4.55
-2026-12-16,2026-12-22,topic,ai-product,2,22,9.09
-2026-12-16,2026-12-22,topic,business,1,22,4.55
-2026-12-16,2026-12-22,topic,energy,0,22,0.0
-2026-12-16,2026-12-22,topic,evals,8,22,36.36
-2026-12-16,2026-12-22,topic,fine-tuning,1,22,4.55
-2026-12-16,2026-12-22,topic,governance,3,22,13.64
-2026-12-16,2026-12-22,topic,inference,5,22,22.73
-2026-12-16,2026-12-22,topic,infrastructure,1,22,4.55
-2026-12-16,2026-12-22,topic,llm-ops,0,22,0.0
-2026-12-16,2026-12-22,topic,llms,4,22,18.18
-2026-12-16,2026-12-22,topic,multimodal,4,22,18.18
-2026-12-16,2026-12-22,topic,open-data,0,22,0.0
-2026-12-16,2026-12-22,topic,open-weights,1,22,4.55
-2026-12-16,2026-12-22,topic,rag,2,22,9.09
-2026-12-16,2026-12-22,topic,research,2,22,9.09
-2026-12-16,2026-12-22,topic,robotics,0,22,0.0
-2026-12-16,2026-12-22,topic,security,2,22,9.09
-2026-12-16,2026-12-22,topic,society,0,22,0.0
-2026-12-16,2026-12-22,topic,world-models,0,22,0.0
-2026-12-16,2026-12-22,total,stories,22,22,100.0
+2026-12-16,2026-12-22,source,AIE,0,23,0.0
+2026-12-16,2026-12-22,source,ARC Prize,0,23,0.0
+2026-12-16,2026-12-22,source,AWS,0,23,0.0
+2026-12-16,2026-12-22,source,Anthropic,3,23,13.04
+2026-12-16,2026-12-22,source,Boston Dynamics,0,23,0.0
+2026-12-16,2026-12-22,source,CNIL,0,23,0.0
+2026-12-16,2026-12-22,source,Commission européenne,0,23,0.0
+2026-12-16,2026-12-22,source,Cursor,0,23,0.0
+2026-12-16,2026-12-22,source,DeepSeek,0,23,0.0
+2026-12-16,2026-12-22,source,FTC,1,23,4.35
+2026-12-16,2026-12-22,source,Google,2,23,8.7
+2026-12-16,2026-12-22,source,Google DeepMind,0,23,0.0
+2026-12-16,2026-12-22,source,Linux Foundation,0,23,0.0
+2026-12-16,2026-12-22,source,METR,1,23,4.35
+2026-12-16,2026-12-22,source,Meta,0,23,0.0
+2026-12-16,2026-12-22,source,Mistral,1,23,4.35
+2026-12-16,2026-12-22,source,OpenAI,6,23,26.09
+2026-12-16,2026-12-22,source,Qwen,0,23,0.0
+2026-12-16,2026-12-22,source,Reuters,2,23,8.7
+2026-12-16,2026-12-22,source,TechCrunch,1,23,4.35
+2026-12-16,2026-12-22,source,World Labs,0,23,0.0
+2026-12-16,2026-12-22,source,arXiv,1,23,4.35
+2026-12-16,2026-12-22,source,arXiv cs.CL,5,23,21.74
+2026-12-16,2026-12-22,source,vLLM,0,23,0.0
+2026-12-16,2026-12-22,source,xAI,0,23,0.0
+2026-12-16,2026-12-22,topic,agents,6,23,26.09
+2026-12-16,2026-12-22,topic,agi,2,23,8.7
+2026-12-16,2026-12-22,topic,ai-coding,1,23,4.35
+2026-12-16,2026-12-22,topic,ai-product,2,23,8.7
+2026-12-16,2026-12-22,topic,business,1,23,4.35
+2026-12-16,2026-12-22,topic,energy,0,23,0.0
+2026-12-16,2026-12-22,topic,evals,8,23,34.78
+2026-12-16,2026-12-22,topic,fine-tuning,1,23,4.35
+2026-12-16,2026-12-22,topic,governance,3,23,13.04
+2026-12-16,2026-12-22,topic,inference,5,23,21.74
+2026-12-16,2026-12-22,topic,infrastructure,1,23,4.35
+2026-12-16,2026-12-22,topic,llm,1,23,4.35
+2026-12-16,2026-12-22,topic,llm-ops,0,23,0.0
+2026-12-16,2026-12-22,topic,llms,4,23,17.39
+2026-12-16,2026-12-22,topic,multimodal,4,23,17.39
+2026-12-16,2026-12-22,topic,open-data,0,23,0.0
+2026-12-16,2026-12-22,topic,open-weights,1,23,4.35
+2026-12-16,2026-12-22,topic,rag,2,23,8.7
+2026-12-16,2026-12-22,topic,research,2,23,8.7
+2026-12-16,2026-12-22,topic,robotics,0,23,0.0
+2026-12-16,2026-12-22,topic,security,2,23,8.7
+2026-12-16,2026-12-22,topic,society,0,23,0.0
+2026-12-16,2026-12-22,topic,world-models,0,23,0.0
+2026-12-16,2026-12-22,total,stories,23,23,100.0

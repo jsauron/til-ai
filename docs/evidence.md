@@ -21,6 +21,7 @@
 | 2026-12-21 | [Puces IA et Chine — une proposition américaine à surveiller](https://www.reuters.com/business/retail-consumer/how-new-us-bill-aims-limit-chip-access-chinas-ai-giants-2026-12-21/) | Reported | inference, governance |
 | 2026-12-21 | [GPT-Ada et la simulation physique](https://openai.com/index/gpt-ada-physics) | Official | llms, research |
 | 2026-12-21 | [Claude change de constitution](https://www.anthropic.com/news/updating-claudes-constitution) | Official | governance, security |
+| 2026-12-21 | [Claude 5.6 impose le raisonnement activé dans l’API](https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/) | Reported | llm |
 | 2026-12-19 | [Quand un agent obtient les points sans respecter la consigne](https://metr.org/five-basic-questions-about-reward-hacking.pdf) | Research note | agi, evals, agents |
 | 2026-12-18 | [Des garde-fous sur la recherche automatisée en IA](https://www.anthropic.com/news/expanding-safeguards-ai-research) | Official | security, agents |
 | 2026-12-18 | [Superviser les décisions expérimentales de Codex](https://openai.com/index/human-oversight-of-ai-research) | Research note | agents, evals, agi |

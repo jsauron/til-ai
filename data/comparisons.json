@@ -1,5 +1,4 @@
 {
-  "checked": "2026-12-21",
   "links": {
     "OpenAI": "https://developers.openai.com/api/docs/pricing",
     "Google": "https://ai.google.dev/gemini-api/docs/pricing#gemini-4-carbon",
@@ -9,12 +8,6 @@
     [
       "OpenAI",
       "GPT-6.2 Sol",
-      2,
-      10
-    ],
-    [
-      "Anthropic",
-      "Claude Sonnet 5.5",
       2,
       10
     ],
@@ -35,6 +28,18 @@
       "GPT-6.3 Astra",
       8,
       40
+    ],
+    [
+      "Anthropic",
+      "Claude Sonnet 5.6",
+      2,
+      10
+    ],
+    [
+      "Anthropic",
+      "Claude Opus 5.6",
+      4,
+      20
     ]
   ],
   "panels": {
@@ -186,6 +191,7 @@
       ]
     }
   },
+  "checked": "2026-12-22",
   "verified": {
     "agi": "2026-12-21",
     "adaptation": "2026-12-21",
@@ -193,6 +199,6 @@
     "llm": "2026-12-21",
     "OpenAI": "2026-12-21",
     "Google": "2026-12-21",
-    "Anthropic": "2026-12-21"
+    "Anthropic": "2026-12-22"
   }
 }

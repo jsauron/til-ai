@@ -48,7 +48,8 @@ def trends(root: Path, history: list[dict], today: date) -> dict[Path, str]:
     recent = weeks[:4][::-1]
     sources = sorted((k for k in keys if k[0] == "source" and any(w[k] for w in recent)),
                      key=lambda k: (-sum(w[k] for w in recent), k[1]))
-    rows = [("topic", tag) for tag in TOPICS] + sources[:6]
+    rows = sorted((("topic", tag) for tag in TOPICS),
+                  key=lambda k: (-sum(w[k] for w in recent), k[1])) + sources[:6]
     height = 166 + len(rows) * 32
     svg = [f'<svg xmlns="http://www.w3.org/2000/svg" width="780" height="{height}" '
            f'viewBox="0 0 780 {height}" role="img" aria-label="Veille hebdomadaire par thème et par source">',
@@ -97,7 +98,11 @@ def trends(root: Path, history: list[dict], today: date) -> dict[Path, str]:
         if i == len(TOPICS):
             label(24, y - 28, "PRINCIPALES SOURCES", 12, "#91baff")
         name = TOPICS[key[1]] if topic else key[1]
-        label(24, y, name if len(name) <= 23 else name[:22] + "…")
+        start = 0 if topic else len(TOPICS)
+        if i == start or sum(w[key] for w in recent) != sum(w[rows[i-1]] for w in recent):
+            rank = i - start + 1
+        label(10, y, f"{rank}.", 12)
+        label(34, y, name if len(name) <= 22 else name[:21] + "…")
         palette = (["#1b2935", "#184342", "#216560", "#277e75", "#62cdb9", "#a0efdb"]
                    if topic else ["#1b2935", "#203854", "#2c5279", "#366798", "#86bafa", "#b8d9ff"])
         for j, week in enumerate(recent):

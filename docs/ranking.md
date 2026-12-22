@@ -28,6 +28,7 @@
 | Source limit | [Lancement de GPT-6.3 Astra](<https://openai.com/index/introducing-gpt-6-3-astra>) | OpenAI | 36.0 | 19 | 20 | 8 | 83.0 |
 | Source limit | [Qodo et le coût de la revue de code](<https://openai.com/business/customer-stories/qodo>) | OpenAI | 31.6 | 26 | 20 | 5 | 82.6 |
 | Below cut | [Spot et Veho visent les derniers mètres de la livraison](<https://bostondynamics.com/news/boston-dynamics-and-veho-partner-to-bring-advanced-robotics-to-parcel-delivery>) | Boston Dynamics | 31.6 | 23 | 20 | 8 | 82.6 |
+| Below cut | [Claude 5.6 impose le raisonnement activé dans l’API](<https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/>) | TechCrunch | 34.4 | 29 | 12 | 5 | 80.4 |
 | Below cut | [Décisions automatisées : comment qualifier un parcours réel ?](<https://cnil.fr/fr/decisions-automatisees-quelles-regles>) | CNIL | 35.6 | 19 | 16 | 9 | 79.6 |
 | Below cut | [Grok 1.6T documente son corpus d’entraînement](<https://media.x.ai/v1/website/public-summary-of-training-content-for-grok-1.6t-aeab7182.pdf#page=1>) | xAI | 32.0 | 19 | 20 | 8 | 79.0 |
 | Source limit | [Mise à jour des évaluations de risque en R&D](<https://www.anthropic.com/news/risk-report-updates>) | Anthropic | 32.8 | 18 | 20 | 8 | 78.8 |

@@ -14,67 +14,133 @@ Codex prépare la veille à 6 h UTC à partir de sources publiques. La publicati
 
 ## Bulletins
 
-**Dernière édition · [2026-12-21](digests/2026/12/2026-12-21.md)**
+**Dernière édition · [2026-12-22](digests/2026/12/2026-12-22.md)**
 
-- Voyager réserve un accès avancé à une sélection d’organisations.
-- Les travaux sur GPT-Ada demandent encore une validation indépendante.
-- Aux États-Unis, distinguer le projet de loi sur les puces des restrictions déjà en vigueur.
 
-[Synthèse](docs/brief-2026-12-21.md) · ~1 min &nbsp; / &nbsp; [Bulletin technique](digests/2026/12/2026-12-21.md) · ~4 min &nbsp; / &nbsp; [Analyse approfondie](docs/radar-2026-12.md) · ~14 min
+Éditions précédentes · [2026-12-21](digests/2026/12/2026-12-21.md)
+
+[Synthèse](docs/brief-2026-12-22.md) · ~1 min &nbsp; / &nbsp; [Bulletin technique](digests/2026/12/2026-12-22.md) · ~2 min &nbsp; / &nbsp; [Analyse approfondie](docs/radar-2026-12.md) · ~14 min
 
 ## Modèles et coûts
 
-Tarifs standard en dollars américains · [Historique](data/releves/) · Contrôle du 2026-12-21. Entrée et sortie par million de jetons. Cliquez sur un fournisseur pour vérifier son tarif.
+Tarifs standard en dollars américains · [Historique](data/releves/) · Contrôle du 2026-12-22. Entrée et sortie par million de jetons. Cliquez sur un fournisseur pour vérifier son tarif.
 
 | Fournisseur | Modèle | Entrée | Sortie | 1 000 requêtes | Vérifié le |
 |---|---|---:|---:|---:|---|
-| [OpenAI](https://developers.openai.com/api/docs/pricing) | GPT-6.2 Sol | 2 $ | 10 $ | **9,0 $** | 2026-12-21 |
-| [Anthropic](https://platform.claude.com/docs/en/about-claude/pricing) | Claude Sonnet 5.5 | 2 $ | 10 $ | **9,0 $** | 2026-12-21 |
-| [Google](https://ai.google.dev/gemini-api/docs/pricing#gemini-4-carbon) | Gemini 4 Carbon | 4 $ | 20 $ | **18,0 $** | 2026-12-21 |
-| [Anthropic](https://platform.claude.com/docs/en/about-claude/pricing) | Claude Fable 5.2 | 8 $ | 40 $ | **36,0 $** | 2026-12-21 |
-| [OpenAI](https://developers.openai.com/api/docs/pricing) | GPT-6.3 Astra | 8 $ | 40 $ | **36,0 $** | 2026-12-21 |
+| [OpenAI](https://developers.openai.com/api/docs/pricing) | GPT-6.2 Sol | 2 $ | 10 $ | **9,0 $** | 2026-12-21 · à revérifier |
+| [Anthropic](https://platform.claude.com/docs/en/about-claude/pricing) | Claude Sonnet 5.6 | 2 $ | 10 $ | **9,0 $** | 2026-12-22 |
+| [Google](https://ai.google.dev/gemini-api/docs/pricing#gemini-4-carbon) | Gemini 4 Carbon | 4 $ | 20 $ | **18,0 $** | 2026-12-21 · à revérifier |
+| [Anthropic](https://platform.claude.com/docs/en/about-claude/pricing) | Claude Opus 5.6 | 4 $ | 20 $ | **18,0 $** | 2026-12-22 |
+| [Anthropic](https://platform.claude.com/docs/en/about-claude/pricing) | Claude Fable 5.2 | 8 $ | 40 $ | **36,0 $** | 2026-12-22 |
+| [OpenAI](https://developers.openai.com/api/docs/pricing) | GPT-6.3 Astra | 8 $ | 40 $ | **36,0 $** | 2026-12-21 · à revérifier |
 
 Chaque requête comprend 2 000 jetons en entrée et 500 jetons facturés en sortie. Simulation en contexte court, hors cache, outils et suppléments. Comparez ensuite le coût par réponse correcte sur vos propres cas.
 
-Premier relevé. Les variations apparaîtront après un deuxième contrôle.
+**Évolution depuis le [relevé du 2026-12-21](data/releves/2026-12-21.json)**
+
+- Anthropic · Claude Sonnet 5.6 ajouté au comparatif.
+- Anthropic · Claude Opus 5.6 ajouté au comparatif.
 
 ## Capacités des modèles
 
-Chaque graphique répond à une question distincte. Les barres vont de 0 à 100. Les résultats proviennent des sources citées et n’ont pas été reproduits ici.
+Les graphiques de performance exigent deux évaluations indépendantes de moins de 91 jours, revérifiées le jour du relevé sur le même protocole. Les scores isolés restent en référence.
 
 ### AGI
 
-Vérifié le 2026-12-21
+Classement multi-études en attente de résultats comparables.
 
-![AGI · Résolution de tâches interactives](assets/comparaison-agi.svg)
+Référence · [ARC-AGI-3 standard · Score en % et coût total indiqué par ARC Prize](https://arcprize.org/leaderboard) · 2026-12-21 · à revérifier
 
-GPT-6.3 Astra dépasse GPT-6.2 Astra de 12,7 points dans ce protocole. Les budgets diffèrent. Ce test ne mesure ni la distance à l’AGI ni l’autonomie en production. [Protocole et résultats](https://arcprize.org/leaderboard)
+<details><summary>Résultats de la source</summary>
+
+GPT-6.3 Astra dépasse GPT-6.2 Astra de 12,7 points dans ce protocole. Les budgets diffèrent. Ce test ne mesure ni la distance à l’AGI ni l’autonomie en production.
+
+- OpenAI · GPT-6.3 Astra — 83,0 22 100 $
+- Anthropic · Claude Fable 5.2 — 81,2 21 900 $
+- OpenAI · GPT-6.2 Astra — 70,3 29 500 $
+- Google · Gemini 4 Carbon — 65,1 7 200 $
+- OpenAI · GPT-6.2 Sol — 54,9 6 600 $
+- Anthropic · Claude Sonnet 5.5 — 24,3 7 400 $
+- DeepSeek · V4.1 Flash 1214 — 1,2 902,69 $
+
+</details>
 
 [Dernières publications sur l’AGI](docs/statistiques.md#veille-agi)
 
 ### Finetuning
 
-Vérifié le 2026-12-21
+Classement multi-études en attente de résultats comparables.
 
-![Finetuning · Entraînement complet ou LoRA](assets/comparaison-adaptation.svg)
+TinkerBench évalue le couple modèle et agent qui réalise le finetuning. Le score combine qualité et coût. Il ne départage pas LoRA et QLoRA.
 
-Sur GPT-2 Medium, LoRA entraîne 0,35 million de paramètres contre 354,92 millions pour l’ajustement complet. Le tableau 3 de l’étude LoRA reprend les références complètes de travaux antérieurs. Cette expérience historique ne prédit pas le gain sur un modèle récent. [Protocole et résultats](https://arxiv.org/html/2106.09685v2)
+[Thinking Machines Lab](https://thinkingmachines.ai/news/tinkerbench/) · TinkerBench · Pareto lift sur 100 · 250 $ · 3 essais · Publié le 2026-12-18 · Vérifié le 2026-12-22
+
+| Rang | Modèle et outil | Score |
+|---:|---|---:|
+| 1 | GPT-6.3 Astra · Codex | 31,4 |
+| 2 | Fable 5.2 · Claude Code | 28,7 |
+| 3 | Opus 5.5 · Claude Code | 26,9 |
+| 4 | GPT-6.2 Astra · Codex | 24,6 |
+| 5 | Gemini 4 Neon · Antigravity | 24,2 |
+| 6 | GPT-6.2 Sol · Codex | 19,7 |
+| 7 | Gemini 4 Carbon · Antigravity | 18,2 |
+| 8 | Haiku 5.5 · Claude Code | 16,5 |
+| 9 | Kimi K3.1 Pro · Kimi Code | 12,4 |
+| 10 | Amazon Ergo 1.0 · OpenCode | 11,4 |
+| 11 | Sonnet 5 · Claude Code | 11,2 |
+| 12 | DeepSeek V4.1 Flash 1214 · OpenCode | 11,1 |
+| 13 | Inkling 2 Small · OpenCode | 11,0 |
+
+Référence · [OpenAI GPT-2 · E2E NLG · Score BLEU et millions de paramètres entraînés](https://arxiv.org/html/2106.09685v2) · 2026-12-21 · à revérifier
+
+<details><summary>Résultats de la source</summary>
+
+Sur GPT-2 Medium, LoRA entraîne 0,35 million de paramètres contre 354,92 millions pour l’ajustement complet. Le tableau 3 de l’étude LoRA reprend les références complètes de travaux antérieurs. Cette expérience historique ne prédit pas le gain sur un modèle récent.
+
+- GPT-2 Medium · LoRA — 70,4 0,35 M
+- GPT-2 Large · LoRA — 70,4 0,77 M
+- GPT-2 Large · complet — 68,5 774,03 M
+- GPT-2 Medium · complet — 68,2 354,92 M
+
+</details>
 
 ### RAG
 
-Vérifié le 2026-12-21
+Classement multi-études en attente de résultats comparables.
 
-![RAG · Retrouver tous les passages nécessaires](assets/comparaison-rag.svg)
+Référence · [MuSiQue · 1 417 questions · Chain@5 en % avant et après KNIT, gain en points](https://arxiv.org/html/2612.30020v1) · 2026-12-21 · à revérifier
 
-La recherche hybride gagne le plus, tandis que PropRAG conserve le meilleur résultat final. Le tableau 22 de cette prépublication mesure la présence des passages nécessaires parmi les cinq retenus. La qualité de la réponse finale reste à tester. [Protocole et résultats](https://arxiv.org/html/2612.30020v1)
+<details><summary>Résultats de la source</summary>
+
+La recherche hybride gagne le plus, tandis que PropRAG conserve le meilleur résultat final. Le tableau 22 de cette prépublication mesure la présence des passages nécessaires parmi les cinq retenus. La qualité de la réponse finale reste à tester.
+
+- PropRAG — 40,7 → 48,3
+- Recherche dense — 34,9 → 44,6
+- MonoT5 — 22,5 → 35,8
+- Recherche hybride — 18,1 → 32,0
+- BM25 — 9,7 → 16,5
+
+</details>
 
 ### LLM
 
-Vérifié le 2026-12-21
+Classement multi-études en attente de résultats comparables.
 
-![LLM · Connaissances et raisonnement](assets/comparaison-llm.svg)
+Référence · [MMLU-Pro · Réponses exactes en % · Comparaison historique publiée par DeepSeek](https://arxiv.org/html/2412.19437v1) · 2026-12-21 · à revérifier
 
-DeepSeek passe de 58,5 à 75,9 entre V2 et V3 sur ce test. Les résultats proviennent du rapport technique de V3 et concernent les versions indiquées. Pour choisir un modèle actuel, reproduire la comparaison sur des exemples métier. [Protocole et résultats](https://arxiv.org/html/2412.19437v1)
+<details><summary>Résultats de la source</summary>
+
+DeepSeek passe de 58,5 à 75,9 entre V2 et V3 sur ce test. Les résultats proviennent du rapport technique de V3 et concernent les versions indiquées. Pour choisir un modèle actuel, reproduire la comparaison sur des exemples métier.
+
+- Anthropic · Sonnet 3.5-1022 — 78,0
+- DeepSeek · V3 — 75,9
+- Meta · Llama 3.1 405B Inst. — 73,3
+- OpenAI · GPT-4o 0513 — 72,6
+- Alibaba · Qwen2.5 72B Inst. — 71,6
+- DeepSeek · V2.5-0905 — 66,2
+- DeepSeek · V2-0506 — 58,5
+
+</details>
 
 ## Top 10
 

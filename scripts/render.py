@@ -77,9 +77,11 @@ def svg_chart(counts: Counter, title: str) -> str:
         parts.append('<text x="24" y="68" fill="#aab5c4" font-size="14">Aucune donnée</text>')
     for i, (name, value) in enumerate(rows):
         y = 52 + i * 32
+        if not i or rows[i-1][1] != value:
+            rank = i + 1
         width = 410 * value / peak
         parts += [f'<text x="24" y="{y+17}" fill="#dbe4ed" font-size="16" '
-                  f'font-family="sans-serif">{escape(str(name)[:26])}</text>',
+                  f'font-family="sans-serif">{rank}. {escape(str(name)[:26])}</text>',
                   f'<rect x="295" y="{y+4}" width="{width:.1f}" height="15" rx="4" fill="{accent}"/>',
                   f'<text x="{305+width:.1f}" y="{y+16}" fill="#f3f5f7" '
                   f'font-size="16">{value}</text>']
