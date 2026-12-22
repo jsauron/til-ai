@@ -670,6 +670,26 @@
       "url": "https://www.iea.org/news/iea-convenes-government-and-industry-leaders-to-address-key-issues-in-fast-moving-field-of-energy-and-ai",
       "evidence": "Official",
       "entities": []
+    },
+    {
+      "date": "2026-12-21",
+      "published_at": "2026-12-21T19:30:00Z",
+      "title": "Claude 5.6 impose le raisonnement activé dans l’API",
+      "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+      "tags": [
+        "llm"
+      ],
+      "score": 86,
+      "source": "TechCrunch",
+      "evidence": "Reported",
+      "entities": [
+        "Anthropic",
+        "Claude Sonnet 5.6",
+        "Claude Opus 5.6"
+      ],
+      "related": [
+        "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+      ]
     }
   ],
   "urls": [
@@ -721,7 +741,8 @@
     "https://bostondynamics.com/news/boston-dynamics-and-veho-partner-to-bring-advanced-robotics-to-parcel-delivery",
     "https://worldlabs.ai/blog/atlas-paper",
     "https://www.anthropic.com/research/economic-index-data-release-december-2026",
-    "https://www.iea.org/news/iea-convenes-government-and-industry-leaders-to-address-key-issues-in-fast-moving-field-of-energy-and-ai"
+    "https://www.iea.org/news/iea-convenes-government-and-industry-leaders-to-address-key-issues-in-fast-moving-field-of-energy-and-ai",
+    "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/"
   ],
   "last_success": null
 }

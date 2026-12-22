@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="780" height="772" viewBox="0 0 780 772" role="img" aria-label="Thèmes abordés · 30 jours">
-<rect width="780" height="772" rx="14" fill="#101820"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="804" viewBox="0 0 780 804" role="img" aria-label="Thèmes abordés · 30 jours">
+<rect width="780" height="804" rx="14" fill="#101820"/>
 <text x="24" y="34" fill="#f3f5f7" font-size="18" font-family="sans-serif">Thèmes abordés · 30 jours</text>
 <text x="24" y="69" fill="#dbe4ed" font-size="16" font-family="sans-serif">Évaluations</text>
 <rect x="295" y="56" width="410.0" height="15" rx="4" fill="#91baff"/>
@@ -67,4 +67,7 @@
 <text x="24" y="741" fill="#dbe4ed" font-size="16" font-family="sans-serif">Énergie</text>
 <rect x="295" y="728" width="27.3" height="15" rx="4" fill="#91baff"/>
 <text x="332.3" y="740" fill="#f3f5f7" font-size="16">1</text>
+<text x="24" y="773" fill="#dbe4ed" font-size="16" font-family="sans-serif">llm</text>
+<rect x="295" y="760" width="27.3" height="15" rx="4" fill="#91baff"/>
+<text x="332.3" y="772" fill="#f3f5f7" font-size="16">1</text>
 </svg>

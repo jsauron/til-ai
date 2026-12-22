@@ -14,29 +14,32 @@ Codex prépare la veille à 6 h UTC à partir de sources publiques. La publicati
 
 ## Bulletins
 
-**Dernière édition · [2026-12-21](digests/2026/12/2026-12-21.md)**
+**Dernière édition · [2026-12-22](digests/2026/12/2026-12-22.md)**
 
-- Voyager réserve un accès avancé à une sélection d’organisations.
-- Les travaux sur GPT-Ada demandent encore une validation indépendante.
-- Aux États-Unis, distinguer le projet de loi sur les puces des restrictions déjà en vigueur.
 
-[Synthèse](docs/brief-2026-12-21.md) · ~1 min &nbsp; / &nbsp; [Bulletin technique](digests/2026/12/2026-12-21.md) · ~4 min &nbsp; / &nbsp; [Analyse approfondie](docs/radar-2026-12.md) · ~14 min
+Éditions précédentes · [2026-12-21](digests/2026/12/2026-12-21.md)
+
+[Synthèse](docs/brief-2026-12-22.md) · ~1 min &nbsp; / &nbsp; [Bulletin technique](digests/2026/12/2026-12-22.md) · ~2 min &nbsp; / &nbsp; [Analyse approfondie](docs/radar-2026-12.md) · ~14 min
 
 ## Modèles et coûts
 
-Tarifs standard en dollars américains · [Historique](data/releves/) · Contrôle du 2026-12-21. Entrée et sortie par million de jetons. Cliquez sur un fournisseur pour vérifier son tarif.
+Tarifs standard en dollars américains · [Historique](data/releves/) · Contrôle du 2026-12-22. Entrée et sortie par million de jetons. Cliquez sur un fournisseur pour vérifier son tarif.
 
 | Fournisseur | Modèle | Entrée | Sortie | 1 000 requêtes | Vérifié le |
 |---|---|---:|---:|---:|---|
-| [OpenAI](https://developers.openai.com/api/docs/pricing) | GPT-6.2 Sol | 2 $ | 10 $ | **9,0 $** | 2026-12-21 |
-| [Anthropic](https://platform.claude.com/docs/en/about-claude/pricing) | Claude Sonnet 5.5 | 2 $ | 10 $ | **9,0 $** | 2026-12-21 |
-| [Google](https://ai.google.dev/gemini-api/docs/pricing#gemini-4-carbon) | Gemini 4 Carbon | 4 $ | 20 $ | **18,0 $** | 2026-12-21 |
-| [Anthropic](https://platform.claude.com/docs/en/about-claude/pricing) | Claude Fable 5.2 | 8 $ | 40 $ | **36,0 $** | 2026-12-21 |
-| [OpenAI](https://developers.openai.com/api/docs/pricing) | GPT-6.3 Astra | 8 $ | 40 $ | **36,0 $** | 2026-12-21 |
+| [OpenAI](https://developers.openai.com/api/docs/pricing) | GPT-6.2 Sol | 2 $ | 10 $ | **9,0 $** | 2026-12-21 · à revérifier |
+| [Anthropic](https://platform.claude.com/docs/en/about-claude/pricing) | Claude Sonnet 5.6 | 2 $ | 10 $ | **9,0 $** | 2026-12-22 |
+| [Google](https://ai.google.dev/gemini-api/docs/pricing#gemini-4-carbon) | Gemini 4 Carbon | 4 $ | 20 $ | **18,0 $** | 2026-12-21 · à revérifier |
+| [Anthropic](https://platform.claude.com/docs/en/about-claude/pricing) | Claude Opus 5.6 | 4 $ | 20 $ | **18,0 $** | 2026-12-22 |
+| [Anthropic](https://platform.claude.com/docs/en/about-claude/pricing) | Claude Fable 5.2 | 8 $ | 40 $ | **36,0 $** | 2026-12-22 |
+| [OpenAI](https://developers.openai.com/api/docs/pricing) | GPT-6.3 Astra | 8 $ | 40 $ | **36,0 $** | 2026-12-21 · à revérifier |
 
 Chaque requête comprend 2 000 jetons en entrée et 500 jetons facturés en sortie. Simulation en contexte court, hors cache, outils et suppléments. Comparez ensuite le coût par réponse correcte sur vos propres cas.
 
-Premier relevé. Les variations apparaîtront après un deuxième contrôle.
+**Évolution depuis le [relevé du 2026-12-21](data/releves/2026-12-21.json)**
+
+- Anthropic · Claude Sonnet 5.6 ajouté au comparatif.
+- Anthropic · Claude Opus 5.6 ajouté au comparatif.
 
 ## Capacités des modèles
 
@@ -44,7 +47,7 @@ Chaque graphique répond à une question distincte. Les barres vont de 0 à 100.
 
 ### AGI
 
-Vérifié le 2026-12-21
+Vérifié le 2026-12-21 · à revérifier
 
 ![AGI · Résolution de tâches interactives](assets/comparaison-agi.svg)
 
@@ -54,7 +57,7 @@ GPT-6.3 Astra dépasse GPT-6.2 Astra de 12,7 points dans ce protocole. Les budge
 
 ### Finetuning
 
-Vérifié le 2026-12-21
+Vérifié le 2026-12-21 · à revérifier
 
 ![Finetuning · Entraînement complet ou LoRA](assets/comparaison-adaptation.svg)
 
@@ -62,7 +65,7 @@ Sur GPT-2 Medium, LoRA entraîne 0,35 million de paramètres contre 354,92 milli
 
 ### RAG
 
-Vérifié le 2026-12-21
+Vérifié le 2026-12-21 · à revérifier
 
 ![RAG · Retrouver tous les passages nécessaires](assets/comparaison-rag.svg)
 
@@ -70,7 +73,7 @@ La recherche hybride gagne le plus, tandis que PropRAG conserve le meilleur rés
 
 ### LLM
 
-Vérifié le 2026-12-21
+Vérifié le 2026-12-21 · à revérifier
 
 ![LLM · Connaissances et raisonnement](assets/comparaison-llm.svg)
 

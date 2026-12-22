@@ -31,5 +31,49 @@
       "https://blog.google/products-and-platforms/products/education/ai-products-controls/",
       "https://arcprize.org/results/openai-gpt-6-3-astra"
     ]
+  },
+  "2026-12-22": {
+    "cutoff": "2026-12-22T06:00:00Z",
+    "queries": {
+      "llm": [
+        "anthropic.com",
+        "techcrunch.com"
+      ],
+      "agi": [
+        "metr.org",
+        "arcprize.org"
+      ],
+      "safety": [
+        "openai.com"
+      ],
+      "research": [
+        "arxiv.org"
+      ]
+    },
+    "candidates": [
+      "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+      "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "https://openai.com/safety-alignment/misalignment-reports/?sort=report"
+    ],
+    "scope": "Veille ciblée du 21 au 22 décembre, 06 h UTC",
+    "search_terms": {
+      "models": [
+        "Claude 5.6 December 21 2026 TechCrunch PST",
+        "actualité IA 21 décembre 2026 Claude Mistral Gemini agents RAG sécurité"
+      ],
+      "agi": [
+        "site:metr.org December 21 2026 AI",
+        "site:arcprize.org December 21 2026"
+      ],
+      "safety": [
+        "site:openai.com EIM1 December 21 2026"
+      ],
+      "research": [
+        "site:arxiv.org/abs Mon, 21 Dec 2026 LLM"
+      ],
+      "infra": [
+        "December 21 2026 AI agents MCP open weights Meta DeepSeek NVIDIA regulation"
+      ]
+    }
   }
 }
