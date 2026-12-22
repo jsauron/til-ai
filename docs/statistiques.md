@@ -1,6 +1,6 @@
 # Tendances et couverture
 
-Du 2026-11-22 au 2026-12-21 · 49 articles
+Du 2026-11-23 au 2026-12-22 · 49 articles
 
 ## Nature des publications
 
