@@ -1,4 +1,4 @@
-![TIL AI — Jeanne Sauron, veille et carnet de terrain en IA](assets/cover.svg)
+![TIL AI — Jeanne Sauron, veille et carnet de terrain en IA](assets/social-preview.png)
 
 [Classements IA](#classements-ia) · [À retenir](#bulletins) · [Modèles et coûts](#modèles-et-coûts) · [AGI](#agi) · [Finetuning](#finetuning) · [RAG](#rag) · [LLM](#llm) · [Top 10](#top-10) · [Couverture](#couverture-de-la-veille)
 
