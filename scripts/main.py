@@ -39,7 +39,13 @@ def run(args: argparse.Namespace) -> int:
     day = now.date().isoformat()
     date_path = ROOT / f"digests/{day[:4]}/{day[5:7]}/{day}.md"
     if args.index_only or not args.fixture:
-        for path, content in dashboard(ROOT, state["history"], now).items():
+        outputs = dashboard(ROOT, state["history"], now)
+        if args.index_only and not args.dry_run:
+            for name in ("agi", "adaptation", "rag", "llm"):
+                svg = ROOT / f"assets/comparaison-{name}.svg"
+                if svg not in outputs:
+                    svg.unlink(missing_ok=True)
+        for path, content in outputs.items():
             if not args.dry_run:
                 write_changed(path, content)
         return 0

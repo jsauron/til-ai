@@ -26,3 +26,38 @@ class PublicationTests(unittest.TestCase):
     def test_seen(self) -> None:
         with self.assertRaises(ValueError):
             self.check_row("2026-12-22T04:00:00Z", True)
+
+    def test_daily_credit(self):
+        from unittest.mock import patch
+        from scripts.publish import commit_daily
+        with patch("scripts.publish.git") as git:
+            commit_daily("2026-12-22")
+            args = git.call_args.args
+            self.assertEqual(args[-2:], ("-m", "Co-authored-by: Codex <codex@openai.com>"))
+            self.assertEqual(args.count(args[-1]), 1)
+
+    def test_graph_refresh(self):
+        from pathlib import Path
+        from tempfile import TemporaryDirectory
+        from unittest.mock import patch
+        from types import SimpleNamespace
+        from scripts import main
+        with TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root / "assets").mkdir()
+            (root / "data").mkdir()
+            (root / "config.yaml").write_text("{}")
+            (root / "data/seen.json").write_text('{"history":[]}')
+            stale = root / "assets/comparaison-llm.svg"
+            stale.write_text("ancien")
+            files = {root / ("assets/" + name + ".svg"): name for name in
+                     ("comparaison-couts", "comparaison-rag", "trends", "providers", "topics")}
+            with patch.object(main, "ROOT", root), patch.object(main, "dashboard", return_value=files):
+                args = SimpleNamespace(now="2026-12-22T06:00:00Z", index_only=True, dry_run=True)
+                main.run(args)
+                self.assertTrue(stale.exists())
+                args.dry_run = False
+                main.run(args)
+                self.assertFalse(stale.exists())
+                for path, value in files.items():
+                    self.assertEqual(path.read_text(), value)
