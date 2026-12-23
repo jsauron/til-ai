@@ -18,6 +18,9 @@ Codex prépare la veille à 6 h UTC à partir de sources publiques.
 
 **Dernière édition · [2026-12-22](digests/2026/12/2026-12-22.md)**
 
+- Repérer les appels qui désactivent le raisonnement. Anthropic indique que ces requêtes échouent sur les deux modèles 5.6.
+- Tester Sonnet en premier. À volume identique, Opus coûte deux fois plus cher.
+- Mesurer les jetons réellement facturés et la latence avant de changer de modèle par défaut.
 
 Éditions précédentes · [2026-12-21](digests/2026/12/2026-12-21.md)
 
@@ -25,35 +28,38 @@ Codex prépare la veille à 6 h UTC à partir de sources publiques.
 
 ## Classements IA
 
-Chaque ligne compare les candidats d’un même test. Les scores ne se comparent pas entre lignes.
+Comparez les résultats sur une même ligne. Les ex æquo partagent leur rang. Un tiret indique un rang sans candidat.
 
-| Domaine | 1er | 2e | 3e | Niveau · dernier contrôle |
+| Domaine | 1er | 2e | 3e | Statut · date |
 |---|---|---|---|---|
-| [AGI](#agi) | OpenAI · GPT-6.3 Astra **83,0** | Anthropic · Claude Fable 5.2 **81,2** | OpenAI · GPT-6.2 Astra **70,3** | Historique · 2026-12-21 |
-| [Finetuning](#finetuning) | GPT-6.3 Astra · Codex **31,4** | Fable 5.2 · Claude Code **28,7** | Opus 5.5 · Claude Code **26,9** | Indicatif · 2026-12-22 |
-| [LoRA et entraînement complet](#lora-et-entraînement-complet) | GPT-2 Medium · LoRA / GPT-2 Large · LoRA **70,4** | — | GPT-2 Large · complet **68,5** | Historique · 2026-12-21 |
-| [RAG](#rag) | PropRAG **48,3** | Recherche dense **44,6** | MonoT5 **35,8** | Historique · 2026-12-21 |
-| [LLM](#llm) | Anthropic · Sonnet 3.5-1022 **78,0** | DeepSeek · V3 **75,9** | Meta · Llama 3.1 405B Inst. **73,3** | Historique · 2026-12-21 |
-| [Agents IA](#agents-ia) | GPT-5.2 Thinking **82,0** | GPT-5.1 Thinking **77,9** | — | Historique · 2026-12-22 |
-| [Code](#code) | GPT-5.2 Thinking **80,0** | GPT-5.1 Thinking **76,3** | — | Historique · 2026-12-22 |
-| [Multimodal](#multimodal) | GPT-5.2 Thinking **82,1** | GPT-5.1 Thinking **67,0** | — | Historique · 2026-12-22 |
-| [Embeddings](#embeddings) | text-embedding-3-large **64,6** | text-embedding-3-small **62,3** | text-embedding-ada-002 **61,0** | Historique · 2026-12-22 |
-| [Vitesse](#vitesse) | GPT-4o **2,0×** | GPT-4 Turbo **1,0×** | — | Historique · 2026-12-22 |
-| [Coût de 1 000 requêtes](#modèles-et-coûts) | GPT-6.2 Sol / Claude Sonnet 5.6 **9,0 $** | — | Gemini 4 Carbon / Claude Opus 5.6 **18,0 $** | Simulation · 2026-12-22 |
+| [AGI](#agi) | OpenAI · GPT-6.3 Astra **83,0** | Anthropic · Claude Fable 5.2 **81,2** | OpenAI · GPT-6.2 Astra **70,3** | ⚪ Historique · 2026-12-21 |
+| [Finetuning](#finetuning) | GPT-6.3 Astra · Codex **31,4** | Fable 5.2 · Claude Code **28,7** | Opus 5.5 · Claude Code **26,9** | 🟡 Indicatif · 2026-12-22 |
+| [LoRA et entraînement complet](#lora-et-entraînement-complet) | GPT-2 Medium · LoRA / GPT-2 Large · LoRA **70,4** | — | GPT-2 Large · complet **68,5** | ⚪ Historique · 2026-12-21 |
+| [RAG](#rag) | PropRAG **48,3** | Recherche dense **44,6** | MonoT5 **35,8** | ⚪ Historique · 2026-12-21 |
+| [LLM](#llm) | Anthropic · Sonnet 3.5-1022 **78,0** | DeepSeek · V3 **75,9** | Meta · Llama 3.1 405B Inst. **73,3** | ⚪ Historique · 2026-12-21 |
+| [Agents IA](#agents-ia) | GPT-5.2 Thinking **82,0** | GPT-5.1 Thinking **77,9** | — | ⚪ Historique · 2026-12-22 |
+| [Code](#code) | GPT-5.2 Thinking **80,0** | GPT-5.1 Thinking **76,3** | — | ⚪ Historique · 2026-12-22 |
+| [Multimodal](#multimodal) | GPT-5.2 Thinking **82,1** | GPT-5.1 Thinking **67,0** | — | ⚪ Historique · 2026-12-22 |
+| [Embeddings](#embeddings) | text-embedding-3-large **64,6** | text-embedding-3-small **62,3** | text-embedding-ada-002 **61,0** | ⚪ Historique · 2026-12-22 |
+| [Vitesse](#vitesse) | GPT-4o **2,0×** | GPT-4 Turbo **1,0×** | — | ⚪ Historique · 2026-12-22 |
+| [Coût de 1 000 requêtes](#modèles-et-coûts) | GPT-6.2 Sol / Claude Sonnet 5.6 **9,0 $** | — | Gemini 4 Carbon / Claude Opus 5.6 **18,0 $** | 🔢 Simulation · 2026-12-22 · Tarifs à revérifier |
 
-🟢 **Consolidé** · Au moins deux équipes indépendantes sur le même protocole, études de 90 jours maximum revérifiées le jour du relevé.<br>
-🟡 **Indicatif** · Une source vérifiée pour cette édition.<br>
-⚪ **Historique** · Étude ancienne ou contrôle antérieur. Les dates indiquent le dernier contrôle de la source.
+**Lecture du relevé du 2026-12-22**
 
-Les variations entre parenthèses indiquent les écarts non nuls depuis le [relevé du 2026-12-21](data/releves/2026-12-21.json) pour les tests suivis à protocole identique.
+- 🟢 **Consolidé** (0) · Moyenne d’au moins deux études indépendantes de 90 jours maximum, contrôlées le jour du relevé, avec le même protocole et au moins deux candidats communs.
+- 🟡 **Indicatif** (1) · Une étude de 90 jours maximum ou un classement en ligne contrôlé le jour du relevé.
+- ⚪ **Historique** (9) · Étude de plus de 90 jours, date de publication inconnue ou dernier contrôle antérieur au relevé.
+- 🔢 **Simulation** · Coût calculé à la date du relevé. Le tableau des tarifs précise le dernier contrôle de chaque fournisseur.
+
+Pour les mesures de performance, la date affichée est celle du dernier contrôle de la source.
 
 ## Modèles et coûts
 
 ![Coût des modèles par ordre croissant](assets/comparaison-couts.svg)
 
-Les dates en jaune signalent les tarifs à revérifier. Le classement porte uniquement sur le coût.
+Le tableau signale les tarifs « à revérifier ». Le classement porte uniquement sur le coût.
 
-Tarifs standard en dollars américains · [Historique](data/releves/) · Contrôle du 2026-12-22. Entrée et sortie par million de jetons. Cliquez sur un fournisseur pour vérifier son tarif.
+Tarifs standard en dollars américains · [Historique](data/releves/) · Relevé du 2026-12-22. Entrée et sortie par million de jetons. Cliquez sur un fournisseur pour vérifier son tarif.
 
 | Fournisseur | Modèle | Entrée | Sortie | 1 000 requêtes | Vérifié le |
 |---|---|---:|---:|---:|---|
@@ -75,23 +81,23 @@ Chaque requête comprend 2 000 jetons en entrée et 500 jetons facturés en sort
 
 ### AGI
 
-**Historique** · Dernier contrôle le 2026-12-21
+⚪ **Historique** · Dernier contrôle le 2026-12-21
 
 ![AGI · Résolution de tâches interactives](assets/comparaison-agi.svg)
 
-[ARC-AGI-3 standard · Score en % et coût total indiqué par ARC Prize](https://arcprize.org/leaderboard) · 2026-12-21 · à revérifier
+[ARC-AGI-3 standard · Score en % et coût total indiqué par ARC Prize](https://arcprize.org/leaderboard)
 
 GPT-6.3 Astra dépasse GPT-6.2 Astra de 12,7 points dans ce protocole. Les budgets diffèrent. Ce test ne mesure ni la distance à l’AGI ni l’autonomie en production.
 
 <details><summary>Résultats de la source</summary>
 
-- OpenAI · GPT-6.3 Astra — 83,0 22 100 $
-- Anthropic · Claude Fable 5.2 — 81,2 21 900 $
-- OpenAI · GPT-6.2 Astra — 70,3 29 500 $
-- Google · Gemini 4 Carbon — 65,1 7 200 $
-- OpenAI · GPT-6.2 Sol — 54,9 6 600 $
-- Anthropic · Claude Sonnet 5.5 — 24,3 7 400 $
-- DeepSeek · V4.1 Flash 1214 — 1,2 902,69 $
+- OpenAI · GPT-6.3 Astra — 83,0 · 22 100 $
+- Anthropic · Claude Fable 5.2 — 81,2 · 21 900 $
+- OpenAI · GPT-6.2 Astra — 70,3 · 29 500 $
+- Google · Gemini 4 Carbon — 65,1 · 7 200 $
+- OpenAI · GPT-6.2 Sol — 54,9 · 6 600 $
+- Anthropic · Claude Sonnet 5.5 — 24,3 · 7 400 $
+- DeepSeek · V4.1 Flash 1214 — 1,2 · 902,69 $
 
 </details>
 
@@ -101,7 +107,7 @@ GPT-6.3 Astra dépasse GPT-6.2 Astra de 12,7 points dans ce protocole. Les budge
 
 TinkerBench compare des couples modèle-agent selon la qualité et le coût de l’entraînement.
 
-**Indicatif** · Dernier contrôle le 2026-12-22
+🟡 **Indicatif** · Dernier contrôle le 2026-12-22
 
 ![Finetuning · Thinking Machines Lab](assets/comparaison-adaptation-etude.svg)
 
@@ -129,30 +135,30 @@ TinkerBench compare des couples modèle-agent selon la qualité et le coût de l
 
 ### LoRA et entraînement complet
 
-**Historique** · Dernier contrôle le 2026-12-21
+⚪ **Historique** · Dernier contrôle le 2026-12-21
 
 ![Finetuning · Entraînement complet ou LoRA](assets/comparaison-adaptation.svg)
 
-[OpenAI GPT-2 · E2E NLG · Score BLEU et millions de paramètres entraînés](https://arxiv.org/html/2106.09685v2) · 2026-12-21 · à revérifier
+[OpenAI GPT-2 · E2E NLG · Score BLEU et millions de paramètres entraînés](https://arxiv.org/html/2106.09685v2) · Version du 2021-10-16
 
 Sur GPT-2 Medium, LoRA entraîne 0,35 million de paramètres contre 354,92 millions pour l’ajustement complet. Le tableau 3 de l’étude LoRA reprend les références complètes de travaux antérieurs. Cette expérience historique ne prédit pas le gain sur un modèle récent.
 
 <details><summary>Résultats de la source</summary>
 
-- GPT-2 Medium · LoRA — 70,4 0,35 M
-- GPT-2 Large · LoRA — 70,4 0,77 M
-- GPT-2 Large · complet — 68,5 774,03 M
-- GPT-2 Medium · complet — 68,2 354,92 M
+- GPT-2 Medium · LoRA — 70,4 · 0,35 M
+- GPT-2 Large · LoRA — 70,4 · 0,77 M
+- GPT-2 Large · complet — 68,5 · 774,03 M
+- GPT-2 Medium · complet — 68,2 · 354,92 M
 
 </details>
 
 ### RAG
 
-**Historique** · Dernier contrôle le 2026-12-21
+⚪ **Historique** · Dernier contrôle le 2026-12-21
 
 ![RAG · Retrouver tous les passages nécessaires](assets/comparaison-rag.svg)
 
-[MuSiQue · 1 417 questions · Chain@5 en % avant et après KNIT, gain en points](https://arxiv.org/html/2612.30020v1) · 2026-12-21 · à revérifier
+[MuSiQue · 1 417 questions · Chain@5 en % avant et après KNIT, gain en points](https://arxiv.org/html/2612.30020v1) · Version du 2026-12-18
 
 La recherche hybride gagne le plus, tandis que PropRAG conserve le meilleur résultat final. Le tableau 22 de cette prépublication mesure la présence des passages nécessaires parmi les cinq retenus. La qualité de la réponse finale reste à tester.
 
@@ -168,11 +174,11 @@ La recherche hybride gagne le plus, tandis que PropRAG conserve le meilleur rés
 
 ### LLM
 
-**Historique** · Dernier contrôle le 2026-12-21
+⚪ **Historique** · Dernier contrôle le 2026-12-21
 
 ![LLM · Connaissances et raisonnement](assets/comparaison-llm.svg)
 
-[MMLU-Pro · Réponses exactes en % · Comparaison historique publiée par DeepSeek](https://arxiv.org/html/2412.19437v1) · 2026-12-21 · à revérifier
+[MMLU-Pro · Réponses exactes en % · Comparaison historique publiée par DeepSeek](https://arxiv.org/html/2412.19437v1) · Version du 2024-12-27
 
 DeepSeek passe de 58,5 à 75,9 entre V2 et V3 sur ce test. Les résultats proviennent du rapport technique de V3 et concernent les versions indiquées. Pour choisir un modèle actuel, reproduire la comparaison sur des exemples métier.
 
@@ -190,7 +196,7 @@ DeepSeek passe de 58,5 à 75,9 entre V2 et V3 sur ce test. Les résultats provie
 
 ### Agents IA
 
-**Historique** · Dernier contrôle le 2026-12-22
+⚪ **Historique** · Dernier contrôle le 2026-12-22
 
 ![Agents IA · OpenAI](assets/comparaison-agents-etude.svg)
 
@@ -207,7 +213,7 @@ DeepSeek passe de 58,5 à 75,9 entre V2 et V3 sur ce test. Les résultats provie
 
 ### Code
 
-**Historique** · Dernier contrôle le 2026-12-22
+⚪ **Historique** · Dernier contrôle le 2026-12-22
 
 ![Code · OpenAI](assets/comparaison-coding-etude.svg)
 
@@ -224,7 +230,7 @@ DeepSeek passe de 58,5 à 75,9 entre V2 et V3 sur ce test. Les résultats provie
 
 ### Multimodal
 
-**Historique** · Dernier contrôle le 2026-12-22
+⚪ **Historique** · Dernier contrôle le 2026-12-22
 
 ![Multimodal · OpenAI](assets/comparaison-vision-etude.svg)
 
@@ -241,7 +247,7 @@ DeepSeek passe de 58,5 à 75,9 entre V2 et V3 sur ce test. Les résultats provie
 
 ### Embeddings
 
-**Historique** · Dernier contrôle le 2026-12-22
+⚪ **Historique** · Dernier contrôle le 2026-12-22
 
 ![Embeddings · OpenAI](assets/comparaison-embeddings-etude.svg)
 
@@ -259,7 +265,7 @@ DeepSeek passe de 58,5 à 75,9 entre V2 et V3 sur ce test. Les résultats provie
 
 ### Vitesse
 
-**Historique** · Dernier contrôle le 2026-12-22
+⚪ **Historique** · Dernier contrôle le 2026-12-22
 
 ![Vitesse · OpenAI](assets/comparaison-speed-etude.svg)
 
@@ -269,8 +275,8 @@ DeepSeek passe de 58,5 à 75,9 entre V2 et V3 sur ce test. Les résultats provie
 
 | Rang | Candidat | Score |
 |---:|---|---:|
-| 1 | GPT-4o | 2,0 |
-| 2 | GPT-4 Turbo | 1,0 |
+| 1 | GPT-4o | 2,0× |
+| 2 | GPT-4 Turbo | 1,0× |
 
 </details>
 
@@ -295,9 +301,9 @@ Priorité de lecture sur 30 jours · Deux articles maximum par groupe de sources
 
 ## Couverture de la veille
 
-Les volumes indiquent les sujets couverts et les sources consultées. Ils ne mesurent ni la performance ni la popularité des modèles.
+Les graphiques comptent les articles retenus par thème et par source. Ils ne mesurent ni la performance ni la popularité des modèles.
 
-![Couverture hebdomadaire](assets/trends.svg)
+![Couverture sur quatre semaines glissantes](assets/trends.svg)
 
 <details><summary>Classements par thème et par source sur 30 jours</summary>
 

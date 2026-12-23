@@ -81,9 +81,29 @@ def changes(root, data):
     return [f"**Évolution depuis le [relevé du {path.stem}](data/releves/{path.name})**", "", *rows, ""]
 
 
+MARKERS = {"Consolidé": "🟢", "Indicatif": "🟡", "Historique": "⚪"}
+# Publication dates of the exact source versions, independent of the review date.
+PUBLISHED = {
+    "https://arxiv.org/html/2106.09685v2": "2021-10-16",
+    "https://arxiv.org/html/2612.30020v1": "2026-12-18",
+    "https://arxiv.org/html/2412.19437v1": "2024-12-27",
+}
+
+
+def status(checked, day, published=None, *, live=False):
+    verified = date.fromisoformat(checked)
+    if verified > day:
+        raise ValueError("Contrôle postérieur au relevé")
+    if verified != day:
+        return "Historique"
+    if live or (published and 0 <= (day - date.fromisoformat(published)).days <= 90):
+        return "Indicatif"
+    return "Historique"
+
+
 def consensus(studies, day):
     current = []
-    labs, hosts = set(), set()
+    labs, hosts, protocols = set(), set(), set()
     for study in studies:
         published = date.fromisoformat(study["date"])
         checked = date.fromisoformat(study["checked"])
@@ -92,6 +112,7 @@ def consensus(studies, day):
         host = urlsplit(study["url"]).hostname
         if not host or not study["url"].startswith("https://"):
             raise ValueError("Source invalide")
+        host = host.removeprefix("www.")
         lab = study["lab"].strip().casefold()
         scores = dict(study["rows"])
         if len(scores) != len(study["rows"]) or not all(0 <= v <= 100 for v in scores.values()):
@@ -100,8 +121,9 @@ def consensus(studies, day):
             continue
         labs.add(lab)
         hosts.add(host)
+        protocols.add(study["protocol"])
         current.append(scores)
-    if len(current) < 2 or len({s["protocol"] for s in studies}) != 1:
+    if len(current) < 2 or len(protocols) != 1:
         return []
     common = set.intersection(*(set(c) for c in current))
     if len(common) < 2:
@@ -148,7 +170,7 @@ def comparisons(root: Path) -> tuple[list[str], dict[Path, str]]:
         return value if value == data["checked"] else value + " · à revérifier"
 
     lines = ["## Modèles et coûts", "",
-             f"Tarifs standard en dollars américains · [Historique](data/releves/) · Contrôle du {data['checked']}. "
+             f"Tarifs standard en dollars américains · [Historique](data/releves/) · Relevé du {data['checked']}. "
              "Entrée et sortie par million de jetons. Cliquez sur un fournisseur pour vérifier son tarif.", "",
              "| Fournisseur | Modèle | Entrée | Sortie | 1 000 requêtes | Vérifié le |", "|---|---|---:|---:|---:|---|"]
     for provider, model, incoming, outgoing in sorted(data["prices"], key=lambda r: cost(*r[2:])):
@@ -161,13 +183,13 @@ def comparisons(root: Path) -> tuple[list[str], dict[Path, str]]:
               ]
     assets = {root / "assets/comparaison-couts.svg": price_chart(data)}
     lines[2:2] = ["![Coût des modèles par ordre croissant](assets/comparaison-couts.svg)", "",
-                  "Les dates en jaune signalent les tarifs à revérifier. Le classement porte uniquement sur le coût.", ""]
+                  "Le tableau signale les tarifs « à revérifier ». Le classement porte uniquement sur le coût.", ""]
     file = root / "data/benchmarks.json"
     registry = json.loads(file.read_text()) if file.exists() else {}
     day = date.fromisoformat(data["checked"])
     summary = ["## Classements IA", "",
-               "Chaque ligne compare les candidats d’un même test. Les scores ne se comparent pas entre lignes.", "",
-               "| Domaine | 1er | 2e | 3e | Niveau · dernier contrôle |",
+               "Comparez les résultats sur une même ligne. Les ex æquo partagent leur rang. Un tiret indique un rang sans candidat.", "",
+               "| Domaine | 1er | 2e | 3e | Statut · date |",
                "|---|---|---|---|---|"]
     history = sorted(p for p in (root / "data/releves").glob("????-??-??.json") if p.stem < data["checked"])
     old = json.loads(history[-1].read_text()) if history else {}
@@ -175,7 +197,7 @@ def comparisons(root: Path) -> tuple[list[str], dict[Path, str]]:
     def show(key, title, panel, level, checked, kind="", delta=None):
         path = f"assets/comparaison-{key}.svg"
         assets[root / path] = chart(kind, panel)
-        lines.extend([f"**{level}** · Dernier contrôle le {checked}", "",
+        lines.extend([f"{MARKERS[level]} **{level}** · Dernier contrôle le {checked}", "",
                       f"![{panel['title']}]({path})", ""])
         scores = {}
         for name, value, extra in panel["rows"]:
@@ -193,7 +215,7 @@ def comparisons(root: Path) -> tuple[list[str], dict[Path, str]]:
             podium.extend(["—"] * (len(names) - 1))
         cells = " | ".join((podium + ["—"] * 3)[:3])
         anchor = title.lower().replace(" ", "-")
-        summary.append(f"| [{title}](#{anchor}) | {cells} | {level} · {checked} |")
+        summary.append(f"| [{title}](#{anchor}) | {cells} | {MARKERS[level]} {level} · {checked} |")
 
     for key in dict.fromkeys([*data["panels"], *registry]):
         panel = data["panels"].get(key)
@@ -202,20 +224,27 @@ def comparisons(root: Path) -> tuple[list[str], dict[Path, str]]:
             continue
         title = panel["title"].split(" · ")[0] if panel else studies[0]["title"]
         lines.extend([f"### {title}", ""])
+        studies = sorted(studies, key=lambda study: study["date"], reverse=True)
         rows = consensus(studies, day)
         if rows:
+            protocol = next(s["protocol"] for s in studies
+                            if s["lab"].strip() and status(s["checked"], day, s["date"]) == "Indicatif")
+            scale = 100
+            if key == "speed":
+                scale = max(1, max(value for _, value, _ in rows))
+                rows = [(name, value, "× · " + count) for name, value, count in rows]
             show(key + "-moyenne", title, dict(title=title + " · Moyenne des scores",
-                 subtitle=studies[0]["protocol"], rows=rows), "Consolidé", day)
+                 subtitle=protocol, rows=rows, scale=scale), "Consolidé", day)
         if studies and key == "adaptation":
             lines.extend(["TinkerBench compare des couples modèle-agent selon la qualité et le coût de l’entraînement.", ""])
-        for i, study in enumerate(sorted(studies, key=lambda s: s["date"], reverse=True)):
+        for i, study in enumerate(studies):
+            unit = "×" if key.startswith("speed") else ""
             if not rows and i == 0:
-                recent = (day - date.fromisoformat(study["date"])).days <= 90 and study["checked"] == str(day)
-                unit = "×" if key.startswith("speed") else ""
+                level = status(study["checked"], day, study["date"])
                 show(key + "-etude", title, dict(title=title + " · " + study["lab"],
                      subtitle=study["protocol"], rows=[(n, v, unit) for n, v in study["rows"]],
                      scale=max(1, max(v for _, v in study["rows"])) if key == "speed" else 100),
-                     "Indicatif" if recent else "Historique", study["checked"])
+                     level, study["checked"])
             lines.extend([f"[{study['lab']}]({study['url']}) · {study['protocol']} · "
                           f"Publié le {study['date']} · Vérifié le {study['checked']}", "",
                           "<details><summary>Scores de l’étude</summary>", "",
@@ -224,7 +253,7 @@ def comparisons(root: Path) -> tuple[list[str], dict[Path, str]]:
                 if not j or value != last:
                     rank = j + 1
                 last = value
-                lines.append(f"| {rank} | {name} | {fr(value)} |")
+                lines.append(f"| {rank} | {name} | {fr(value)}{unit} |")
             lines.extend(["", "</details>", ""])
         if not panel:
             continue
@@ -237,12 +266,15 @@ def comparisons(root: Path) -> tuple[list[str], dict[Path, str]]:
             before = {n: v + (x if key == "rag" else 0) for n, v, x in previous["rows"]}
             delta = {n: round(v + (x if key == "rag" else 0) - before[n], 1)
                      for n, v, x in panel["rows"] if n in before}
-        level = "Historique" if key in ("adaptation", "llm") or data["verified"][key] != str(day) else "Indicatif"
+        published = PUBLISHED.get(panel["source"])
+        level = status(data["verified"][key], day, published,
+                       live=panel["source"] == "https://arcprize.org/leaderboard")
         show(key, title, panel, level, data["verified"][key], key, delta)
-        lines.extend([f"[{panel['subtitle']}]({panel['source']}) · {stamp(key)}", "",
+        version = f" · Version du {published}" if published else ""
+        lines.extend([f"[{panel['subtitle']}]({panel['source']}){version}", "",
                       panel["note"], "", "<details><summary>Résultats de la source</summary>", ""])
         for name, value, extra in sorted(panel["rows"], key=lambda r: -(r[1]+(r[2] if key=="rag" else 0))):
-            result = f"{fr(value)} → {fr(value+extra)}" if key=="rag" else f"{fr(value)} {extra}".strip()
+            result = f"{fr(value)} → {fr(value+extra)}" if key=="rag" else fr(value) + (f" · {extra}" if extra else "")
             lines.append(f"- {name} — {result}")
         lines.extend(["", "</details>", ""])
         if key == "agi":
@@ -253,10 +285,17 @@ def comparisons(root: Path) -> tuple[list[str], dict[Path, str]]:
         tied = [model for _, model, a, b in prices if cost(a, b) == amount]
         places.extend([f"{' / '.join(tied)} **{fr(amount)} $**"] + ["—"] * (len(tied) - 1))
     cells = " | ".join((places + ["—"] * 3)[:3])
-    summary.append(f"| [Coût de 1 000 requêtes](#modèles-et-coûts) | {cells} | Simulation · {day} |")
-    summary.extend(["", "🟢 **Consolidé** · Au moins deux équipes indépendantes sur le même protocole, études de 90 jours maximum revérifiées le jour du relevé.<br>"
-                    "\n🟡 **Indicatif** · Une source vérifiée pour cette édition.<br>"
-                    "\n⚪ **Historique** · Étude ancienne ou contrôle antérieur. Les dates indiquent le dernier contrôle de la source.", ""])
-    if history:
+    verified = {data["verified"][p] for p, *_ in prices}
+    review = "Tarifs à jour" if verified == {str(day)} else "Tarifs à revérifier"
+    summary.append(f"| [Coût de 1 000 requêtes](#modèles-et-coûts) | {cells} | 🔢 Simulation · {day} · {review} |")
+    counts = {level: sum(f"| {marker} {level} · " in line for line in summary)
+              for level, marker in MARKERS.items()}
+    summary.extend(["", f"**Lecture du relevé du {day}**", "",
+                    f"- 🟢 **Consolidé** ({counts['Consolidé']}) · Moyenne d’au moins deux études indépendantes de 90 jours maximum, contrôlées le jour du relevé, avec le même protocole et au moins deux candidats communs.",
+                    f"- 🟡 **Indicatif** ({counts['Indicatif']}) · Une étude de 90 jours maximum ou un classement en ligne contrôlé le jour du relevé.",
+                    f"- ⚪ **Historique** ({counts['Historique']}) · Étude de plus de 90 jours, date de publication inconnue ou dernier contrôle antérieur au relevé.",
+                    "- 🔢 **Simulation** · Coût calculé à la date du relevé. Le tableau des tarifs précise le dernier contrôle de chaque fournisseur.", "",
+                    "Pour les mesures de performance, la date affichée est celle du dernier contrôle de la source.", ""])
+    if history and any(" (+" in line or " (-" in line for line in summary):
         summary.extend([f"Les variations entre parenthèses indiquent les écarts non nuls depuis le [relevé du {history[-1].stem}](data/releves/{history[-1].name}) pour les tests suivis à protocole identique.", ""])
     return summary + lines, assets

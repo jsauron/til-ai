@@ -1,4 +1,5 @@
 """Import one approved daily Drive edition. Never commit the raw envelope."""
+from copy import deepcopy
 import json
 import os
 import re
@@ -10,6 +11,8 @@ from urllib.parse import urlencode
 from urllib.request import Request, urlopen
 
 from scripts.evidence import TYPES
+from scripts.render import edition_summary, highlights
+from scripts.references import groups
 from scripts.publish import CURRENT, ROOT, archive, commit_daily, git, require, reviewed, validate
 
 
@@ -45,6 +48,50 @@ def save(path, data):
     Path(path).write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n")
 
 
+def daily_review(previous, registry, obj, day):
+    """Only refresh a source if its complete measurements match the review."""
+    key = day.isoformat()
+    updated = deepcopy(registry)
+    verified, seen = set(), set()
+    sources = groups(previous)
+    studies = [(topic, study) for topic, entries in updated.items() for study in entries]
+    for section in ("prices", "benchmarks"):
+        entries = obj.get(section, [])
+        require(isinstance(entries, list), "Liste de contrôles attendue")
+        for item in entries:
+            require(isinstance(item, dict) and item.get("verified") == key,
+                    "Contrôle sans date ou hors édition")
+            url, protocol = item.get("source"), item.get("protocol")
+            identity = (section, url, protocol)
+            require(identity not in seen, "Contrôle en double")
+            seen.add(identity)
+            if protocol is not None:
+                matches = [s for _, s in studies if (s["url"], s["protocol"]) == (url, protocol)]
+                require(section == "benchmarks" and len(matches) == 1, "Étude ou protocole inconnu")
+                study = matches[0]
+                require(item.get("date") == study["date"] and study["date"] <= study["checked"] <= key,
+                        "Date de publication ou de contrôle incohérente")
+                expected = study
+            else:
+                matches = [k for k, g in sources.items() if g["source"] == url
+                           and (k in previous["links"]) == (section == "prices")]
+                require(len(matches) == 1, "Source inconnue ou ambiguë")
+                name = matches[0]
+                expected = sources[name]
+                for field in ("title", "subtitle", "note"):
+                    require(field not in item or item[field] == expected.get(field),
+                            "Définition du test modifiée")
+                verified.add(name)
+            rows = item.get("rows")
+            require(isinstance(rows, list) and all(isinstance(row, list) and
+                    all(type(value) in (str, int, float) for value in row) for row in rows)
+                    and sorted(rows, key=str) == sorted(expected["rows"], key=str),
+                    "Valeur, unité ou périmètre modifié : revue manuelle requise")
+            if protocol is not None:
+                study["checked"] = key
+    return reviewed(previous, previous, day, verified), updated
+
+
 def prepare(day, obj):
     key = day.isoformat()
     require(obj.get("schema") == "til-ai.daily.v1" and obj.get("day") == key
@@ -69,16 +116,18 @@ def prepare(day, obj):
     digest, brief = obj["digest_md"], obj["brief_md"]
     validate(old, state, log, day, digest, brief)
     previous = load(CURRENT)
-    # No new verification date unless the exact price row and source match.
-    verified = set()
-    for provider, url in previous["links"].items():
-        prices = [r for r in previous["prices"] if r[0] == provider]
-        if {"source": url, "rows": prices, "verified": key} in obj.get("prices", []):
-            verified.add(provider)
-    for panel, group in previous["panels"].items():
-        if (group | {"verified": key}) in obj.get("benchmarks", []):
-            verified.add(panel)
-    current = reviewed(previous, previous, day, verified)
+    registry = load("data/benchmarks.json")
+    current, updated = daily_review(previous, registry, obj, day)
+    summary = edition_summary(digest, brief, rows, obj.get("highlights"))
+    if "highlights" in obj:
+        require(obj["highlights"] == summary, "Résumé invalide")
+        log["highlights"] = summary
+    elif not highlights(digest) and not highlights(brief):
+        log["summary_fallback"] = summary
+    if not obj.get("benchmarks"):
+        print("::warning::Aucun benchmark revérifié. Contrôles antérieurs conservés.")
+    if updated != registry:
+        save("data/benchmarks.json", updated)
     issue = Path(f"digests/{day:%Y/%m}/{key}.md")
     issue.parent.mkdir(parents=True, exist_ok=True)
     for path, content in [(issue, digest), (Path(f"docs/brief-{key}.md"), brief)]:

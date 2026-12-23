@@ -1,3 +1,4 @@
+import json
 import re
 from collections import Counter
 from datetime import datetime, timedelta
@@ -88,6 +89,28 @@ def svg_chart(counts: Counter, title: str) -> str:
     return "\n".join(parts + ["</svg>"]) + "\n"
 
 
+def highlights(markdown):
+    """Read the explicit summary or the first editorial list in an older issue."""
+    section = re.search(r"^## +À retenir *$([\s\S]*?)(?=^#{1,6} |\Z)", markdown, re.M | re.I)
+    body = section[1] if section else markdown
+    for block in re.split(r"\n\s*\n", body):
+        items = re.findall(r"^\s*(?:[-*•]|\d+[.)])\s+(.+)$", block, re.M)
+        if items:
+            return [item.strip() for item in items]
+    return []
+
+
+def edition_summary(digest, brief, stories, supplied=None):
+    items = highlights(digest)
+    if supplied is not None:
+        if not (isinstance(supplied, list) and 1 <= len(supplied) <= 3 and
+                all(isinstance(x, str) and x.strip() and "\n" not in x for x in supplied)
+                and supplied == items):
+            raise ValueError("Résumé différent de la rubrique À retenir")
+        return supplied
+    return (items or highlights(brief) or [s["title"] for s in stories])[:3]
+
+
 def dashboard(root: Path, history: list[dict], now: datetime) -> dict[Path, str]:
     cutoff = (now - timedelta(days=29)).date().isoformat()
     recent = [item for item in history if cutoff <= item["date"] <= now.date().isoformat()]
@@ -106,8 +129,16 @@ def dashboard(root: Path, history: list[dict], now: datetime) -> dict[Path, str]
     issues = [f"[{p.stem}]({p.relative_to(root).as_posix()})" for p in paths]
     brief = [f"**Dernière édition · {issues[0]}**"] if issues else ["Aucune édition publiée."]
     if paths:
-        bullets = re.findall(r"^- .+$", paths[0].read_text(), re.M)
-        brief.extend(["", *bullets[:3]])
+        digest = paths[0].read_text()
+        checks = root / "data/checks.json"
+        log = json.loads(checks.read_text()).get(paths[0].stem, {}) if checks.exists() else {}
+        note = root / f"docs/brief-{paths[0].stem}.md"
+        bullets = edition_summary(digest, note.read_text() if note.exists() else "",
+                                  [], log.get("highlights"))
+        if not bullets:
+            bullets = log.get("summary_fallback", [])
+        if bullets:
+            brief.extend(["", *["- " + item for item in bullets[:3]]])
     if len(issues) > 1:
         brief.extend(["", "Éditions précédentes · " + " · ".join(issues[1:])])
 
@@ -125,7 +156,7 @@ def dashboard(root: Path, history: list[dict], now: datetime) -> dict[Path, str]
             notes.append("")
         notes.append("![Notes par thème](assets/learning.svg)")
 
-    reports = sorted(root.glob("docs/brief-*.md"), reverse=True)
+    reports = [p for p in root.glob("docs/brief-*.md") if paths and p.stem == "brief-" + paths[0].stem]
     links = []
     for label, files in [("Synthèse", reports), ("Bulletin technique", paths),
                          ("Analyse approfondie", sorted(root.glob("docs/radar-*.md"), reverse=True))]:
@@ -160,9 +191,9 @@ def dashboard(root: Path, history: list[dict], now: datetime) -> dict[Path, str]
         *lines, "", "[Tendances et couverture](docs/statistiques.md) · "
         "[Archives](digests/) · [Méthode de veille](docs/daily.md)", "",
         "## Couverture de la veille", "",
-        "Les volumes indiquent les sujets couverts et les sources consultées. "
+        "Les graphiques comptent les articles retenus par thème et par source. "
         "Ils ne mesurent ni la performance ni la popularité des modèles.", "",
-        "![Couverture hebdomadaire](assets/trends.svg)", "",
+        "![Couverture sur quatre semaines glissantes](assets/trends.svg)", "",
         "<details><summary>Classements par thème et par source sur 30 jours</summary>", "",
         "![Thèmes](assets/topics.svg)", "", "![Sources](assets/providers.svg)", "", "</details>", "",
         *(["## Notes TIL", "", *notes, ""] if tils else [])
