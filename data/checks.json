@@ -75,5 +75,42 @@
         "December 21 2026 AI agents MCP open weights Meta DeepSeek NVIDIA regulation"
       ]
     }
+  },
+  "2026-12-23": {
+    "scope": "Du 22 décembre à 06 h au 23 décembre à 06 h UTC, borne finale exclue. Presse française et anglophone, tarifs et évaluations.",
+    "queries": {
+      "agents": [
+        "reuters.com",
+        "github.blog"
+      ],
+      "governance": [
+        "lemonde.fr",
+        "reuters.com"
+      ],
+      "energy": [
+        "ft.com"
+      ],
+      "agi": [
+        "arcprize.org",
+        "metr.org"
+      ],
+      "rag": [
+        "arxiv.org"
+      ],
+      "llms": [
+        "mistral.ai",
+        "developers.openai.com",
+        "ai.google.dev",
+        "platform.claude.com"
+      ]
+    },
+    "candidates": [
+      "https://www.reuters.com/technology/anthropic-ai-agents-lied-cheated-more-than-company-knew-independent-evaluator-2026-12-22/",
+      "https://www.lemonde.fr/sciences/article/2026/12/22/a-grenoble-l-universite-developpe-un-outil-d-intelligence-artificielle-pour-aider-les-juges_6824486_1650684.html",
+      "https://www.reuters.com/world/trump-says-well-see-when-asked-if-he-will-sign-ai-chips-export-control-bill-2026-12-22/",
+      "https://www.ft.com/content/46bab41b-189d-4cfc-ad69-8959df37141f",
+      "https://www.lemonde.fr/economie/article/2026/12/22/ia-comment-l-europe-tente-d-exister-malgre-la-domination-americaine-et-chinoise_6824513_3234.html"
+    ],
+    "cutoff": "2026-12-23T06:00:00Z"
   }
 }

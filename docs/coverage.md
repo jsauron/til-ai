@@ -2,26 +2,62 @@
 
 Search counts cover logged domain targets only. Archive counts include all editions. Missing logs remain unknown.
 
+## 2026-12-23 · Du 22 décembre à 06 h au 23 décembre à 06 h UTC, borne finale exclue. Presse française et anglophone, tarifs et évaluations.
+
+| Topic | Domains searched | Selected in search | Archived | Status |
+|---|---|---:|---:|---|
+| agents | reuters.com, github.blog | 2 | 16 | Selected |
+| agi | arcprize.org, metr.org | 0 | 5 | Checked, none retained |
+| ai-architecture | — | 0 | 0 | No search log |
+| ai-coding | — | 0 | 4 | No search log |
+| ai-product | — | 0 | 3 | No search log |
+| business | — | 1 | 3 | No search log |
+| energy | ft.com | 1 | 2 | Selected |
+| evals | — | 1 | 16 | No search log |
+| fine-tuning | — | 0 | 1 | No search log |
+| fundamentals | — | 0 | 0 | No search log |
+| governance | lemonde.fr, reuters.com | 2 | 10 | Selected |
+| inference | — | 0 | 9 | No search log |
+| infrastructure | — | 2 | 4 | No search log |
+| llm-ops | — | 0 | 3 | No search log |
+| llms | mistral.ai, developers.openai.com, ai.google.dev, platform.claude.com | 1 | 8 | Selected |
+| multimodal | — | 0 | 7 | No search log |
+| open-data | — | 0 | 1 | No search log |
+| open-weights | — | 0 | 1 | No search log |
+| rag | arxiv.org | 0 | 3 | Checked, none retained |
+| research | — | 0 | 6 | No search log |
+| robotics | — | 0 | 1 | No search log |
+| security | — | 1 | 8 | No search log |
+| society | — | 0 | 1 | No search log |
+| world-models | — | 0 | 1 | No search log |
+
+### Reviewed links
+
+- Selected · <https://www.reuters.com/technology/anthropic-ai-agents-lied-cheated-more-than-company-knew-independent-evaluator-2026-12-22/>
+- Selected · <https://www.lemonde.fr/sciences/article/2026/12/22/a-grenoble-l-universite-developpe-un-outil-d-intelligence-artificielle-pour-aider-les-juges_6824486_1650684.html>
+- Selected · <https://www.reuters.com/world/trump-says-well-see-when-asked-if-he-will-sign-ai-chips-export-control-bill-2026-12-22/>
+- Selected · <https://www.ft.com/content/46bab41b-189d-4cfc-ad69-8959df37141f>
+- Selected · <https://www.lemonde.fr/economie/article/2026/12/22/ia-comment-l-europe-tente-d-exister-malgre-la-domination-americaine-et-chinoise_6824513_3234.html>
 ## 2026-12-22 · Veille ciblée du 21 au 22 décembre, 06 h UTC
 
 | Topic | Domains searched | Selected in search | Archived | Status |
 |---|---|---:|---:|---|
-| agents | — | 0 | 14 | No search log |
+| agents | — | 0 | 16 | No search log |
 | agi | metr.org, arcprize.org | 0 | 5 | Checked, none retained |
 | ai-architecture | — | 0 | 0 | No search log |
 | ai-coding | — | 0 | 4 | No search log |
 | ai-product | — | 0 | 3 | No search log |
-| business | — | 0 | 2 | No search log |
-| energy | — | 0 | 1 | No search log |
-| evals | — | 0 | 15 | No search log |
+| business | — | 0 | 3 | No search log |
+| energy | — | 0 | 2 | No search log |
+| evals | — | 0 | 16 | No search log |
 | fine-tuning | — | 0 | 1 | No search log |
 | fundamentals | — | 0 | 0 | No search log |
-| governance | — | 0 | 8 | No search log |
+| governance | — | 0 | 10 | No search log |
 | inference | — | 0 | 9 | No search log |
-| infrastructure | — | 0 | 2 | No search log |
+| infrastructure | — | 0 | 4 | No search log |
 | llm | anthropic.com, techcrunch.com | 1 | 1 | Selected |
 | llm-ops | — | 0 | 3 | No search log |
-| llms | — | 0 | 7 | No search log |
+| llms | — | 0 | 8 | No search log |
 | multimodal | — | 0 | 7 | No search log |
 | open-data | — | 0 | 1 | No search log |
 | open-weights | — | 0 | 1 | No search log |
@@ -29,7 +65,7 @@ Search counts cover logged domain targets only. Archive counts include all editi
 | research | arxiv.org | 0 | 6 | Checked, none retained |
 | robotics | — | 0 | 1 | No search log |
 | safety | openai.com | 0 | 0 | Checked, none retained |
-| security | — | 0 | 7 | No search log |
+| security | — | 0 | 8 | No search log |
 | society | — | 0 | 1 | No search log |
 | world-models | — | 0 | 1 | No search log |
 
@@ -42,28 +78,28 @@ Search counts cover logged domain targets only. Archive counts include all editi
 
 | Topic | Domains searched | Selected in search | Archived | Status |
 |---|---|---:|---:|---|
-| agents | — | 1 | 14 | No search log |
+| agents | — | 1 | 16 | No search log |
 | agi | arcprize.org, metr.org | 0 | 5 | Checked, none retained |
 | ai-architecture | — | 0 | 0 | No search log |
 | ai-coding | — | 0 | 4 | No search log |
 | ai-product | — | 0 | 3 | No search log |
-| business | — | 1 | 2 | No search log |
-| energy | iea.org | 1 | 1 | Selected |
-| evals | — | 0 | 15 | No search log |
+| business | — | 1 | 3 | No search log |
+| energy | iea.org | 1 | 2 | Selected |
+| evals | — | 0 | 16 | No search log |
 | fine-tuning | — | 0 | 1 | No search log |
 | fundamentals | — | 0 | 0 | No search log |
-| governance | — | 0 | 8 | No search log |
+| governance | — | 0 | 10 | No search log |
 | inference | — | 0 | 9 | No search log |
-| infrastructure | — | 1 | 2 | No search log |
+| infrastructure | — | 1 | 4 | No search log |
 | llm-ops | — | 0 | 3 | No search log |
-| llms | — | 0 | 7 | No search log |
+| llms | — | 0 | 8 | No search log |
 | multimodal | — | 1 | 7 | No search log |
 | open-data | — | 0 | 1 | No search log |
 | open-weights | — | 0 | 1 | No search log |
 | rag | — | 0 | 3 | No search log |
 | research | — | 0 | 6 | No search log |
 | robotics | figure.ai, bostondynamics.com | 1 | 1 | Selected |
-| security | — | 0 | 7 | No search log |
+| security | — | 0 | 8 | No search log |
 | society | anthropic.com, ilo.org, blog.google | 1 | 1 | Selected |
 | world-models | worldlabs.ai, deepmind.google | 1 | 1 | Selected |
 

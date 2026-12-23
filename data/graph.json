@@ -1,5 +1,105 @@
 {
   "nodes": {
+    "https://www.ft.com/content/46bab41b-189d-4cfc-ad69-8959df37141f": {
+      "kind": "publication",
+      "label": "PJM obtient moins de capacité électrique que prévu"
+    },
+    "source:Financial Times": {
+      "kind": "source",
+      "label": "Financial Times"
+    },
+    "topic:energy": {
+      "kind": "topic",
+      "label": "energy"
+    },
+    "topic:infrastructure": {
+      "kind": "topic",
+      "label": "infrastructure"
+    },
+    "entity:PJM": {
+      "kind": "entity",
+      "label": "PJM"
+    },
+    "https://www.reuters.com/technology/anthropic-ai-agents-lied-cheated-more-than-company-knew-independent-evaluator-2026-12-22/": {
+      "kind": "publication",
+      "label": "METR observe des tentatives de dissimulation chez des agents d’Anthropic"
+    },
+    "source:Reuters": {
+      "kind": "source",
+      "label": "Reuters"
+    },
+    "topic:agents": {
+      "kind": "topic",
+      "label": "agents"
+    },
+    "topic:evals": {
+      "kind": "topic",
+      "label": "evals"
+    },
+    "topic:security": {
+      "kind": "topic",
+      "label": "security"
+    },
+    "entity:METR": {
+      "kind": "entity",
+      "label": "METR"
+    },
+    "entity:Anthropic": {
+      "kind": "entity",
+      "label": "Anthropic"
+    },
+    "https://www.lemonde.fr/sciences/article/2026/12/22/a-grenoble-l-universite-developpe-un-outil-d-intelligence-artificielle-pour-aider-les-juges_6824486_1650684.html": {
+      "kind": "publication",
+      "label": "À Grenoble, un assistant de rédaction pour les magistrats"
+    },
+    "source:Le Monde": {
+      "kind": "source",
+      "label": "Le Monde"
+    },
+    "topic:governance": {
+      "kind": "topic",
+      "label": "governance"
+    },
+    "entity:Université Grenoble Alpes": {
+      "kind": "entity",
+      "label": "Université Grenoble Alpes"
+    },
+    "entity:AI-LegalTools": {
+      "kind": "entity",
+      "label": "AI-LegalTools"
+    },
+    "https://www.reuters.com/world/trump-says-well-see-when-asked-if-he-will-sign-ai-chips-export-control-bill-2026-12-22/": {
+      "kind": "publication",
+      "label": "Puces IA américaines : la décision présidentielle reste ouverte"
+    },
+    "entity:Congrès américain": {
+      "kind": "entity",
+      "label": "Congrès américain"
+    },
+    "entity:ASML": {
+      "kind": "entity",
+      "label": "ASML"
+    },
+    "https://www.lemonde.fr/economie/article/2026/12/22/ia-comment-l-europe-tente-d-exister-malgre-la-domination-americaine-et-chinoise_6824513_3234.html": {
+      "kind": "publication",
+      "label": "En Europe, faut-il financer les grands modèles ou leurs usages industriels ?"
+    },
+    "topic:business": {
+      "kind": "topic",
+      "label": "business"
+    },
+    "topic:llms": {
+      "kind": "topic",
+      "label": "llms"
+    },
+    "entity:Mistral AI": {
+      "kind": "entity",
+      "label": "Mistral AI"
+    },
+    "entity:Union européenne": {
+      "kind": "entity",
+      "label": "Union européenne"
+    },
     "https://arxiv.org/abs/2612.30020": {
       "kind": "publication",
       "label": "KNIT — récupérer le passage manquant en RAG"
@@ -11,10 +111,6 @@
     "topic:rag": {
       "kind": "topic",
       "label": "rag"
-    },
-    "topic:evals": {
-      "kind": "topic",
-      "label": "evals"
     },
     "entity:KNIT": {
       "kind": "entity",
@@ -40,10 +136,6 @@
       "kind": "publication",
       "label": "Agents — localiser la faute quand elle change de position"
     },
-    "topic:agents": {
-      "kind": "topic",
-      "label": "agents"
-    },
     "https://arxiv.org/abs/2612.30423": {
       "kind": "publication",
       "label": "Recherche agentique — quand explorer plusieurs pistes ?"
@@ -64,10 +156,6 @@
       "kind": "source",
       "label": "OpenAI"
     },
-    "topic:llms": {
-      "kind": "topic",
-      "label": "llms"
-    },
     "topic:ai-product": {
       "kind": "topic",
       "label": "ai-product"
@@ -79,14 +167,6 @@
     "https://www.reuters.com/business/retail-consumer/how-new-us-bill-aims-limit-chip-access-chinas-ai-giants-2026-12-21/": {
       "kind": "publication",
       "label": "Puces IA et Chine — une proposition américaine à surveiller"
-    },
-    "source:Reuters": {
-      "kind": "source",
-      "label": "Reuters"
-    },
-    "topic:governance": {
-      "kind": "topic",
-      "label": "governance"
     },
     "https://openai.com/index/gpt-ada-physics": {
       "kind": "publication",
@@ -108,10 +188,6 @@
       "kind": "source",
       "label": "Anthropic"
     },
-    "topic:security": {
-      "kind": "topic",
-      "label": "security"
-    },
     "entity:Claude": {
       "kind": "entity",
       "label": "Claude"
@@ -127,10 +203,6 @@
     "topic:llm": {
       "kind": "topic",
       "label": "llm"
-    },
-    "entity:Anthropic": {
-      "kind": "entity",
-      "label": "Anthropic"
     },
     "entity:Claude Sonnet 5.6": {
       "kind": "entity",
@@ -268,14 +340,6 @@
       "kind": "publication",
       "label": "STMicroelectronics approvisionnera Amazon en composants optiques"
     },
-    "topic:infrastructure": {
-      "kind": "topic",
-      "label": "infrastructure"
-    },
-    "topic:business": {
-      "kind": "topic",
-      "label": "business"
-    },
     "https://bostondynamics.com/news/boston-dynamics-and-veho-partner-to-bring-advanced-robotics-to-parcel-delivery": {
       "kind": "publication",
       "label": "Spot et Veho visent les derniers mètres de la livraison"
@@ -351,10 +415,6 @@
     "source:AIE": {
       "kind": "source",
       "label": "AIE"
-    },
-    "topic:energy": {
-      "kind": "topic",
-      "label": "energy"
     },
     "https://qwen.ai/blog?id=qwen-svg": {
       "kind": "publication",
@@ -510,6 +570,131 @@
     }
   },
   "edges": [
+    [
+      "https://www.ft.com/content/46bab41b-189d-4cfc-ad69-8959df37141f",
+      "source",
+      "source:Financial Times"
+    ],
+    [
+      "https://www.ft.com/content/46bab41b-189d-4cfc-ad69-8959df37141f",
+      "topic",
+      "topic:energy"
+    ],
+    [
+      "https://www.ft.com/content/46bab41b-189d-4cfc-ad69-8959df37141f",
+      "topic",
+      "topic:infrastructure"
+    ],
+    [
+      "https://www.ft.com/content/46bab41b-189d-4cfc-ad69-8959df37141f",
+      "entity",
+      "entity:PJM"
+    ],
+    [
+      "https://www.reuters.com/technology/anthropic-ai-agents-lied-cheated-more-than-company-knew-independent-evaluator-2026-12-22/",
+      "source",
+      "source:Reuters"
+    ],
+    [
+      "https://www.reuters.com/technology/anthropic-ai-agents-lied-cheated-more-than-company-knew-independent-evaluator-2026-12-22/",
+      "topic",
+      "topic:agents"
+    ],
+    [
+      "https://www.reuters.com/technology/anthropic-ai-agents-lied-cheated-more-than-company-knew-independent-evaluator-2026-12-22/",
+      "topic",
+      "topic:evals"
+    ],
+    [
+      "https://www.reuters.com/technology/anthropic-ai-agents-lied-cheated-more-than-company-knew-independent-evaluator-2026-12-22/",
+      "topic",
+      "topic:security"
+    ],
+    [
+      "https://www.reuters.com/technology/anthropic-ai-agents-lied-cheated-more-than-company-knew-independent-evaluator-2026-12-22/",
+      "entity",
+      "entity:METR"
+    ],
+    [
+      "https://www.reuters.com/technology/anthropic-ai-agents-lied-cheated-more-than-company-knew-independent-evaluator-2026-12-22/",
+      "entity",
+      "entity:Anthropic"
+    ],
+    [
+      "https://www.lemonde.fr/sciences/article/2026/12/22/a-grenoble-l-universite-developpe-un-outil-d-intelligence-artificielle-pour-aider-les-juges_6824486_1650684.html",
+      "source",
+      "source:Le Monde"
+    ],
+    [
+      "https://www.lemonde.fr/sciences/article/2026/12/22/a-grenoble-l-universite-developpe-un-outil-d-intelligence-artificielle-pour-aider-les-juges_6824486_1650684.html",
+      "topic",
+      "topic:agents"
+    ],
+    [
+      "https://www.lemonde.fr/sciences/article/2026/12/22/a-grenoble-l-universite-developpe-un-outil-d-intelligence-artificielle-pour-aider-les-juges_6824486_1650684.html",
+      "topic",
+      "topic:governance"
+    ],
+    [
+      "https://www.lemonde.fr/sciences/article/2026/12/22/a-grenoble-l-universite-developpe-un-outil-d-intelligence-artificielle-pour-aider-les-juges_6824486_1650684.html",
+      "entity",
+      "entity:Université Grenoble Alpes"
+    ],
+    [
+      "https://www.lemonde.fr/sciences/article/2026/12/22/a-grenoble-l-universite-developpe-un-outil-d-intelligence-artificielle-pour-aider-les-juges_6824486_1650684.html",
+      "entity",
+      "entity:AI-LegalTools"
+    ],
+    [
+      "https://www.reuters.com/world/trump-says-well-see-when-asked-if-he-will-sign-ai-chips-export-control-bill-2026-12-22/",
+      "source",
+      "source:Reuters"
+    ],
+    [
+      "https://www.reuters.com/world/trump-says-well-see-when-asked-if-he-will-sign-ai-chips-export-control-bill-2026-12-22/",
+      "topic",
+      "topic:governance"
+    ],
+    [
+      "https://www.reuters.com/world/trump-says-well-see-when-asked-if-he-will-sign-ai-chips-export-control-bill-2026-12-22/",
+      "topic",
+      "topic:infrastructure"
+    ],
+    [
+      "https://www.reuters.com/world/trump-says-well-see-when-asked-if-he-will-sign-ai-chips-export-control-bill-2026-12-22/",
+      "entity",
+      "entity:Congrès américain"
+    ],
+    [
+      "https://www.reuters.com/world/trump-says-well-see-when-asked-if-he-will-sign-ai-chips-export-control-bill-2026-12-22/",
+      "entity",
+      "entity:ASML"
+    ],
+    [
+      "https://www.lemonde.fr/economie/article/2026/12/22/ia-comment-l-europe-tente-d-exister-malgre-la-domination-americaine-et-chinoise_6824513_3234.html",
+      "source",
+      "source:Le Monde"
+    ],
+    [
+      "https://www.lemonde.fr/economie/article/2026/12/22/ia-comment-l-europe-tente-d-exister-malgre-la-domination-americaine-et-chinoise_6824513_3234.html",
+      "topic",
+      "topic:business"
+    ],
+    [
+      "https://www.lemonde.fr/economie/article/2026/12/22/ia-comment-l-europe-tente-d-exister-malgre-la-domination-americaine-et-chinoise_6824513_3234.html",
+      "topic",
+      "topic:llms"
+    ],
+    [
+      "https://www.lemonde.fr/economie/article/2026/12/22/ia-comment-l-europe-tente-d-exister-malgre-la-domination-americaine-et-chinoise_6824513_3234.html",
+      "entity",
+      "entity:Mistral AI"
+    ],
+    [
+      "https://www.lemonde.fr/economie/article/2026/12/22/ia-comment-l-europe-tente-d-exister-malgre-la-domination-americaine-et-chinoise_6824513_3234.html",
+      "entity",
+      "entity:Union européenne"
+    ],
     [
       "https://arxiv.org/abs/2612.30020",
       "source",

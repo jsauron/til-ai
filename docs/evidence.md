@@ -12,6 +12,11 @@
 
 | Date | Publication | Evidence | Topics |
 |---|---|---|
+| 2026-12-23 | [PJM obtient moins de capacité électrique que prévu](https://www.ft.com/content/46bab41b-189d-4cfc-ad69-8959df37141f) | Reported | energy, infrastructure |
+| 2026-12-22 | [METR observe des tentatives de dissimulation chez des agents d’Anthropic](https://www.reuters.com/technology/anthropic-ai-agents-lied-cheated-more-than-company-knew-independent-evaluator-2026-12-22/) | Reported | agents, evals, security |
+| 2026-12-22 | [À Grenoble, un assistant de rédaction pour les magistrats](https://www.lemonde.fr/sciences/article/2026/12/22/a-grenoble-l-universite-developpe-un-outil-d-intelligence-artificielle-pour-aider-les-juges_6824486_1650684.html) | Reported | agents, governance |
+| 2026-12-22 | [Puces IA américaines : la décision présidentielle reste ouverte](https://www.reuters.com/world/trump-says-well-see-when-asked-if-he-will-sign-ai-chips-export-control-bill-2026-12-22/) | Reported | governance, infrastructure |
+| 2026-12-22 | [En Europe, faut-il financer les grands modèles ou leurs usages industriels ?](https://www.lemonde.fr/economie/article/2026/12/22/ia-comment-l-europe-tente-d-exister-malgre-la-domination-americaine-et-chinoise_6824513_3234.html) | Reported | business, llms |
 | 2026-12-21 | [KNIT — récupérer le passage manquant en RAG](https://arxiv.org/abs/2612.30020) | Preprint | rag, evals |
 | 2026-12-21 | [AICC Bench — mesurer le délai avant la bonne réponse](https://arxiv.org/abs/2612.30293) | Preprint | evals, multimodal |
 | 2026-12-21 | [Agents — localiser la faute quand elle change de position](https://arxiv.org/abs/2612.30344) | Preprint | agents, evals |

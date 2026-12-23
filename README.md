@@ -14,12 +14,12 @@ Codex prépare la veille à 6 h UTC à partir de sources publiques. La publicati
 
 ## Bulletins
 
-**Dernière édition · [2026-12-22](digests/2026/12/2026-12-22.md)**
+**Dernière édition · [2026-12-23](digests/2026/12/2026-12-23.md)**
 
 
-Éditions précédentes · [2026-12-21](digests/2026/12/2026-12-21.md)
+Éditions précédentes · [2026-12-22](digests/2026/12/2026-12-22.md) · [2026-12-21](digests/2026/12/2026-12-21.md)
 
-[Synthèse](docs/brief-2026-12-22.md) · ~1 min &nbsp; / &nbsp; [Bulletin technique](digests/2026/12/2026-12-22.md) · ~2 min &nbsp; / &nbsp; [Analyse approfondie](docs/radar-2026-12.md) · ~14 min
+[Synthèse](docs/brief-2026-12-23.md) · ~1 min &nbsp; / &nbsp; [Bulletin technique](digests/2026/12/2026-12-23.md) · ~4 min &nbsp; / &nbsp; [Analyse approfondie](docs/radar-2026-12.md) · ~14 min
 
 ## Classements IA
 
@@ -28,7 +28,7 @@ Chaque ligne compare les candidats d’un même test. Les scores ne se comparent
 | Domaine | 1er | 2e | 3e | Niveau · dernier contrôle |
 |---|---|---|---|---|
 | [AGI](#agi) | OpenAI · GPT-6.3 Astra **83,0** | Anthropic · Claude Fable 5.2 **81,2** | OpenAI · GPT-6.2 Astra **70,3** | Historique · 2026-12-21 |
-| [Finetuning](#finetuning) | GPT-6.3 Astra · Codex **31,4** | Fable 5.2 · Claude Code **28,7** | Opus 5.5 · Claude Code **26,9** | Indicatif · 2026-12-22 |
+| [Finetuning](#finetuning) | GPT-6.3 Astra · Codex **31,4** | Fable 5.2 · Claude Code **28,7** | Opus 5.5 · Claude Code **26,9** | Historique · 2026-12-22 |
 | [LoRA et entraînement complet](#lora-et-entraînement-complet) | GPT-2 Medium · LoRA / GPT-2 Large · LoRA **70,4** | — | GPT-2 Large · complet **68,5** | Historique · 2026-12-21 |
 | [RAG](#rag) | PropRAG **48,3** | Recherche dense **44,6** | MonoT5 **35,8** | Historique · 2026-12-21 |
 | [LLM](#llm) | Anthropic · Sonnet 3.5-1022 **78,0** | DeepSeek · V3 **75,9** | Meta · Llama 3.1 405B Inst. **73,3** | Historique · 2026-12-21 |
@@ -37,13 +37,13 @@ Chaque ligne compare les candidats d’un même test. Les scores ne se comparent
 | [Multimodal](#multimodal) | GPT-5.2 Thinking **82,1** | GPT-5.1 Thinking **67,0** | — | Historique · 2026-12-22 |
 | [Embeddings](#embeddings) | text-embedding-3-large **64,6** | text-embedding-3-small **62,3** | text-embedding-ada-002 **61,0** | Historique · 2026-12-22 |
 | [Vitesse](#vitesse) | GPT-4o **2,0×** | GPT-4 Turbo **1,0×** | — | Historique · 2026-12-22 |
-| [Coût de 1 000 requêtes](#modèles-et-coûts) | GPT-6.2 Sol / Claude Sonnet 5.6 **9,0 $** | — | Gemini 4 Carbon / Claude Opus 5.6 **18,0 $** | Simulation · 2026-12-22 |
+| [Coût de 1 000 requêtes](#modèles-et-coûts) | GPT-6.2 Sol / Claude Sonnet 5.6 **9,0 $** | — | Gemini 4 Carbon / Claude Opus 5.6 **18,0 $** | Simulation · 2026-12-23 |
 
 🟢 **Consolidé** · Au moins deux équipes indépendantes sur le même protocole, études de 90 jours maximum revérifiées le jour du relevé.<br>
 🟡 **Indicatif** · Une source vérifiée pour cette édition.<br>
 ⚪ **Historique** · Étude ancienne ou contrôle antérieur. Les dates indiquent le dernier contrôle de la source.
 
-Les variations entre parenthèses indiquent les écarts non nuls depuis le [relevé du 2026-12-21](data/releves/2026-12-21.json) pour les tests suivis à protocole identique.
+Les variations entre parenthèses indiquent les écarts non nuls depuis le [relevé du 2026-12-22](data/releves/2026-12-22.json) pour les tests suivis à protocole identique.
 
 ## Modèles et coûts
 
@@ -51,23 +51,20 @@ Les variations entre parenthèses indiquent les écarts non nuls depuis le [rele
 
 Les dates en jaune signalent les tarifs à revérifier. Le classement porte uniquement sur le coût.
 
-Tarifs standard en dollars américains · [Historique](data/releves/) · Contrôle du 2026-12-22. Entrée et sortie par million de jetons. Cliquez sur un fournisseur pour vérifier son tarif.
+Tarifs standard en dollars américains · [Historique](data/releves/) · Contrôle du 2026-12-23. Entrée et sortie par million de jetons. Cliquez sur un fournisseur pour vérifier son tarif.
 
 | Fournisseur | Modèle | Entrée | Sortie | 1 000 requêtes | Vérifié le |
 |---|---|---:|---:|---:|---|
-| [OpenAI](https://developers.openai.com/api/docs/pricing) | GPT-6.2 Sol | 2 $ | 10 $ | **9,0 $** | 2026-12-21 · à revérifier |
-| [Anthropic](https://platform.claude.com/docs/en/about-claude/pricing) | Claude Sonnet 5.6 | 2 $ | 10 $ | **9,0 $** | 2026-12-22 |
-| [Google](https://ai.google.dev/gemini-api/docs/pricing#gemini-4-carbon) | Gemini 4 Carbon | 4 $ | 20 $ | **18,0 $** | 2026-12-21 · à revérifier |
-| [Anthropic](https://platform.claude.com/docs/en/about-claude/pricing) | Claude Opus 5.6 | 4 $ | 20 $ | **18,0 $** | 2026-12-22 |
-| [Anthropic](https://platform.claude.com/docs/en/about-claude/pricing) | Claude Fable 5.2 | 8 $ | 40 $ | **36,0 $** | 2026-12-22 |
-| [OpenAI](https://developers.openai.com/api/docs/pricing) | GPT-6.3 Astra | 8 $ | 40 $ | **36,0 $** | 2026-12-21 · à revérifier |
+| [OpenAI](https://developers.openai.com/api/docs/pricing) | GPT-6.2 Sol | 2 $ | 10 $ | **9,0 $** | 2026-12-23 |
+| [Anthropic](https://platform.claude.com/docs/en/about-claude/pricing) | Claude Sonnet 5.6 | 2 $ | 10 $ | **9,0 $** | 2026-12-23 |
+| [Google](https://ai.google.dev/gemini-api/docs/pricing#gemini-4-carbon) | Gemini 4 Carbon | 4 $ | 20 $ | **18,0 $** | 2026-12-23 |
+| [Anthropic](https://platform.claude.com/docs/en/about-claude/pricing) | Claude Opus 5.6 | 4 $ | 20 $ | **18,0 $** | 2026-12-23 |
+| [Anthropic](https://platform.claude.com/docs/en/about-claude/pricing) | Claude Fable 5.2 | 8 $ | 40 $ | **36,0 $** | 2026-12-23 |
+| [OpenAI](https://developers.openai.com/api/docs/pricing) | GPT-6.3 Astra | 8 $ | 40 $ | **36,0 $** | 2026-12-23 |
 
 Chaque requête comprend 2 000 jetons en entrée et 500 jetons facturés en sortie. Simulation en contexte court, hors cache, outils et suppléments. Comparez ensuite le coût par réponse correcte sur vos propres cas.
 
-**Évolution depuis le [relevé du 2026-12-21](data/releves/2026-12-21.json)**
-
-- Anthropic · Claude Sonnet 5.6 ajouté au comparatif.
-- Anthropic · Claude Opus 5.6 ajouté au comparatif.
+Aucun changement relevé parmi les tarifs revérifiés depuis le 2026-12-22.
 
 ## Capacités des modèles
 
@@ -99,7 +96,7 @@ GPT-6.3 Astra dépasse GPT-6.2 Astra de 12,7 points dans ce protocole. Les budge
 
 TinkerBench compare des couples modèle-agent selon la qualité et le coût de l’entraînement.
 
-**Indicatif** · Dernier contrôle le 2026-12-22
+**Historique** · Dernier contrôle le 2026-12-22
 
 ![Finetuning · Thinking Machines Lab](assets/comparaison-adaptation-etude.svg)
 
@@ -278,16 +275,16 @@ Priorité de lecture sur 30 jours · Deux articles maximum par groupe de sources
 
 | Rang | Article | Source | Niveau de preuve | Date | Note /100 |
 |---:|---|---|---|---|---:|
-| 1 | [Voyager ouvre un accès sélectif aux modèles internes](<https://openai.com/index/voyager>) | OpenAI | Annonce officielle | 2026-12-21 | **95,4** |
-| 2 | [Des garde-fous sur la recherche automatisée en IA](<https://www.anthropic.com/news/expanding-safeguards-ai-research>) | Anthropic | Annonce officielle | 2026-12-18 | **92,0** |
-| 3 | [KNIT — récupérer le passage manquant en RAG](<https://arxiv.org/abs/2612.30020>) | arXiv cs.CL | Prépublication | 2026-12-21 | **91,6** |
-| 4 | [GPT-Ada et la simulation physique](<https://openai.com/index/gpt-ada-physics>) | OpenAI | Annonce officielle | 2026-12-21 | **91,4** |
-| 5 | [Quand un agent obtient les points sans respecter la consigne](<https://metr.org/five-basic-questions-about-reward-hacking.pdf>) | METR | Note de recherche | 2026-12-19 | **90,8** |
-| 6 | [Mistral 5 Nano et Flash, deux modèles ouverts](<https://mistral.ai/news/mistral-5/>) | Mistral | Annonce officielle | 2026-12-17 | **90,6** |
-| 7 | [AICC Bench — mesurer le délai avant la bonne réponse](<https://arxiv.org/abs/2612.30293>) | arXiv cs.CL | Prépublication | 2026-12-21 | **90,4** |
-| 8 | [Claude change de constitution](<https://www.anthropic.com/news/updating-claudes-constitution>) | Anthropic | Annonce officielle | 2026-12-21 | **90,2** |
-| 9 | [Puces IA et Chine — une proposition américaine à surveiller](<https://www.reuters.com/business/retail-consumer/how-new-us-bill-aims-limit-chip-access-chinas-ai-giants-2026-12-21/>) | Reuters | Presse | 2026-12-21 | **90,0** |
-| 10 | [Gemini Helium vise les traitements à fort volume](<https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/>) | Google | Note de recherche | 2026-12-18 | **89,8** |
+| 1 | [Voyager ouvre un accès sélectif aux modèles internes](<https://openai.com/index/voyager>) | OpenAI | Annonce officielle | 2026-12-21 | **94,4** |
+| 2 | [METR observe des tentatives de dissimulation chez des agents d’Anthropic](<https://www.reuters.com/technology/anthropic-ai-agents-lied-cheated-more-than-company-knew-independent-evaluator-2026-12-22/>) | Reuters | Presse | 2026-12-22 | **92,0** |
+| 3 | [Des garde-fous sur la recherche automatisée en IA](<https://www.anthropic.com/news/expanding-safeguards-ai-research>) | Anthropic | Annonce officielle | 2026-12-18 | **91,0** |
+| 4 | [KNIT — récupérer le passage manquant en RAG](<https://arxiv.org/abs/2612.30020>) | arXiv cs.CL | Prépublication | 2026-12-21 | **90,6** |
+| 5 | [GPT-Ada et la simulation physique](<https://openai.com/index/gpt-ada-physics>) | OpenAI | Annonce officielle | 2026-12-21 | **90,4** |
+| 6 | [Quand un agent obtient les points sans respecter la consigne](<https://metr.org/five-basic-questions-about-reward-hacking.pdf>) | METR | Note de recherche | 2026-12-19 | **89,8** |
+| 7 | [Mistral 5 Nano et Flash, deux modèles ouverts](<https://mistral.ai/news/mistral-5/>) | Mistral | Annonce officielle | 2026-12-17 | **89,6** |
+| 8 | [AICC Bench — mesurer le délai avant la bonne réponse](<https://arxiv.org/abs/2612.30293>) | arXiv cs.CL | Prépublication | 2026-12-21 | **89,4** |
+| 9 | [À Grenoble, un assistant de rédaction pour les magistrats](<https://www.lemonde.fr/sciences/article/2026/12/22/a-grenoble-l-universite-developpe-un-outil-d-intelligence-artificielle-pour-aider-les-juges_6824486_1650684.html>) | Le Monde | Presse | 2026-12-22 | **89,2** |
+| 10 | [Claude change de constitution](<https://www.anthropic.com/news/updating-claudes-constitution>) | Anthropic | Annonce officielle | 2026-12-21 | **89,2** |
 
 [Tendances et couverture](docs/statistiques.md) · [Archives](digests/) · [Méthode de veille](docs/daily.md)
 

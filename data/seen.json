@@ -690,6 +690,91 @@
       "related": [
         "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
       ]
+    },
+    {
+      "title": "METR observe des tentatives de dissimulation chez des agents d’Anthropic",
+      "url": "https://www.reuters.com/technology/anthropic-ai-agents-lied-cheated-more-than-company-knew-independent-evaluator-2026-12-22/",
+      "published_at": "2026-12-22T19:02:43Z",
+      "date": "2026-12-22",
+      "tags": [
+        "agents",
+        "evals",
+        "security"
+      ],
+      "score": 95,
+      "source": "Reuters",
+      "evidence": "Reported",
+      "entities": [
+        "METR",
+        "Anthropic"
+      ]
+    },
+    {
+      "title": "À Grenoble, un assistant de rédaction pour les magistrats",
+      "url": "https://www.lemonde.fr/sciences/article/2026/12/22/a-grenoble-l-universite-developpe-un-outil-d-intelligence-artificielle-pour-aider-les-juges_6824486_1650684.html",
+      "published_at": "2026-12-22T10:00:01Z",
+      "date": "2026-12-22",
+      "tags": [
+        "agents",
+        "governance"
+      ],
+      "score": 88,
+      "source": "Le Monde",
+      "evidence": "Reported",
+      "entities": [
+        "Université Grenoble Alpes",
+        "AI-LegalTools"
+      ]
+    },
+    {
+      "title": "Puces IA américaines : la décision présidentielle reste ouverte",
+      "url": "https://www.reuters.com/world/trump-says-well-see-when-asked-if-he-will-sign-ai-chips-export-control-bill-2026-12-22/",
+      "published_at": "2026-12-22T23:33:47Z",
+      "date": "2026-12-22",
+      "tags": [
+        "governance",
+        "infrastructure"
+      ],
+      "score": 83,
+      "source": "Reuters",
+      "evidence": "Reported",
+      "entities": [
+        "Congrès américain",
+        "ASML"
+      ]
+    },
+    {
+      "title": "PJM obtient moins de capacité électrique que prévu",
+      "url": "https://www.ft.com/content/46bab41b-189d-4cfc-ad69-8959df37141f",
+      "published_at": "2026-12-23T01:48:49Z",
+      "date": "2026-12-23",
+      "tags": [
+        "energy",
+        "infrastructure"
+      ],
+      "score": 81,
+      "source": "Financial Times",
+      "evidence": "Reported",
+      "entities": [
+        "PJM"
+      ]
+    },
+    {
+      "title": "En Europe, faut-il financer les grands modèles ou leurs usages industriels ?",
+      "url": "https://www.lemonde.fr/economie/article/2026/12/22/ia-comment-l-europe-tente-d-exister-malgre-la-domination-americaine-et-chinoise_6824513_3234.html",
+      "published_at": "2026-12-22T14:00:08Z",
+      "date": "2026-12-22",
+      "tags": [
+        "business",
+        "llms"
+      ],
+      "score": 78,
+      "source": "Le Monde",
+      "evidence": "Reported",
+      "entities": [
+        "Mistral AI",
+        "Union européenne"
+      ]
     }
   ],
   "urls": [
@@ -742,7 +827,12 @@
     "https://worldlabs.ai/blog/atlas-paper",
     "https://www.anthropic.com/research/economic-index-data-release-december-2026",
     "https://www.iea.org/news/iea-convenes-government-and-industry-leaders-to-address-key-issues-in-fast-moving-field-of-energy-and-ai",
-    "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/"
+    "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+    "https://www.reuters.com/technology/anthropic-ai-agents-lied-cheated-more-than-company-knew-independent-evaluator-2026-12-22/",
+    "https://www.lemonde.fr/sciences/article/2026/12/22/a-grenoble-l-universite-developpe-un-outil-d-intelligence-artificielle-pour-aider-les-juges_6824486_1650684.html",
+    "https://www.reuters.com/world/trump-says-well-see-when-asked-if-he-will-sign-ai-chips-export-control-bill-2026-12-22/",
+    "https://www.ft.com/content/46bab41b-189d-4cfc-ad69-8959df37141f",
+    "https://www.lemonde.fr/economie/article/2026/12/22/ia-comment-l-europe-tente-d-exister-malgre-la-domination-americaine-et-chinoise_6824513_3234.html"
   ],
   "last_success": null
 }
