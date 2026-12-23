@@ -1,10 +1,10 @@
-![TIL AI — Jeanne Sauron, veille et carnet de terrain en IA](assets/social-preview.png)
+![TIL AI — Jeanne Sauron, veille et carnet de terrain en IA](assets/til-ai-soie.gif)
 
 [Classements IA](#classements-ia) · [À retenir](#bulletins) · [Modèles et coûts](#modèles-et-coûts) · [AGI](#agi) · [Finetuning](#finetuning) · [RAG](#rag) · [LLM](#llm) · [Top 10](#top-10) · [Couverture](#couverture-de-la-veille)
 
-[![Licence du code MIT](https://img.shields.io/badge/code-MIT-blue.svg)](LICENSE)
-[![Licence des textes CC BY 4.0](https://img.shields.io/badge/textes-CC%20BY%204.0-blue.svg)](LICENSE-CONTENT.md)
-[![Étoiles sur GitHub](https://img.shields.io/github/stars/jsauron/til-ai?label=%C3%A9toiles)](https://github.com/jsauron/til-ai/stargazers)
+[![Licence du code MIT](https://img.shields.io/badge/code-MIT-555555.svg?labelColor=111111)](LICENSE)
+[![Licence des textes CC BY 4.0](https://img.shields.io/badge/textes-CC%20BY%204.0-555555.svg?labelColor=111111)](LICENSE-CONTENT.md)
+[![Étoiles sur GitHub](https://img.shields.io/github/stars/jsauron/til-ai?label=%C3%A9toiles&color=555555&labelColor=111111)](https://github.com/jsauron/til-ai/stargazers)
 
 Je suis **Jeanne Sauron**, ingénieure en solutions d’IA. Je compare les modèles et les méthodes pour décider quoi tester, à quel coût et avec quelles limites.
 
