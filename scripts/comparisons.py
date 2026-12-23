@@ -266,7 +266,7 @@ def comparisons(root: Path) -> tuple[list[str], dict[Path, str]]:
             before = {n: v + (x if key == "rag" else 0) for n, v, x in previous["rows"]}
             delta = {n: round(v + (x if key == "rag" else 0) - before[n], 1)
                      for n, v, x in panel["rows"] if n in before}
-        published = PUBLISHED.get(panel["source"])
+        published = panel.get("published") or PUBLISHED.get(panel["source"])
         level = status(data["verified"][key], day, published,
                        live=panel["source"] == "https://arcprize.org/leaderboard")
         show(key, title, panel, level, data["verified"][key], key, delta)
