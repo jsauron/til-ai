@@ -1,0 +1,71 @@
+name: Import quotidien Drive
+on:
+  schedule:
+    - cron: '37 7,11,18 * * *'
+  workflow_dispatch:
+    inputs:
+      publish:
+        description: Ouvrir une PR pour une édition autorisée
+        type: boolean
+        default: false
+permissions: {}
+concurrency:
+  group: daily-drive-import
+  cancel-in-progress: false
+jobs:
+  daily:
+    if: github.repository == 'jsauron/til-ai' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    permissions:
+      contents: write
+      pull-requests: write
+      id-token: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r requirements.txt
+      - id: google
+        uses: google-github-actions/auth@v3
+        with:
+          workload_identity_provider: ${{ vars.TIL_GOOGLE_PROVIDER }}
+          service_account: ${{ vars.TIL_GOOGLE_ACCOUNT }}
+          token_format: access_token
+          access_token_scopes: https://www.googleapis.com/auth/drive.readonly
+          create_credentials_file: false
+      - id: edition
+        name: Importer et contrôler les sources, les dates et les graphiques
+        env:
+          DRIVE_TOKEN: ${{ steps.google.outputs.access_token }}
+          DRIVE_FOLDER: ${{ vars.TIL_DRIVE_FOLDER }}
+          PUBLISH: ${{ (github.event_name == 'schedule' || inputs.publish) && 'yes' || 'no' }}
+        run: python -m scripts.drive_sync
+      - name: Ouvrir la PR sans fusion automatique
+        if: steps.edition.outputs.day != ''
+        env:
+          DAY: ${{ steps.edition.outputs.day }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          branch="veille/$DAY"
+          test "$(git branch --show-current)" = "$branch"
+          sh .githooks/pre-commit
+          gh auth setup-git
+          existing=$(gh pr list --head "$branch" --base main --state all --json number --jq length)
+          if [ "$existing" -gt 0 ]; then
+            echo 'PR déjà traitée.'
+            exit 0
+          fi
+          test "$(git rev-parse HEAD^)" = "$(git ls-remote origin refs/heads/main | cut -f1)"
+          if git ls-remote --exit-code origin "refs/heads/$branch" >/dev/null; then
+            git fetch origin "refs/heads/$branch"
+            git diff --quiet HEAD FETCH_HEAD || { echo 'Branche existante différente, intervention requise.'; exit 1; }
+          else
+            git push origin "HEAD:refs/heads/$branch"
+          fi
+          gh pr create --head "$branch" --base main --title "Veille IA du $DAY" \
+            --body $'Édition préparée avec Codex. Sources, dates, graphiques et tests contrôlés. Relecture avant fusion.\n\nCo-authored-by: Codex <codex@openai.com>'
