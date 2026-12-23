@@ -4,7 +4,7 @@
       "lab": "Thinking Machines Lab",
       "url": "https://thinkingmachines.ai/news/tinkerbench/",
       "date": "2026-12-18",
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "protocol": "TinkerBench · Pareto lift sur 100 · 250 $ · 3 essais",
       "rows": [
         [
@@ -68,7 +68,7 @@
       "protocol": "Tau2-bench Retail · Assistance client en plusieurs échanges (%)",
       "lab": "OpenAI",
       "date": "2025-12-11",
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "url": "https://openai.com/index/introducing-gpt-5-2/",
       "rows": [
         [
@@ -88,7 +88,7 @@
       "protocol": "SWE-bench Verified · Problèmes résolus (%)",
       "lab": "OpenAI",
       "date": "2025-12-11",
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "url": "https://openai.com/index/introducing-gpt-5-2/",
       "rows": [
         [
@@ -108,7 +108,7 @@
       "protocol": "CharXiv · Raisonnement sur figures sans outils (%)",
       "lab": "OpenAI",
       "date": "2025-12-11",
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "url": "https://openai.com/index/introducing-gpt-5-2/",
       "rows": [
         [
@@ -128,7 +128,7 @@
       "protocol": "MTEB · Score moyen sur les tâches en anglais",
       "lab": "OpenAI",
       "date": "2024-01-25",
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "url": "https://openai.com/index/new-embedding-models-and-api-updates/",
       "rows": [
         [
@@ -152,7 +152,7 @@
       "protocol": "API · Vitesse relative annoncée (GPT-4 Turbo = 1×)",
       "lab": "OpenAI",
       "date": "2024-05-13",
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "url": "https://openai.com/index/hello-gpt-4o/",
       "rows": [
         [

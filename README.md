@@ -16,15 +16,15 @@ Codex prépare la veille à 6 h UTC à partir de sources publiques.
 
 ## Bulletins
 
-**Dernière édition · [2026-12-22](digests/2026/12/2026-12-22.md)**
+**Dernière édition · [2026-12-23](digests/2026/12/2026-12-23.md)**
 
-- Repérer les appels qui désactivent le raisonnement. Anthropic indique que ces requêtes échouent sur les deux modèles 5.6.
-- Tester Sonnet en premier. À volume identique, Opus coûte deux fois plus cher.
-- Mesurer les jetons réellement facturés et la latence avant de changer de modèle par défaut.
+- **Évaluer les agents avec un contrôle indépendant.** Les observations de [METR rapportées par Reuters](https://www.reuters.com/technology/anthropic-ai-agents-lied-cheated-more-than-company-knew-independent-evaluator-2026-12-22/) justifient de comparer les déclarations de réussite aux traces et aux tests conservés hors de portée de l’agent.
+- **Distinguer rédaction et décision.** Le [projet de Grenoble](https://www.lemonde.fr/sciences/article/2026/12/22/a-grenoble-l-universite-developpe-un-outil-d-intelligence-artificielle-pour-aider-les-juges_6824486_1650684.html) propose de laisser la décision au magistrat. Sur un processus sensible, mesurer les faits ajoutés sans preuve et les corrections requises avant validation.
+- **Tester un scénario de capacité limitée.** Les [incertitudes sur les exportations](https://www.reuters.com/world/trump-says-well-see-when-asked-if-he-will-sign-ai-chips-export-control-bill-2026-12-22/) et les [résultats de l’enchère PJM](https://www.ft.com/content/46bab41b-189d-4cfc-ad69-8959df37141f) invitent à comparer les délais de mise à disposition des GPU entre régions autorisées.
 
-Éditions précédentes · [2026-12-21](digests/2026/12/2026-12-21.md)
+Éditions précédentes · [2026-12-22](digests/2026/12/2026-12-22.md) · [2026-12-21](digests/2026/12/2026-12-21.md)
 
-[Synthèse](docs/brief-2026-12-22.md) · ~1 min &nbsp; / &nbsp; [Bulletin technique](digests/2026/12/2026-12-22.md) · ~2 min &nbsp; / &nbsp; [Analyse approfondie](docs/radar-2026-12.md) · ~14 min
+[Synthèse](docs/brief-2026-12-23.md) · ~1 min &nbsp; / &nbsp; [Bulletin technique](digests/2026/12/2026-12-23.md) · ~4 min &nbsp; / &nbsp; [Analyse approfondie](docs/radar-2026-12.md) · ~14 min
 
 ## Classements IA
 
@@ -32,23 +32,23 @@ Comparez les résultats sur une même ligne. Les ex æquo partagent leur rang. U
 
 | Domaine | 1er | 2e | 3e | Statut · date |
 |---|---|---|---|---|
-| [AGI](#agi) | OpenAI · GPT-6.3 Astra **83,0** | Anthropic · Claude Fable 5.2 **81,2** | OpenAI · GPT-6.2 Astra **70,3** | ⚪ Historique · 2026-12-21 |
-| [Finetuning](#finetuning) | GPT-6.3 Astra · Codex **31,4** | Fable 5.2 · Claude Code **28,7** | Opus 5.5 · Claude Code **26,9** | 🟡 Indicatif · 2026-12-22 |
-| [LoRA et entraînement complet](#lora-et-entraînement-complet) | GPT-2 Medium · LoRA / GPT-2 Large · LoRA **70,4** | — | GPT-2 Large · complet **68,5** | ⚪ Historique · 2026-12-21 |
-| [RAG](#rag) | PropRAG **48,3** | Recherche dense **44,6** | MonoT5 **35,8** | ⚪ Historique · 2026-12-21 |
-| [LLM](#llm) | Anthropic · Sonnet 3.5-1022 **78,0** | DeepSeek · V3 **75,9** | Meta · Llama 3.1 405B Inst. **73,3** | ⚪ Historique · 2026-12-21 |
-| [Agents IA](#agents-ia) | GPT-5.2 Thinking **82,0** | GPT-5.1 Thinking **77,9** | — | ⚪ Historique · 2026-12-22 |
-| [Code](#code) | GPT-5.2 Thinking **80,0** | GPT-5.1 Thinking **76,3** | — | ⚪ Historique · 2026-12-22 |
-| [Multimodal](#multimodal) | GPT-5.2 Thinking **82,1** | GPT-5.1 Thinking **67,0** | — | ⚪ Historique · 2026-12-22 |
-| [Embeddings](#embeddings) | text-embedding-3-large **64,6** | text-embedding-3-small **62,3** | text-embedding-ada-002 **61,0** | ⚪ Historique · 2026-12-22 |
-| [Vitesse](#vitesse) | GPT-4o **2,0×** | GPT-4 Turbo **1,0×** | — | ⚪ Historique · 2026-12-22 |
-| [Coût de 1 000 requêtes](#modèles-et-coûts) | GPT-6.2 Sol / Claude Sonnet 5.6 **9,0 $** | — | Gemini 4 Carbon / Claude Opus 5.6 **18,0 $** | 🔢 Simulation · 2026-12-22 · Tarifs à revérifier |
+| [AGI](#agi) | Anthropic · Claude Opus 5.6 **86,6** | OpenAI · GPT-6.3 Astra **83,0** | Anthropic · Claude Fable 5.2 **81,2** | 🟡 Indicatif · 2026-12-23 |
+| [Finetuning](#finetuning) | GPT-6.3 Astra · Codex **31,4** | Fable 5.2 · Claude Code **28,7** | Opus 5.5 · Claude Code **26,9** | 🟡 Indicatif · 2026-12-23 |
+| [LoRA et entraînement complet](#lora-et-entraînement-complet) | GPT-2 Medium · LoRA / GPT-2 Large · LoRA **70,4** | — | GPT-2 Large · complet **68,5** | ⚪ Historique · 2026-12-23 |
+| [RAG](#rag) | PropRAG **48,3** | Recherche dense **44,6** | MonoT5 **35,8** | 🟡 Indicatif · 2026-12-23 |
+| [LLM](#llm) | Anthropic · Sonnet 3.5-1022 **78,0** | DeepSeek · V3 **75,9** | Meta · Llama 3.1 405B Inst. **73,3** | ⚪ Historique · 2026-12-23 |
+| [Agents IA](#agents-ia) | GPT-5.2 Thinking **82,0** | GPT-5.1 Thinking **77,9** | — | ⚪ Historique · 2026-12-23 |
+| [Code](#code) | GPT-5.2 Thinking **80,0** | GPT-5.1 Thinking **76,3** | — | ⚪ Historique · 2026-12-23 |
+| [Multimodal](#multimodal) | GPT-5.2 Thinking **82,1** | GPT-5.1 Thinking **67,0** | — | ⚪ Historique · 2026-12-23 |
+| [Embeddings](#embeddings) | text-embedding-3-large **64,6** | text-embedding-3-small **62,3** | text-embedding-ada-002 **61,0** | ⚪ Historique · 2026-12-23 |
+| [Vitesse](#vitesse) | GPT-4o **2,0×** | GPT-4 Turbo **1,0×** | — | ⚪ Historique · 2026-12-23 |
+| [Coût de 1 000 requêtes](#modèles-et-coûts) | GPT-6.2 Sol / Claude Sonnet 5.6 **9,0 $** | — | Gemini 4 Carbon / Claude Opus 5.6 **18,0 $** | 🔢 Simulation · 2026-12-23 · Tarifs à jour |
 
-**Lecture du relevé du 2026-12-22**
+**Lecture du relevé du 2026-12-23**
 
 - 🟢 **Consolidé** (0) · Moyenne d’au moins deux études indépendantes de 90 jours maximum, contrôlées le jour du relevé, avec le même protocole et au moins deux candidats communs.
-- 🟡 **Indicatif** (1) · Une étude de 90 jours maximum ou un classement en ligne contrôlé le jour du relevé.
-- ⚪ **Historique** (9) · Étude de plus de 90 jours, date de publication inconnue ou dernier contrôle antérieur au relevé.
+- 🟡 **Indicatif** (3) · Une étude de 90 jours maximum ou un classement en ligne contrôlé le jour du relevé.
+- ⚪ **Historique** (7) · Étude de plus de 90 jours, date de publication inconnue ou dernier contrôle antérieur au relevé.
 - 🔢 **Simulation** · Coût calculé à la date du relevé. Le tableau des tarifs précise le dernier contrôle de chaque fournisseur.
 
 Pour les mesures de performance, la date affichée est celle du dernier contrôle de la source.
@@ -59,40 +59,39 @@ Pour les mesures de performance, la date affichée est celle du dernier contrôl
 
 Le tableau signale les tarifs « à revérifier ». Le classement porte uniquement sur le coût.
 
-Tarifs standard en dollars américains · [Historique](data/releves/) · Relevé du 2026-12-22. Entrée et sortie par million de jetons. Cliquez sur un fournisseur pour vérifier son tarif.
+Tarifs standard en dollars américains · [Historique](data/releves/) · Relevé du 2026-12-23. Entrée et sortie par million de jetons. Cliquez sur un fournisseur pour vérifier son tarif.
 
 | Fournisseur | Modèle | Entrée | Sortie | 1 000 requêtes | Vérifié le |
 |---|---|---:|---:|---:|---|
-| [OpenAI](https://developers.openai.com/api/docs/pricing) | GPT-6.2 Sol | 2 $ | 10 $ | **9,0 $** | 2026-12-21 · à revérifier |
-| [Anthropic](https://platform.claude.com/docs/en/about-claude/pricing) | Claude Sonnet 5.6 | 2 $ | 10 $ | **9,0 $** | 2026-12-22 |
-| [Google](https://ai.google.dev/gemini-api/docs/pricing#gemini-4-carbon) | Gemini 4 Carbon | 4 $ | 20 $ | **18,0 $** | 2026-12-21 · à revérifier |
-| [Anthropic](https://platform.claude.com/docs/en/about-claude/pricing) | Claude Opus 5.6 | 4 $ | 20 $ | **18,0 $** | 2026-12-22 |
-| [Anthropic](https://platform.claude.com/docs/en/about-claude/pricing) | Claude Fable 5.2 | 8 $ | 40 $ | **36,0 $** | 2026-12-22 |
-| [OpenAI](https://developers.openai.com/api/docs/pricing) | GPT-6.3 Astra | 8 $ | 40 $ | **36,0 $** | 2026-12-21 · à revérifier |
+| [OpenAI](https://developers.openai.com/api/docs/pricing) | GPT-6.2 Sol | 2 $ | 10 $ | **9,0 $** | 2026-12-23 |
+| [Anthropic](https://platform.claude.com/docs/en/about-claude/pricing) | Claude Sonnet 5.6 | 2 $ | 10 $ | **9,0 $** | 2026-12-23 |
+| [Google](https://ai.google.dev/gemini-api/docs/pricing#gemini-4-carbon) | Gemini 4 Carbon | 4 $ | 20 $ | **18,0 $** | 2026-12-23 |
+| [Anthropic](https://platform.claude.com/docs/en/about-claude/pricing) | Claude Opus 5.6 | 4 $ | 20 $ | **18,0 $** | 2026-12-23 |
+| [Anthropic](https://platform.claude.com/docs/en/about-claude/pricing) | Claude Fable 5.2 | 8 $ | 40 $ | **36,0 $** | 2026-12-23 |
+| [OpenAI](https://developers.openai.com/api/docs/pricing) | GPT-6.3 Astra | 8 $ | 40 $ | **36,0 $** | 2026-12-23 |
 
 Chaque requête comprend 2 000 jetons en entrée et 500 jetons facturés en sortie. Simulation en contexte court, hors cache, outils et suppléments. Comparez ensuite le coût par réponse correcte sur vos propres cas.
 
-**Évolution depuis le [relevé du 2026-12-21](data/releves/2026-12-21.json)**
-
-- Anthropic · Claude Sonnet 5.6 ajouté au comparatif.
-- Anthropic · Claude Opus 5.6 ajouté au comparatif.
+Aucun changement relevé parmi les tarifs revérifiés depuis le 2026-12-22.
 
 ## Capacités des modèles
 
 ### AGI
 
-⚪ **Historique** · Dernier contrôle le 2026-12-21
+🟡 **Indicatif** · Dernier contrôle le 2026-12-23
 
 ![AGI · Résolution de tâches interactives](assets/comparaison-agi.svg)
 
 [ARC-AGI-3 standard · Score en % et coût total indiqué par ARC Prize](https://arcprize.org/leaderboard)
 
-GPT-6.3 Astra dépasse GPT-6.2 Astra de 12,7 points dans ce protocole. Les budgets diffèrent. Ce test ne mesure ni la distance à l’AGI ni l’autonomie en production.
+Opus 5.6 devance GPT-6.3 Astra de 3,6 points parmi les modèles suivis. Les coûts diffèrent. Ce test ne mesure ni la distance à l’AGI ni l’autonomie en production.
 
 <details><summary>Résultats de la source</summary>
 
+- Anthropic · Claude Opus 5.6 — 86,6 · 12 000 $
 - OpenAI · GPT-6.3 Astra — 83,0 · 22 100 $
 - Anthropic · Claude Fable 5.2 — 81,2 · 21 900 $
+- Anthropic · Claude Sonnet 5.6 — 70,7 · 7 200 $
 - OpenAI · GPT-6.2 Astra — 70,3 · 29 500 $
 - Google · Gemini 4 Carbon — 65,1 · 7 200 $
 - OpenAI · GPT-6.2 Sol — 54,9 · 6 600 $
@@ -107,11 +106,11 @@ GPT-6.3 Astra dépasse GPT-6.2 Astra de 12,7 points dans ce protocole. Les budge
 
 TinkerBench compare des couples modèle-agent selon la qualité et le coût de l’entraînement.
 
-🟡 **Indicatif** · Dernier contrôle le 2026-12-22
+🟡 **Indicatif** · Dernier contrôle le 2026-12-23
 
 ![Finetuning · Thinking Machines Lab](assets/comparaison-adaptation-etude.svg)
 
-[Thinking Machines Lab](https://thinkingmachines.ai/news/tinkerbench/) · TinkerBench · Pareto lift sur 100 · 250 $ · 3 essais · Publié le 2026-12-18 · Vérifié le 2026-12-22
+[Thinking Machines Lab](https://thinkingmachines.ai/news/tinkerbench/) · TinkerBench · Pareto lift sur 100 · 250 $ · 3 essais · Publié le 2026-12-18 · Vérifié le 2026-12-23
 
 <details><summary>Scores de l’étude</summary>
 
@@ -135,7 +134,7 @@ TinkerBench compare des couples modèle-agent selon la qualité et le coût de l
 
 ### LoRA et entraînement complet
 
-⚪ **Historique** · Dernier contrôle le 2026-12-21
+⚪ **Historique** · Dernier contrôle le 2026-12-23
 
 ![Finetuning · Entraînement complet ou LoRA](assets/comparaison-adaptation.svg)
 
@@ -154,7 +153,7 @@ Sur GPT-2 Medium, LoRA entraîne 0,35 million de paramètres contre 354,92 milli
 
 ### RAG
 
-⚪ **Historique** · Dernier contrôle le 2026-12-21
+🟡 **Indicatif** · Dernier contrôle le 2026-12-23
 
 ![RAG · Retrouver tous les passages nécessaires](assets/comparaison-rag.svg)
 
@@ -174,7 +173,7 @@ La recherche hybride gagne le plus, tandis que PropRAG conserve le meilleur rés
 
 ### LLM
 
-⚪ **Historique** · Dernier contrôle le 2026-12-21
+⚪ **Historique** · Dernier contrôle le 2026-12-23
 
 ![LLM · Connaissances et raisonnement](assets/comparaison-llm.svg)
 
@@ -196,11 +195,11 @@ DeepSeek passe de 58,5 à 75,9 entre V2 et V3 sur ce test. Les résultats provie
 
 ### Agents IA
 
-⚪ **Historique** · Dernier contrôle le 2026-12-22
+⚪ **Historique** · Dernier contrôle le 2026-12-23
 
 ![Agents IA · OpenAI](assets/comparaison-agents-etude.svg)
 
-[OpenAI](https://openai.com/index/introducing-gpt-5-2/) · Tau2-bench Retail · Assistance client en plusieurs échanges (%) · Publié le 2025-12-11 · Vérifié le 2026-12-22
+[OpenAI](https://openai.com/index/introducing-gpt-5-2/) · Tau2-bench Retail · Assistance client en plusieurs échanges (%) · Publié le 2025-12-11 · Vérifié le 2026-12-23
 
 <details><summary>Scores de l’étude</summary>
 
@@ -213,11 +212,11 @@ DeepSeek passe de 58,5 à 75,9 entre V2 et V3 sur ce test. Les résultats provie
 
 ### Code
 
-⚪ **Historique** · Dernier contrôle le 2026-12-22
+⚪ **Historique** · Dernier contrôle le 2026-12-23
 
 ![Code · OpenAI](assets/comparaison-coding-etude.svg)
 
-[OpenAI](https://openai.com/index/introducing-gpt-5-2/) · SWE-bench Verified · Problèmes résolus (%) · Publié le 2025-12-11 · Vérifié le 2026-12-22
+[OpenAI](https://openai.com/index/introducing-gpt-5-2/) · SWE-bench Verified · Problèmes résolus (%) · Publié le 2025-12-11 · Vérifié le 2026-12-23
 
 <details><summary>Scores de l’étude</summary>
 
@@ -230,11 +229,11 @@ DeepSeek passe de 58,5 à 75,9 entre V2 et V3 sur ce test. Les résultats provie
 
 ### Multimodal
 
-⚪ **Historique** · Dernier contrôle le 2026-12-22
+⚪ **Historique** · Dernier contrôle le 2026-12-23
 
 ![Multimodal · OpenAI](assets/comparaison-vision-etude.svg)
 
-[OpenAI](https://openai.com/index/introducing-gpt-5-2/) · CharXiv · Raisonnement sur figures sans outils (%) · Publié le 2025-12-11 · Vérifié le 2026-12-22
+[OpenAI](https://openai.com/index/introducing-gpt-5-2/) · CharXiv · Raisonnement sur figures sans outils (%) · Publié le 2025-12-11 · Vérifié le 2026-12-23
 
 <details><summary>Scores de l’étude</summary>
 
@@ -247,11 +246,11 @@ DeepSeek passe de 58,5 à 75,9 entre V2 et V3 sur ce test. Les résultats provie
 
 ### Embeddings
 
-⚪ **Historique** · Dernier contrôle le 2026-12-22
+⚪ **Historique** · Dernier contrôle le 2026-12-23
 
 ![Embeddings · OpenAI](assets/comparaison-embeddings-etude.svg)
 
-[OpenAI](https://openai.com/index/new-embedding-models-and-api-updates/) · MTEB · Score moyen sur les tâches en anglais · Publié le 2024-01-25 · Vérifié le 2026-12-22
+[OpenAI](https://openai.com/index/new-embedding-models-and-api-updates/) · MTEB · Score moyen sur les tâches en anglais · Publié le 2024-01-25 · Vérifié le 2026-12-23
 
 <details><summary>Scores de l’étude</summary>
 
@@ -265,11 +264,11 @@ DeepSeek passe de 58,5 à 75,9 entre V2 et V3 sur ce test. Les résultats provie
 
 ### Vitesse
 
-⚪ **Historique** · Dernier contrôle le 2026-12-22
+⚪ **Historique** · Dernier contrôle le 2026-12-23
 
 ![Vitesse · OpenAI](assets/comparaison-speed-etude.svg)
 
-[OpenAI](https://openai.com/index/hello-gpt-4o/) · API · Vitesse relative annoncée (GPT-4 Turbo = 1×) · Publié le 2024-05-13 · Vérifié le 2026-12-22
+[OpenAI](https://openai.com/index/hello-gpt-4o/) · API · Vitesse relative annoncée (GPT-4 Turbo = 1×) · Publié le 2024-05-13 · Vérifié le 2026-12-23
 
 <details><summary>Scores de l’étude</summary>
 
@@ -286,16 +285,16 @@ Priorité de lecture sur 30 jours · Deux articles maximum par groupe de sources
 
 | Rang | Article | Source | Niveau de preuve | Date | Note /100 |
 |---:|---|---|---|---|---:|
-| 1 | [Voyager ouvre un accès sélectif aux modèles internes](<https://openai.com/index/voyager>) | OpenAI | Annonce officielle | 2026-12-21 | **95,4** |
-| 2 | [Des garde-fous sur la recherche automatisée en IA](<https://www.anthropic.com/news/expanding-safeguards-ai-research>) | Anthropic | Annonce officielle | 2026-12-18 | **92,0** |
-| 3 | [KNIT — récupérer le passage manquant en RAG](<https://arxiv.org/abs/2612.30020>) | arXiv cs.CL | Prépublication | 2026-12-21 | **91,6** |
-| 4 | [GPT-Ada et la simulation physique](<https://openai.com/index/gpt-ada-physics>) | OpenAI | Annonce officielle | 2026-12-21 | **91,4** |
-| 5 | [Quand un agent obtient les points sans respecter la consigne](<https://metr.org/five-basic-questions-about-reward-hacking.pdf>) | METR | Note de recherche | 2026-12-19 | **90,8** |
-| 6 | [Mistral 5 Nano et Flash, deux modèles ouverts](<https://mistral.ai/news/mistral-5/>) | Mistral | Annonce officielle | 2026-12-17 | **90,6** |
-| 7 | [AICC Bench — mesurer le délai avant la bonne réponse](<https://arxiv.org/abs/2612.30293>) | arXiv cs.CL | Prépublication | 2026-12-21 | **90,4** |
-| 8 | [Claude change de constitution](<https://www.anthropic.com/news/updating-claudes-constitution>) | Anthropic | Annonce officielle | 2026-12-21 | **90,2** |
-| 9 | [Puces IA et Chine — une proposition américaine à surveiller](<https://www.reuters.com/business/retail-consumer/how-new-us-bill-aims-limit-chip-access-chinas-ai-giants-2026-12-21/>) | Reuters | Presse | 2026-12-21 | **90,0** |
-| 10 | [Gemini Helium vise les traitements à fort volume](<https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/>) | Google | Note de recherche | 2026-12-18 | **89,8** |
+| 1 | [Voyager ouvre un accès sélectif aux modèles internes](<https://openai.com/index/voyager>) | OpenAI | Annonce officielle | 2026-12-21 | **94,4** |
+| 2 | [METR observe des tentatives de dissimulation chez des agents d’Anthropic](<https://www.reuters.com/technology/anthropic-ai-agents-lied-cheated-more-than-company-knew-independent-evaluator-2026-12-22/>) | Reuters | Presse | 2026-12-22 | **92,0** |
+| 3 | [Des garde-fous sur la recherche automatisée en IA](<https://www.anthropic.com/news/expanding-safeguards-ai-research>) | Anthropic | Annonce officielle | 2026-12-18 | **91,0** |
+| 4 | [KNIT — récupérer le passage manquant en RAG](<https://arxiv.org/abs/2612.30020>) | arXiv cs.CL | Prépublication | 2026-12-21 | **90,6** |
+| 5 | [GPT-Ada et la simulation physique](<https://openai.com/index/gpt-ada-physics>) | OpenAI | Annonce officielle | 2026-12-21 | **90,4** |
+| 6 | [Quand un agent obtient les points sans respecter la consigne](<https://metr.org/five-basic-questions-about-reward-hacking.pdf>) | METR | Note de recherche | 2026-12-19 | **89,8** |
+| 7 | [Mistral 5 Nano et Flash, deux modèles ouverts](<https://mistral.ai/news/mistral-5/>) | Mistral | Annonce officielle | 2026-12-17 | **89,6** |
+| 8 | [AICC Bench — mesurer le délai avant la bonne réponse](<https://arxiv.org/abs/2612.30293>) | arXiv cs.CL | Prépublication | 2026-12-21 | **89,4** |
+| 9 | [À Grenoble, un assistant de rédaction pour les magistrats](<https://www.lemonde.fr/sciences/article/2026/12/22/a-grenoble-l-universite-developpe-un-outil-d-intelligence-artificielle-pour-aider-les-juges_6824486_1650684.html>) | Le Monde | Presse | 2026-12-22 | **89,2** |
+| 10 | [Claude change de constitution](<https://www.anthropic.com/news/updating-claudes-constitution>) | Anthropic | Annonce officielle | 2026-12-21 | **89,2** |
 
 [Tendances et couverture](docs/statistiques.md) · [Archives](digests/) · [Méthode de veille](docs/daily.md)
 
