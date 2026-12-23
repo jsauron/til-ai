@@ -8,7 +8,9 @@
 
 Je suis **Jeanne Sauron**, ingénieure en solutions d’IA. Je compare les modèles et les méthodes pour décider quoi tester, à quel coût et avec quelles limites.
 
-Codex prépare la veille à 6 h UTC à partir de sources publiques. La publication dépend de l’accès au dépôt. Je rédige moi-même mes notes TIL.
+Codex prépare la veille à 6 h UTC à partir de sources publiques. 
+
+
 
 <!-- GENERATED:START -->
 
