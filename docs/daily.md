@@ -88,3 +88,21 @@ En l’absence de nouveauté vérifiée, ne pas créer d’édition vide. Le con
 Actualiser data/benchmarks.json avant la génération. Pour chaque thème, rechercher les résultats pertinents. Une seule étude originale vérifiée suffit pour actualiser le classement et son graphique. Ne pas chercher systématiquement une seconde étude. Écarter les republications, les partenaires de diffusion et les résultats non reproductibles. Vérifier les liens, le modèle et sa version, le jeu de test, la métrique, le budget et les outils. Utiliser un identifiant de protocole identique uniquement pour des conditions identiques. Une ligne correspond au score sur 100, plus élevé étant meilleur. Séparer agents de finetuning, méthodes et modèles de base.
 
 Consigner la date de publication et le dernier contrôle réel. Conserver les anciennes versions dans Git. Le générateur affiche la moyenne des candidats communs si deux études admissibles partagent le même protocole. Sinon il affiche la dernière étude en la signalant comme indicative ou historique. Conserver les références antérieures même sans nouveau contrôle. Les graphiques de référence restent séparés des moyennes. Pour les rubriques agents, coding, vision, embeddings et speed, conserver le champ title et vérifier le périmètre du test. La vitesse relative utilise GPT-4 Turbo comme base 1×. Ne pas mélanger cette mesure avec un débit en jetons par seconde. Documenter les changements de leader dans la synthèse.
+
+### Contrôle quotidien des classements Drive
+
+Les confirmations à valeurs identiques restent dans `benchmarks`. Pour un nouveau
+relevé, ajouter un objet à `benchmark_updates` avec `topic`, `protocol` exact,
+`source` HTTPS, `verified` (jour UTC), `date` de publication (sauf ARC en direct)
+et `rows` complètes. Comparer les versions et conditions dans la source originale
+avant envoi. Le contrôle logiciel vérifie la structure et la cohérence des valeurs.
+La relecture de la PR doit vérifier leur fidélité à la source.
+
+- Pour agi, adaptation, rag et llm, reprendre le sous-titre et les unités de
+  data/comparisons.json, ajouter une `note` et conserver les trois colonnes.
+- Pour adaptation-study (TinkerBench), agents, coding, vision, embeddings et speed,
+  reprendre le protocole de data/benchmarks.json, ajouter `lab` et des couples
+  nom et score. La vitesse est un multiple du débit de GPT-4 Turbo.
+- Dans `benchmark_gaps`, associer chaque catégorie non contrôlée à son motif public.
+  Sans contrôle, les dix motifs sont obligatoires. Les lacunes figurent dans le
+  bulletin et les dates antérieures sont conservées.

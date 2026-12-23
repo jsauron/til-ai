@@ -10,6 +10,7 @@ from pathlib import Path
 from urllib.parse import urlencode
 from urllib.request import Request, urlopen
 
+from scripts.benchmark_review import apply_updates, coverage
 from scripts.evidence import TYPES
 from scripts.render import edition_summary, highlights
 from scripts.references import groups
@@ -49,7 +50,7 @@ def save(path, data):
 
 
 def daily_review(previous, registry, obj, day):
-    """Only refresh a source if its complete measurements match the review."""
+    """Match legacy confirmations before applying scoped updates."""
     key = day.isoformat()
     updated = deepcopy(registry)
     verified, seen = set(), set()
@@ -89,7 +90,9 @@ def daily_review(previous, registry, obj, day):
                     "Valeur, unité ou périmètre modifié : revue manuelle requise")
             if protocol is not None:
                 study["checked"] = key
-    return reviewed(previous, previous, day, verified), updated
+    candidate = deepcopy(previous)
+    apply_updates(candidate, updated, obj, day, verified)
+    return reviewed(previous, candidate, day, verified), updated
 
 
 def prepare(day, obj):
@@ -124,9 +127,14 @@ def prepare(day, obj):
         log["highlights"] = summary
     elif not highlights(digest) and not highlights(brief):
         log["summary_fallback"] = summary
-    if not obj.get("benchmarks"):
-        print("::warning::Aucun benchmark revérifié. Contrôles antérieurs conservés.")
+    gaps = coverage(current, updated, obj, day)
+    log["benchmark_gaps"] = gaps
+    if gaps:
+        print("::warning::Classements non contrôlés : " + ", ".join(gaps))
+        digest += "\n\n## Classements non contrôlés\n\n" + "\n\n".join(
+            f"**{topic}** · {reason}" for topic, reason in gaps.items())
     if updated != registry:
+        log["benchmark_snapshot"] = updated
         save("data/benchmarks.json", updated)
     issue = Path(f"digests/{day:%Y/%m}/{key}.md")
     issue.parent.mkdir(parents=True, exist_ok=True)
@@ -146,7 +154,7 @@ def main():
     os.chdir(ROOT)
     today = datetime.now(UTC).date()
     last = load(CURRENT)["checked"]
-    for day in (today - timedelta(days=1), today):
+    for day in (today, today - timedelta(days=1)):
         key = day.isoformat()
         if key <= last or Path(f"docs/brief-{key}.md").exists():
             continue
