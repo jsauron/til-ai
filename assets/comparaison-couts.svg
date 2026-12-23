@@ -1,39 +1,39 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 382" role="img" aria-labelledby="title">
 <title id="title">Coût de 1 000 requêtes en dollars, du moins cher au plus cher</title>
-<rect width="100%" height="100%" rx="16" fill="#101b29"/>
-<g font-family="Arial,sans-serif" fill="#ecf4ff" font-size="16">
+<rect width="100%" height="100%" rx="16" fill="#090909"/>
+<g font-family="Arial,sans-serif" fill="#f4f4f4" font-size="16">
 <text x="24" y="34" font-size="22" font-weight="bold">Coût de 1 000 requêtes · USD</text>
-<text x="24" y="62" fill="#93c5fd">Entrée · 2 000 jetons</text>
-<text x="220" y="62" fill="#5eead4">Sortie · 500 jetons</text>
+<text x="24" y="62" fill="#909090">Entrée · 2 000 jetons</text>
+<text x="220" y="62" fill="#fafafa">Sortie · 500 jetons</text>
 <text x="872" y="62" text-anchor="end">Dernier contrôle</text>
 <text x="24" y="100">1. OpenAI · GPT-6.2 Sol</text>
-<rect x="302" y="86" width="38.888888888888886" height="16" fill="#93c5fd"/>
-<rect x="340.8888888888889" y="86" width="48.611111111111114" height="16" fill="#5eead4"/>
+<rect x="302" y="86" width="38.888888888888886" height="16" fill="#909090"/>
+<rect x="340.8888888888889" y="86" width="48.611111111111114" height="16" fill="#fafafa"/>
 <text x="737" y="100" text-anchor="end">9,0 $</text>
-<text x="872" y="100" text-anchor="end" fill="#bdcce1">2026-12-23</text>
+<text x="872" y="100" text-anchor="end" fill="#bcbcbc">2026-12-23</text>
 <text x="24" y="145">1. Anthropic · Claude Sonnet 5.6</text>
-<rect x="302" y="131" width="38.888888888888886" height="16" fill="#93c5fd"/>
-<rect x="340.8888888888889" y="131" width="48.611111111111114" height="16" fill="#5eead4"/>
+<rect x="302" y="131" width="38.888888888888886" height="16" fill="#909090"/>
+<rect x="340.8888888888889" y="131" width="48.611111111111114" height="16" fill="#fafafa"/>
 <text x="737" y="145" text-anchor="end">9,0 $</text>
-<text x="872" y="145" text-anchor="end" fill="#bdcce1">2026-12-23</text>
+<text x="872" y="145" text-anchor="end" fill="#bcbcbc">2026-12-23</text>
 <text x="24" y="190">3. Google · Gemini 4 Carbon</text>
-<rect x="302" y="176" width="77.77777777777777" height="16" fill="#93c5fd"/>
-<rect x="379.77777777777777" y="176" width="97.22222222222223" height="16" fill="#5eead4"/>
+<rect x="302" y="176" width="77.77777777777777" height="16" fill="#909090"/>
+<rect x="379.77777777777777" y="176" width="97.22222222222223" height="16" fill="#fafafa"/>
 <text x="737" y="190" text-anchor="end">18,0 $</text>
-<text x="872" y="190" text-anchor="end" fill="#bdcce1">2026-12-23</text>
+<text x="872" y="190" text-anchor="end" fill="#bcbcbc">2026-12-23</text>
 <text x="24" y="235">3. Anthropic · Claude Opus 5.6</text>
-<rect x="302" y="221" width="77.77777777777777" height="16" fill="#93c5fd"/>
-<rect x="379.77777777777777" y="221" width="97.22222222222223" height="16" fill="#5eead4"/>
+<rect x="302" y="221" width="77.77777777777777" height="16" fill="#909090"/>
+<rect x="379.77777777777777" y="221" width="97.22222222222223" height="16" fill="#fafafa"/>
 <text x="737" y="235" text-anchor="end">18,0 $</text>
-<text x="872" y="235" text-anchor="end" fill="#bdcce1">2026-12-23</text>
+<text x="872" y="235" text-anchor="end" fill="#bcbcbc">2026-12-23</text>
 <text x="24" y="280">5. Anthropic · Claude Fable 5.2</text>
-<rect x="302" y="266" width="155.55555555555554" height="16" fill="#93c5fd"/>
-<rect x="457.55555555555554" y="266" width="194.44444444444446" height="16" fill="#5eead4"/>
+<rect x="302" y="266" width="155.55555555555554" height="16" fill="#909090"/>
+<rect x="457.55555555555554" y="266" width="194.44444444444446" height="16" fill="#fafafa"/>
 <text x="737" y="280" text-anchor="end">36,0 $</text>
-<text x="872" y="280" text-anchor="end" fill="#bdcce1">2026-12-23</text>
+<text x="872" y="280" text-anchor="end" fill="#bcbcbc">2026-12-23</text>
 <text x="24" y="325">5. OpenAI · GPT-6.3 Astra</text>
-<rect x="302" y="311" width="155.55555555555554" height="16" fill="#93c5fd"/>
-<rect x="457.55555555555554" y="311" width="194.44444444444446" height="16" fill="#5eead4"/>
+<rect x="302" y="311" width="155.55555555555554" height="16" fill="#909090"/>
+<rect x="457.55555555555554" y="311" width="194.44444444444446" height="16" fill="#fafafa"/>
 <text x="737" y="325" text-anchor="end">36,0 $</text>
-<text x="872" y="325" text-anchor="end" fill="#bdcce1">2026-12-23</text>
+<text x="872" y="325" text-anchor="end" fill="#bcbcbc">2026-12-23</text>
 </g></svg>

@@ -53,22 +53,22 @@ def trends(root: Path, history: list[dict], today: date) -> dict[Path, str]:
     height = 166 + len(rows) * 32
     svg = [f'<svg xmlns="http://www.w3.org/2000/svg" width="780" height="{height}" '
            f'viewBox="0 0 780 {height}" role="img" aria-label="Veille hebdomadaire par thème et par source">',
-           f'<rect width="780" height="{height}" rx="14" fill="#101820"/>']
+           f'<rect width="780" height="{height}" rx="14" fill="#090909"/>']
 
-    def label(x: int, y: int, text: str, size: int = 15, color: str = "#e7eff6",
+    def label(x: int, y: int, text: str, size: int = 15, color: str = "#eeeeee",
               align: str = "start") -> None:
         svg.append(f'<text x="{x}" y="{y}" text-anchor="{align}" fill="{color}" '
                    f'font-size="{size}" font-family="sans-serif">{escape(text)}</text>')
 
     label(24, 34, "Veille hebdomadaire", 21)
     label(756, 33, "Articles · Plus la case est foncée, plus la part est faible", 14,
-          "#acc1cf", "end")
+          "#bbbbbb", "end")
     label(24, 70, "Fin de semaine · UTC")
-    label(24, 94, "Articles retenus", 15, "#acc1cf")
+    label(24, 94, "Articles retenus", 15, "#bbbbbb")
     for j, (_, end) in enumerate(bounds[:4][::-1]):
         x = 299 + 130 * j
-        label(x, 70, end.isoformat(), 15, "#e7eff6", "middle")
-        label(x, 94, str(recent[j][total]), 15, "#acc1cf", "middle")
+        label(x, 70, end.isoformat(), 15, "#eeeeee", "middle")
+        label(x, 94, str(recent[j][total]), 15, "#bbbbbb", "middle")
 
     doc = ["# Weekly coverage", "", f"Through {today} UTC · [All periods and counts](../data/trends.csv)",
            "", "Each column covers seven publication dates. The latest day can still change. "
@@ -96,15 +96,14 @@ def trends(root: Path, history: list[dict], today: date) -> dict[Path, str]:
         topic = key[0] == "topic"
         y = 132 + i * 32 + (0 if topic else 24)
         if i == len(TOPICS):
-            label(24, y - 28, "PRINCIPALES SOURCES", 12, "#91baff")
+            label(24, y - 28, "PRINCIPALES SOURCES", 12, "#e0e0e0")
         name = TOPICS[key[1]] if topic else key[1]
         start = 0 if topic else len(TOPICS)
         if i == start or sum(w[key] for w in recent) != sum(w[rows[i-1]] for w in recent):
             rank = i - start + 1
         label(10, y, f"{rank}.", 12)
         label(34, y, name if len(name) <= 22 else name[:21] + "…")
-        palette = (["#1b2935", "#184342", "#216560", "#277e75", "#62cdb9", "#a0efdb"]
-                   if topic else ["#1b2935", "#203854", "#2c5279", "#366798", "#86bafa", "#b8d9ff"])
+        palette = ["#202020", "#353535", "#494949", "#676767", "#adadad", "#ededed"]
         for j, week in enumerate(recent):
             count, n = week[key], week[total]
             level = min(5, 1 + 10 * count // n) if count else 0
@@ -112,7 +111,7 @@ def trends(root: Path, history: list[dict], today: date) -> dict[Path, str]:
             svg.append(f'<rect x="{x-62}" y="{y-20}" width="124" height="27" rx="5" '
                        f'fill="{palette[level]}"/>')
             label(x, y, str(count) if n else "—", 15,
-                  "#101820" if level >= 4 else "#f2f7fc", "middle")
+                  "#090909" if level >= 4 else "#ffffff", "middle")
     return {root / "assets/trends.svg": "\n".join(svg + ["</svg>", ""]),
             root / "docs/trends.md": "\n".join(doc) + "\n",
             root / "data/trends.csv": output.getvalue()}

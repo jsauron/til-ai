@@ -41,5 +41,5 @@ class ComparisonTests(unittest.TestCase):
                                verified={"A":"2026-12-22","Z":"2026-12-21"}, checked="2026-12-22"))
         self.assertEqual(svg.count(">1. A"), 2)
         self.assertLess(svg.index("1. A"), svg.index("3. Z"))
-        self.assertIn("#facc15", svg)
+        self.assertIn('fill="#ffffff">2026-12-21<', svg)
         ElementTree.fromstring(svg)

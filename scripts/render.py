@@ -64,26 +64,26 @@ def digest(date: str, stories: list[Story], articles: list[Article], mode: str,
 
 
 def svg_chart(counts: Counter, title: str) -> str:
-    accent = "#58d6bd" if "source" in title else "#91baff"
+    accent = "#cccccc" if "source" in title else "#e0e0e0"
     rows = counts.most_common()
     height = 68 + 32 * max(1, len(rows))
     parts = [f'<svg xmlns="http://www.w3.org/2000/svg" width="780" height="{height}" '
              f'viewBox="0 0 780 {height}" role="img" aria-label="{escape(title)}">',
-             f'<rect width="780" height="{height}" rx="14" fill="#101820"/>',
-             f'<text x="24" y="34" fill="#f3f5f7" font-size="18" '
+             f'<rect width="780" height="{height}" rx="14" fill="#090909"/>',
+             f'<text x="24" y="34" fill="#fafafa" font-size="18" '
              f'font-family="sans-serif">{escape(title)}</text>']
     peak = max(counts.values(), default=1)
     if not rows:
-        parts.append('<text x="24" y="68" fill="#aab5c4" font-size="14">Aucune donnée</text>')
+        parts.append('<text x="24" y="68" fill="#bbbbbb" font-size="14">Aucune donnée</text>')
     for i, (name, value) in enumerate(rows):
         y = 52 + i * 32
         if not i or rows[i-1][1] != value:
             rank = i + 1
         width = 410 * value / peak
-        parts += [f'<text x="24" y="{y+17}" fill="#dbe4ed" font-size="16" '
+        parts += [f'<text x="24" y="{y+17}" fill="#dddddd" font-size="16" '
                   f'font-family="sans-serif">{rank}. {escape(str(name)[:26])}</text>',
                   f'<rect x="295" y="{y+4}" width="{width:.1f}" height="15" rx="4" fill="{accent}"/>',
-                  f'<text x="{305+width:.1f}" y="{y+16}" fill="#f3f5f7" '
+                  f'<text x="{305+width:.1f}" y="{y+16}" fill="#fafafa" '
                   f'font-size="16">{value}</text>']
     return "\n".join(parts + ["</svg>"]) + "\n"
 
