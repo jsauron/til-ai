@@ -1,0 +1,98 @@
+[
+  {
+    "question": "À quelle condition puis-je réserver un billet en première classe ?",
+    "evidence": {"train": "La première classe est autorisée pour un trajet direct de plus de quatre heures avec accord du responsable."}
+  },
+  {
+    "question": "Que dois-je fournir pour faire rembourser la valise enregistrée en soute ?",
+    "evidence": {"avion": "Pour un bagage en soute, joindre une justification à la demande de remboursement sur le portail mobilité."}
+  },
+  {
+    "question": "Quels plafonds pour une nuit et un déjeuner à Paris en semaine ?",
+    "evidence": {"hotel": "Le plafond par nuit est de 145 euros à Paris", "repas": "Le plafond est de 24 euros par repas en semaine."}
+  },
+  {
+    "question": "Quel justificatif présenter en cas de dépassement du tarif hôtelier ?",
+    "evidence": {"hotel": "Une dérogation exige un accord écrit du responsable avant la réservation et une facture au retour."}
+  },
+  {
+    "question": "Quelles dépenses de déplacement entre domicile et travail sont plafonnées par course ou par année ?",
+    "evidence": {"taxi": "Le plafond est de 55 euros par course.", "velo": "Le versement est plafonné à 240 euros par an."}
+  },
+  {
+    "question": "Puis-je cumuler le forfait vélo et le parking ?",
+    "evidence": {"velo": "Le forfait et le remboursement du stationnement ne sont pas cumulables."}
+  },
+  {
+    "question": "Combien de temps après livraison pour renvoyer un achat en ligne ou signaler un colis abîmé ?",
+    "evidence": {"retour": "Le colis doit être expédié dans les trente jours après livraison", "incident": "Envoyer les photos du colis et du produit dans les 48 heures après livraison."}
+  },
+  {
+    "question": "Que propose le magasin si la bonne taille est épuisée ?",
+    "evidence": {"echange": "Si la taille est indisponible, la boutique propose un avoir valable six mois sur tout le réseau."}
+  },
+  {
+    "question": "Le dépôt a reçu ma marchandise. Quand serai-je remboursée ?",
+    "evidence": {"retour": "Le remboursement intervient dans les sept jours après contrôle de la marchandise par le dépôt."}
+  },
+  {
+    "question": "Où restituer le badge au départ et le portable à la fin d’une mission ?",
+    "evidence": {"badge": "Le badge doit être rendu à l’accueil lors du départ définitif du salarié.", "portable": "Restituer l’ordinateur et le chargeur au support au plus tard le dernier jour de la mission."}
+  },
+  {
+    "question": "Ma connexion à distance est bloquée après plusieurs tentatives. Combien de temps attendre ?",
+    "evidence": {"vpn": "Après trois échecs, attendre vingt minutes avant une nouvelle tentative."}
+  },
+  {
+    "question": "Combien de semaines un nouvel arrivant peut-il garder un ordinateur de prêt ?",
+    "evidence": {"portable": "La durée du prêt est limitée à trois semaines."}
+  },
+  {
+    "question": "Quelle avance prévoir pour soumettre le programme d’une formation externe et celui d’une conférence professionnelle ?",
+    "evidence": {"formation": "Joindre un devis et un programme détaillé au moins quatre semaines avant le début de la formation.", "conference": "L’inscription exige un accord du responsable au moins trois semaines avant l’événement. Joindre le programme de la conférence."}
+  },
+  {
+    "question": "Si je rate mon examen, qui finance la seconde tentative ?",
+    "evidence": {"certification": "Le second passage reste à la charge du salarié."}
+  },
+  {
+    "question": "Sous quel délai partager les notes prises à la conférence ?",
+    "evidence": {"conference": "Au retour, partager une synthèse des interventions avec son équipe dans un délai de dix jours."}
+  },
+  {
+    "question": "Qui valide les achats de fournitures et les commandes de licences de logiciel ?",
+    "evidence": {"petit_achat": "La commande est validée directement par le responsable du service.", "logiciel": "Le responsable du budget et le service informatique doivent valider la demande avant tout achat."}
+  },
+  {
+    "question": "Quelle ancienneté maximale du relevé bancaire pour créer un nouveau fournisseur ?",
+    "evidence": {"fournisseur": "un relevé bancaire daté de moins de trois mois."}
+  },
+  {
+    "question": "Quand contrôler les postes utilisés avant le renouvellement de l’abonnement ?",
+    "evidence": {"logiciel": "Le renouvellement est soumis à une revue des licences utilisées trente jours avant la date anniversaire."}
+  },
+  {
+    "question": "Quel préavis pour une longue absence en congés et pour déclarer du télétravail ?",
+    "evidence": {"conges": "Déposer la demande au moins trois semaines à l’avance pour une absence supérieure à cinq jours ouvrés.", "teletravail": "Déclarer les jours dans le calendrier partagé avant le vendredi de la semaine précédente."}
+  },
+  {
+    "question": "Je change de logement. Quels documents envoyer pour justifier mon absence ?",
+    "evidence": {"demenagement": "Transmettre le nouveau bail ou une facture de déménagement aux ressources humaines pour valider l’absence."}
+  },
+  {
+    "question": "Quel jour de la semaine faut-il venir sur site pour les réunions ?",
+    "evidence": {"teletravail": "Le mercredi est réservé aux réunions au bureau."}
+  },
+  {
+    "question": "Quelle capacité pour une petite salle de réunion et pour l’auditorium ?",
+    "evidence": {"petite_salle": "Les petites salles de réunion ont une capacité de six personnes", "auditorium": "L’auditorium du siège accueille jusqu’à 120 personnes"}
+  },
+  {
+    "question": "Comment préparer la retransmission vidéo d’une conférence au siège ?",
+    "evidence": {"auditorium": "Pour une diffusion vidéo, réserver un technicien auprès du support au moins cinq jours avant la conférence."}
+  },
+  {
+    "question": "Que doit montrer un invité à l’accueil pour obtenir son badge ?",
+    "evidence": {"visiteur": "Un visiteur présente une pièce d’identité et reçoit un badge temporaire"}
+  }
+]

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="289" viewBox="0 0 840 289" role="img" aria-labelledby="title desc" font-family="Arial,sans-serif">
+<title id="title">LAB-01  ·  Recherche documentaire</title><desc id="desc">Part des documents attendus parmi les 3 premiers résultats.</desc>
+<rect width="840" height="289" rx="16" fill="#090909"/>
+<text x="24" y="35" font-size="22" fill="#fafafa" text-anchor="start">LAB-01  ·  Recherche documentaire</text>
+<text x="24" y="61" font-size="16" fill="#bcbcbc" text-anchor="start">Part des documents attendus parmi les 3 premiers résultats.</text>
+<text x="24" y="98" font-size="15" fill="#bcbcbc" text-anchor="start">Méthode</text>
+<text x="580" y="98" font-size="15" fill="#bcbcbc" text-anchor="end">Rappel @3</text>
+<text x="697" y="98" font-size="15" fill="#bcbcbc" text-anchor="end">MRR</text>
+<text x="812" y="98" font-size="15" fill="#bcbcbc" text-anchor="end">nDCG</text>
+<text x="24" y="134" font-size="16" fill="#fafafa" text-anchor="start">BM25</text>
+<rect x="244" y="121" width="260.00" height="14" rx="3" fill="#333333"/>
+<rect x="244" y="121" width="249.17" height="14" rx="3" fill="#dfdfdf"/>
+<text x="580" y="134" font-size="16" fill="#fafafa" text-anchor="end">95,83 %</text>
+<text x="697" y="134" font-size="16" fill="#fafafa" text-anchor="end">0,875</text>
+<text x="812" y="134" font-size="16" fill="#fafafa" text-anchor="end">0,896</text>
+<text x="24" y="176" font-size="16" fill="#fafafa" text-anchor="start">LSA</text>
+<rect x="244" y="163" width="260.00" height="14" rx="3" fill="#333333"/>
+<rect x="244" y="163" width="249.17" height="14" rx="3" fill="#dfdfdf"/>
+<text x="580" y="176" font-size="16" fill="#fafafa" text-anchor="end">95,83 %</text>
+<text x="697" y="176" font-size="16" fill="#fafafa" text-anchor="end">0,931</text>
+<text x="812" y="176" font-size="16" fill="#fafafa" text-anchor="end">0,913</text>
+<text x="24" y="218" font-size="16" fill="#fafafa" text-anchor="start">RRF</text>
+<rect x="244" y="205" width="260.00" height="14" rx="3" fill="#333333"/>
+<rect x="244" y="205" width="243.75" height="14" rx="3" fill="#dfdfdf"/>
+<text x="580" y="218" font-size="16" fill="#fafafa" text-anchor="end">93,75 %</text>
+<text x="697" y="218" font-size="16" fill="#fafafa" text-anchor="end">0,896</text>
+<text x="812" y="218" font-size="16" fill="#fafafa" text-anchor="end">0,899</text>
+<text x="24" y="260" font-size="16" fill="#fafafa" text-anchor="start">RRF + réordonnancement</text>
+<rect x="244" y="247" width="260.00" height="14" rx="3" fill="#333333"/>
+<rect x="244" y="247" width="249.17" height="14" rx="3" fill="#dfdfdf"/>
+<text x="580" y="260" font-size="16" fill="#fafafa" text-anchor="end">95,83 %</text>
+<text x="697" y="260" font-size="16" fill="#fafafa" text-anchor="end">0,917</text>
+<text x="812" y="260" font-size="16" fill="#fafafa" text-anchor="end">0,918</text>
+</svg>

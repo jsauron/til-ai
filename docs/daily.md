@@ -106,3 +106,17 @@ La relecture de la PR doit vérifier leur fidélité à la source.
 - Dans `benchmark_gaps`, associer chaque catégorie non contrôlée à son motif public.
   Sans contrôle, les dix motifs sont obligatoires. Les lacunes figurent dans le
   bulletin et les dates antérieures sont conservées.
+
+## Applied AI Lab
+
+La publication locale et l’import Drive appellent le même générateur de tableau de bord. Il reconstruit les deux graphiques `assets/lab-*.svg` et le bloc Applied AI Lab du README à partir des mesures versionnées dans `experiments/`. Les sources publiques du jour alimentent uniquement la veille. Ne pas copier de résultat du laboratoire dans les dix classements ni mettre à jour sa date de mesure lors de la veille.
+
+Pour rééditer les graphiques hors cycle, installer les dépendances du dépôt puis reprendre la date du dernier relevé. Cette commande ne publie rien.
+
+```sh
+day=$(python3.12 -c 'import json; print(json.load(open("data/comparisons.json"))["checked"])')
+python3.12 -m scripts.main --index-only --now "${day}T06:00:00Z"
+python3.12 -m unittest discover -s tests
+```
+
+La suite de publication recalcule les mesures sur CPU et vérifie les graphiques. Le contrôle de pré-commit compare le README et les SVG aux données de l’index Git. En cas d’écart, corriger les mesures ou le rendu dans une PR dédiée avant publication. [Protocole et résultats](../experiments/README.md)

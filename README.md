@@ -1,6 +1,6 @@
 ![TIL AI — Jeanne Sauron, veille et carnet de terrain en IA](assets/til-ai-soie.gif)
 
-[Classements IA](#classements-ia) · [À retenir](#bulletins) · [Modèles et coûts](#modèles-et-coûts) · [AGI](#agi) · [Finetuning](#finetuning) · [RAG](#rag) · [LLM](#llm) · [Top 10](#top-10) · [Couverture](#couverture-de-la-veille)
+[Classements IA](#classements-ia) · [À retenir](#bulletins) · [Applied AI Lab](#applied-ai-lab) · [Modèles et coûts](#modèles-et-coûts) · [AGI](#agi) · [Finetuning](#finetuning) · [RAG](#rag) · [LLM](#llm) · [Top 10](#top-10) · [Couverture](#couverture-de-la-veille)
 
 [![Licence du code MIT](https://img.shields.io/badge/code-MIT-555555.svg?labelColor=111111)](LICENSE)
 [![Licence des textes CC BY 4.0](https://img.shields.io/badge/textes-CC%20BY%204.0-555555.svg?labelColor=111111)](LICENSE-CONTENT.md)
@@ -278,6 +278,22 @@ DeepSeek passe de 58,5 à 75,9 entre V2 et V3 sur ce test. Les résultats provie
 | 2 | GPT-4 Turbo | 1,0× |
 
 </details>
+
+## Applied AI Lab
+
+Deux expériences locales sur **24 questions et 24 documents fictifs**. Chaque question a le même poids. [Reproduire les mesures](experiments/README.md)
+
+### [LAB-01 · La recherche hybride améliore-t-elle le classement ?](experiments/001-hybrid-retrieval/)
+
+![Rappel à 3 de BM25 et de la fusion réordonnée · 95,83 % et 95,83 %](assets/lab-01.svg)
+
+Parmi les 3 premiers résultats, BM25 atteint **95,83 %** de rappel contre **93,75 %** pour la fusion seule et **95,83 %** après réordonnancement. Le MRR favorise un premier résultat pertinent haut placé. Le nDCG tient compte du rang de tous les documents pertinents.
+
+### [LAB-02 · Que gagne-t-on à faire chevaucher les passages ?](experiments/002-chunking-strategies/)
+
+![Couverture des extraits avec et sans chevauchement · 83,33 % et 68,75 %](assets/lab-02.svg)
+
+Le chevauchement fait passer la couverture de **68,75 % à 83,33 %** avec **22,5 %** de termes supplémentaires à indexer. Ce volume inclut les répétitions. Le test ne fait aucun appel API.
 
 ## Top 10
 

@@ -1,0 +1,36 @@
+{
+  "lab": "LAB-01",
+  "k": 3,
+  "queries": 24,
+  "documents": 24,
+  "rows": [
+    {
+      "id": "bm25",
+      "label": "BM25",
+      "recall": 0.958333,
+      "mrr": 0.875,
+      "ndcg": 0.896081
+    },
+    {
+      "id": "lsa",
+      "label": "LSA",
+      "recall": 0.958333,
+      "mrr": 0.930556,
+      "ndcg": 0.912828
+    },
+    {
+      "id": "rrf",
+      "label": "RRF",
+      "recall": 0.9375,
+      "mrr": 0.895833,
+      "ndcg": 0.898685
+    },
+    {
+      "id": "rerank",
+      "label": "RRF + réordonnancement",
+      "recall": 0.958333,
+      "mrr": 0.916667,
+      "ndcg": 0.917543
+    }
+  ]
+}
