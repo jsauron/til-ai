@@ -775,6 +775,74 @@
         "Mistral AI",
         "Union européenne"
       ]
+    },
+    {
+      "title": "Cloudflare signale une hausse de 3 000 % des appels à son équipe de réponse aux incidents",
+      "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+      "published_at": "2026-12-23T16:43:00Z",
+      "date": "2026-12-23",
+      "tags": [
+        "security",
+        "agents"
+      ],
+      "score": 94,
+      "entities": [
+        "Cloudflare"
+      ],
+      "source": "TechCrunch",
+      "evidence": "Reported"
+    },
+    {
+      "title": "En France, la multiplication des compromissions met les équipes de défense sous pression",
+      "url": "https://www.lemonde.fr/pixels/article/2026/12/23/cyberattaques-en-serie-derriere-la-flambee-des-fuites-de-donnees-des-outils-d-attaque-par-ia-massivement-utilises_6824871_4408996.html",
+      "published_at": "2026-12-23T12:30:00Z",
+      "date": "2026-12-23",
+      "tags": [
+        "security",
+        "agents"
+      ],
+      "score": 90,
+      "entities": [
+        "CERT-FR",
+        "C4"
+      ],
+      "source": "Le Monde",
+      "evidence": "Reported"
+    },
+    {
+      "title": "Palo Alto Networks annonce son projet de rachat de Terra Security",
+      "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+      "published_at": "2026-12-23T18:12:00Z",
+      "date": "2026-12-23",
+      "tags": [
+        "business",
+        "security",
+        "agents"
+      ],
+      "score": 81,
+      "entities": [
+        "Palo Alto Networks",
+        "Terra Security"
+      ],
+      "source": "TechCrunch",
+      "evidence": "Reported"
+    },
+    {
+      "title": "Sam Altman propose une agence fédérale américaine dédiée à la sécurité de l’IA",
+      "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+      "published_at": "2026-12-23T22:19:00Z",
+      "date": "2026-12-23",
+      "tags": [
+        "governance",
+        "llms"
+      ],
+      "score": 83,
+      "entities": [
+        "OpenAI",
+        "Sam Altman"
+      ],
+      "source": "TechCrunch",
+      "evidence": "Reported"
     }
   ],
   "urls": [
@@ -832,7 +900,11 @@
     "https://www.lemonde.fr/sciences/article/2026/12/22/a-grenoble-l-universite-developpe-un-outil-d-intelligence-artificielle-pour-aider-les-juges_6824486_1650684.html",
     "https://www.reuters.com/world/trump-says-well-see-when-asked-if-he-will-sign-ai-chips-export-control-bill-2026-12-22/",
     "https://www.ft.com/content/46bab41b-189d-4cfc-ad69-8959df37141f",
-    "https://www.lemonde.fr/economie/article/2026/12/22/ia-comment-l-europe-tente-d-exister-malgre-la-domination-americaine-et-chinoise_6824513_3234.html"
+    "https://www.lemonde.fr/economie/article/2026/12/22/ia-comment-l-europe-tente-d-exister-malgre-la-domination-americaine-et-chinoise_6824513_3234.html",
+    "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+    "https://www.lemonde.fr/pixels/article/2026/12/23/cyberattaques-en-serie-derriere-la-flambee-des-fuites-de-donnees-des-outils-d-attaque-par-ia-massivement-utilises_6824871_4408996.html",
+    "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+    "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"
   ],
   "last_success": null
 }

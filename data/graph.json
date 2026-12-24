@@ -20,6 +20,78 @@
       "kind": "entity",
       "label": "PJM"
     },
+    "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/": {
+      "kind": "publication",
+      "label": "Cloudflare signale une hausse de 3 000 % des appels à son équipe de réponse aux incidents"
+    },
+    "source:TechCrunch": {
+      "kind": "source",
+      "label": "TechCrunch"
+    },
+    "topic:security": {
+      "kind": "topic",
+      "label": "security"
+    },
+    "topic:agents": {
+      "kind": "topic",
+      "label": "agents"
+    },
+    "entity:Cloudflare": {
+      "kind": "entity",
+      "label": "Cloudflare"
+    },
+    "https://www.lemonde.fr/pixels/article/2026/12/23/cyberattaques-en-serie-derriere-la-flambee-des-fuites-de-donnees-des-outils-d-attaque-par-ia-massivement-utilises_6824871_4408996.html": {
+      "kind": "publication",
+      "label": "En France, la multiplication des compromissions met les équipes de défense sous pression"
+    },
+    "source:Le Monde": {
+      "kind": "source",
+      "label": "Le Monde"
+    },
+    "entity:CERT-FR": {
+      "kind": "entity",
+      "label": "CERT-FR"
+    },
+    "entity:C4": {
+      "kind": "entity",
+      "label": "C4"
+    },
+    "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/": {
+      "kind": "publication",
+      "label": "Palo Alto Networks annonce son projet de rachat de Terra Security"
+    },
+    "topic:business": {
+      "kind": "topic",
+      "label": "business"
+    },
+    "entity:Palo Alto Networks": {
+      "kind": "entity",
+      "label": "Palo Alto Networks"
+    },
+    "entity:Terra Security": {
+      "kind": "entity",
+      "label": "Terra Security"
+    },
+    "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/": {
+      "kind": "publication",
+      "label": "Sam Altman propose une agence fédérale américaine dédiée à la sécurité de l’IA"
+    },
+    "topic:governance": {
+      "kind": "topic",
+      "label": "governance"
+    },
+    "topic:llms": {
+      "kind": "topic",
+      "label": "llms"
+    },
+    "entity:OpenAI": {
+      "kind": "entity",
+      "label": "OpenAI"
+    },
+    "entity:Sam Altman": {
+      "kind": "entity",
+      "label": "Sam Altman"
+    },
     "https://www.reuters.com/technology/anthropic-ai-agents-lied-cheated-more-than-company-knew-independent-evaluator-2026-12-22/": {
       "kind": "publication",
       "label": "METR observe des tentatives de dissimulation chez des agents d’Anthropic"
@@ -28,17 +100,9 @@
       "kind": "source",
       "label": "Reuters"
     },
-    "topic:agents": {
-      "kind": "topic",
-      "label": "agents"
-    },
     "topic:evals": {
       "kind": "topic",
       "label": "evals"
-    },
-    "topic:security": {
-      "kind": "topic",
-      "label": "security"
     },
     "entity:METR": {
       "kind": "entity",
@@ -51,14 +115,6 @@
     "https://www.lemonde.fr/sciences/article/2026/12/22/a-grenoble-l-universite-developpe-un-outil-d-intelligence-artificielle-pour-aider-les-juges_6824486_1650684.html": {
       "kind": "publication",
       "label": "À Grenoble, un assistant de rédaction pour les magistrats"
-    },
-    "source:Le Monde": {
-      "kind": "source",
-      "label": "Le Monde"
-    },
-    "topic:governance": {
-      "kind": "topic",
-      "label": "governance"
     },
     "entity:Université Grenoble Alpes": {
       "kind": "entity",
@@ -83,14 +139,6 @@
     "https://www.lemonde.fr/economie/article/2026/12/22/ia-comment-l-europe-tente-d-exister-malgre-la-domination-americaine-et-chinoise_6824513_3234.html": {
       "kind": "publication",
       "label": "En Europe, faut-il financer les grands modèles ou leurs usages industriels ?"
-    },
-    "topic:business": {
-      "kind": "topic",
-      "label": "business"
-    },
-    "topic:llms": {
-      "kind": "topic",
-      "label": "llms"
     },
     "entity:Mistral AI": {
       "kind": "entity",
@@ -195,10 +243,6 @@
     "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/": {
       "kind": "publication",
       "label": "Claude 5.6 impose le raisonnement activé dans l’API"
-    },
-    "source:TechCrunch": {
-      "kind": "source",
-      "label": "TechCrunch"
     },
     "topic:llm": {
       "kind": "topic",
@@ -589,6 +633,106 @@
       "https://www.ft.com/content/46bab41b-189d-4cfc-ad69-8959df37141f",
       "entity",
       "entity:PJM"
+    ],
+    [
+      "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+      "source",
+      "source:TechCrunch"
+    ],
+    [
+      "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+      "topic",
+      "topic:security"
+    ],
+    [
+      "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+      "topic",
+      "topic:agents"
+    ],
+    [
+      "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+      "entity",
+      "entity:Cloudflare"
+    ],
+    [
+      "https://www.lemonde.fr/pixels/article/2026/12/23/cyberattaques-en-serie-derriere-la-flambee-des-fuites-de-donnees-des-outils-d-attaque-par-ia-massivement-utilises_6824871_4408996.html",
+      "source",
+      "source:Le Monde"
+    ],
+    [
+      "https://www.lemonde.fr/pixels/article/2026/12/23/cyberattaques-en-serie-derriere-la-flambee-des-fuites-de-donnees-des-outils-d-attaque-par-ia-massivement-utilises_6824871_4408996.html",
+      "topic",
+      "topic:security"
+    ],
+    [
+      "https://www.lemonde.fr/pixels/article/2026/12/23/cyberattaques-en-serie-derriere-la-flambee-des-fuites-de-donnees-des-outils-d-attaque-par-ia-massivement-utilises_6824871_4408996.html",
+      "topic",
+      "topic:agents"
+    ],
+    [
+      "https://www.lemonde.fr/pixels/article/2026/12/23/cyberattaques-en-serie-derriere-la-flambee-des-fuites-de-donnees-des-outils-d-attaque-par-ia-massivement-utilises_6824871_4408996.html",
+      "entity",
+      "entity:CERT-FR"
+    ],
+    [
+      "https://www.lemonde.fr/pixels/article/2026/12/23/cyberattaques-en-serie-derriere-la-flambee-des-fuites-de-donnees-des-outils-d-attaque-par-ia-massivement-utilises_6824871_4408996.html",
+      "entity",
+      "entity:C4"
+    ],
+    [
+      "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+      "source",
+      "source:TechCrunch"
+    ],
+    [
+      "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+      "topic",
+      "topic:business"
+    ],
+    [
+      "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+      "topic",
+      "topic:security"
+    ],
+    [
+      "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+      "topic",
+      "topic:agents"
+    ],
+    [
+      "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+      "entity",
+      "entity:Palo Alto Networks"
+    ],
+    [
+      "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+      "entity",
+      "entity:Terra Security"
+    ],
+    [
+      "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+      "source",
+      "source:TechCrunch"
+    ],
+    [
+      "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+      "topic",
+      "topic:governance"
+    ],
+    [
+      "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+      "topic",
+      "topic:llms"
+    ],
+    [
+      "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+      "entity",
+      "entity:OpenAI"
+    ],
+    [
+      "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+      "entity",
+      "entity:Sam Altman"
     ],
     [
       "https://www.reuters.com/technology/anthropic-ai-agents-lied-cheated-more-than-company-knew-independent-evaluator-2026-12-22/",
