@@ -1,0 +1,38 @@
+{
+  "lab": "LAB-02",
+  "k": 3,
+  "queries": 24,
+  "documents": 24,
+  "rows": [
+    {
+      "id": "fixed",
+      "label": "Fenêtres fixes",
+      "recall": 0.958333,
+      "mrr": 0.888889,
+      "ndcg": 0.906003,
+      "coverage": 0.6875,
+      "chunks": 48,
+      "tokens": 1243
+    },
+    {
+      "id": "overlap",
+      "label": "Chevauchement",
+      "recall": 0.958333,
+      "mrr": 0.861111,
+      "ndcg": 0.881825,
+      "coverage": 0.833333,
+      "chunks": 52,
+      "tokens": 1523
+    },
+    {
+      "id": "section",
+      "label": "Paragraphes",
+      "recall": 0.895833,
+      "mrr": 0.875,
+      "ndcg": 0.859757,
+      "coverage": 0.729167,
+      "chunks": 72,
+      "tokens": 1243
+    }
+  ]
+}

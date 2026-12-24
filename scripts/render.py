@@ -7,6 +7,8 @@ from pathlib import Path
 
 from scripts.comparisons import comparisons
 from scripts.evidence import build
+from scripts.lab_charts import lab_panels
+from scripts.models import Article, Story
 from scripts.priority import selection
 from scripts.trends import TOPICS, trends
 
@@ -23,7 +25,6 @@ PREUVES = {
     "Case study": "Étude de cas", "Reported": "Presse", "Opinion": "Opinion",
     "Peer reviewed": "Évaluation par les pairs", "Replicated": "Réplication indépendante",
 }
-from scripts.models import Article, Story
 
 
 def md(value: str) -> str:
@@ -165,6 +166,7 @@ def dashboard(root: Path, history: list[dict], now: datetime) -> dict[Path, str]
             minutes = max(1, (len(doc.read_text().split()) + 199) // 200)
             links.append(f"[{label}]({doc.relative_to(root).as_posix()}) · ~{minutes} min")
     panels, assets = comparisons(root)
+    labs, charts = lab_panels(root)
     evidence = Counter(PREUVES[i["evidence"]] for i in recent)
     agi = sorted((i for i in recent if "agi" in i["tags"]), key=lambda i: i["date"], reverse=True)
     coverage = [
@@ -184,7 +186,7 @@ def dashboard(root: Path, history: list[dict], now: datetime) -> dict[Path, str]
     ]
     body = "\n".join([
         "## Bulletins", "", *brief, "",
-        " &nbsp; / &nbsp; ".join(links), "", *panels,
+        " &nbsp; / &nbsp; ".join(links), "", *panels, *labs,
         "## Top 10", "",
         "Priorité de lecture sur 30 jours · Deux articles maximum par groupe de sources. "
         "[Détail des notes](docs/ranking.md) · [Méthode](docs/methodology.md)", "",
@@ -203,7 +205,7 @@ def dashboard(root: Path, history: list[dict], now: datetime) -> dict[Path, str]
                    lambda _: "<!-- GENERATED:START -->\n\n" + body + "\n<!-- GENERATED:END -->",
                    readme, flags=re.S)
     return {
-        **assets,
+        **assets, **charts,
         root / "docs/statistiques.md": "\n".join(coverage),
         **build(root, history),
         **trends(root, history, now.date()),
