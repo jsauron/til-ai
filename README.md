@@ -344,3 +344,5 @@ Les durées de lecture sont estimées à 200 mots par minute.
 </details>
 
 Le code est sous licence MIT. Les textes originaux rédigés par des personnes sont sous licence CC BY 4.0 lorsque les droits le permettent. Les publications tierces restent soumises à leurs propres licences.
+
+<p align="center">Made with 🤍 by Jeanne Sauron</p>
