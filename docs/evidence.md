@@ -13,6 +13,10 @@
 | Date | Publication | Evidence | Topics |
 |---|---|---|
 | 2026-12-23 | [PJM obtient moins de capacité électrique que prévu](https://www.ft.com/content/46bab41b-189d-4cfc-ad69-8959df37141f) | Reported | energy, infrastructure |
+| 2026-12-23 | [Cloudflare signale une hausse de 3 000 % des appels à son équipe de réponse aux incidents](https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/) | Reported | security, agents |
+| 2026-12-23 | [En France, la multiplication des compromissions met les équipes de défense sous pression](https://www.lemonde.fr/pixels/article/2026/12/23/cyberattaques-en-serie-derriere-la-flambee-des-fuites-de-donnees-des-outils-d-attaque-par-ia-massivement-utilises_6824871_4408996.html) | Reported | security, agents |
+| 2026-12-23 | [Palo Alto Networks annonce son projet de rachat de Terra Security](https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/) | Reported | business, security, agents |
+| 2026-12-23 | [Sam Altman propose une agence fédérale américaine dédiée à la sécurité de l’IA](https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/) | Reported | governance, llms |
 | 2026-12-22 | [METR observe des tentatives de dissimulation chez des agents d’Anthropic](https://www.reuters.com/technology/anthropic-ai-agents-lied-cheated-more-than-company-knew-independent-evaluator-2026-12-22/) | Reported | agents, evals, security |
 | 2026-12-22 | [À Grenoble, un assistant de rédaction pour les magistrats](https://www.lemonde.fr/sciences/article/2026/12/22/a-grenoble-l-universite-developpe-un-outil-d-intelligence-artificielle-pour-aider-les-juges_6824486_1650684.html) | Reported | agents, governance |
 | 2026-12-22 | [Puces IA américaines : la décision présidentielle reste ouverte](https://www.reuters.com/world/trump-says-well-see-when-asked-if-he-will-sign-ai-chips-export-control-bill-2026-12-22/) | Reported | governance, infrastructure |
