@@ -1,20 +1,21 @@
 """Import one approved daily Drive edition. Never commit the raw envelope."""
-from copy import deepcopy
 import json
 import os
 import re
 import subprocess
 import sys
+from copy import deepcopy
 from datetime import UTC, datetime, timedelta
 from pathlib import Path
 from urllib.parse import urlencode
 from urllib.request import Request, urlopen
 
-from scripts.benchmark_review import apply_updates, coverage
+from scripts.benchmark_review import apply_updates, coverage, validate_pair
 from scripts.evidence import TYPES
-from scripts.render import edition_summary, highlights
-from scripts.references import groups
 from scripts.publish import CURRENT, ROOT, archive, commit_daily, git, require, reviewed, validate
+from scripts.references import groups
+from scripts.render import edition_summary, highlights
+from scripts.story_sources import repair_shifted_digest
 
 
 def read_drive(path="", **params):
@@ -92,6 +93,7 @@ def daily_review(previous, registry, obj, day):
                 study["checked"] = key
     candidate = deepcopy(previous)
     apply_updates(candidate, updated, obj, day, verified)
+    validate_pair(updated)
     return reviewed(previous, candidate, day, verified), updated
 
 
@@ -117,6 +119,10 @@ def prepare(day, obj):
     log["cutoff"] = obj["cutoff"]
     require(isinstance(log["queries"], dict) and isinstance(log["candidates"], list), "Invalid log")
     digest, brief = obj["digest_md"], obj["brief_md"]
+    repaired = repair_shifted_digest(digest, rows)
+    if repaired != digest:
+        print("::warning::Décalage des champs corrigé avant import, sans ajouter de lien.")
+        digest = repaired
     validate(old, state, log, day, digest, brief)
     previous = load(CURRENT)
     registry = load("data/benchmarks.json")

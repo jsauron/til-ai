@@ -65,6 +65,37 @@
   "agents": [
     {
       "title": "Agents IA",
+      "protocol": "AutomationBench 1.5 · Tâches métier réussies (%)",
+      "lab": "Anthropic",
+      "date": "2026-12-21",
+      "checked": "2026-12-24",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "rows": [
+        [
+          "Claude Opus 5.6",
+          63
+        ],
+        [
+          "Claude Sonnet 5.6",
+          50
+        ],
+        [
+          "GPT-6.3 Astra",
+          45
+        ],
+        [
+          "Gemini 4 Neon",
+          71
+        ],
+        [
+          "Gemini Helium",
+          52
+        ]
+      ],
+      "note": "Tableau « Latest » de l’éditeur, aux niveaux d’effort publiés. Le test porte sur des processus métier, pas sur la seule assistance client."
+    },
+    {
+      "title": "Agents IA",
       "protocol": "Tau2-bench Retail · Assistance client en plusieurs échanges (%)",
       "lab": "OpenAI",
       "date": "2025-12-11",
@@ -83,6 +114,37 @@
     }
   ],
   "coding": [
+    {
+      "title": "Code",
+      "protocol": "Terminal-Bench 4.1 · Tâches réussies dans un terminal (%)",
+      "lab": "Anthropic",
+      "date": "2026-12-21",
+      "checked": "2026-12-24",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "rows": [
+        [
+          "Claude Opus 5.6",
+          73
+        ],
+        [
+          "Claude Sonnet 5.6",
+          67.9
+        ],
+        [
+          "GPT-6.3 Astra",
+          67.3
+        ],
+        [
+          "Gemini 4 Neon",
+          65.2
+        ],
+        [
+          "Gemini Helium",
+          60
+        ]
+      ],
+      "note": "Tableau « Latest » de l’éditeur, aux niveaux d’effort publiés. Le résultat dépend aussi des outils et de l’environnement de l’agent."
+    },
     {
       "title": "Code",
       "protocol": "SWE-bench Verified · Problèmes résolus (%)",
@@ -105,6 +167,25 @@
   "vision": [
     {
       "title": "Multimodal",
+      "protocol": "BenchCAD 2.1 · Raisonnement visuel avec outils (%)",
+      "lab": "Anthropic",
+      "date": "2026-12-21",
+      "checked": "2026-12-24",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "rows": [
+        [
+          "Claude Opus 5.6",
+          91.4
+        ],
+        [
+          "Claude Sonnet 5.6",
+          82
+        ]
+      ],
+      "note": "Tableau « Latest » de l’éditeur, aux niveaux d’effort publiés. Seuls deux scores sont publiés dans cette sélection. Une valeur absente ne vaut jamais zéro."
+    },
+    {
+      "title": "Multimodal",
       "protocol": "CharXiv · Raisonnement sur figures sans outils (%)",
       "lab": "OpenAI",
       "date": "2025-12-11",
@@ -123,6 +204,57 @@
     }
   ],
   "embeddings": [
+    {
+      "title": "Embeddings",
+      "protocol": "MTEB Multilingual v2 · Texte, moyenne sur 131 tâches",
+      "lab": "Jina AI",
+      "date": "2026-12-19",
+      "checked": "2026-12-24",
+      "url": "https://jina.ai/news/jina-embeddings-v5-1-omni-stronger-image-audio-and-video-embeddings-at-the-same-size/",
+      "rows": [
+        [
+          "Jina v5.1 omni small",
+          67.1
+        ],
+        [
+          "Jina v5.1 omni nano",
+          65.5
+        ],
+        [
+          "Jina v5 omni small",
+          67
+        ],
+        [
+          "Jina v5 omni nano",
+          65.5
+        ],
+        [
+          "EmbeddingGemma 2",
+          60.5
+        ],
+        [
+          "BidirLM-Omni-2.5B-Embedding",
+          63.5
+        ],
+        [
+          "LCO-Embedding-Omni-3B",
+          57.4
+        ],
+        [
+          "Ovis-Omni-Embedding-3B",
+          60.2
+        ],
+        [
+          "LCO-Embedding-Omni-7B",
+          59.5
+        ],
+        [
+          "e5-omni-7B",
+          58.1
+        ]
+      ],
+      "note": "Colonne texte du premier tableau de Jina AI. Les résultats audio, image et vidéo restent séparés."
+    },
     {
       "title": "Embeddings",
       "protocol": "MTEB · Score moyen sur les tâches en anglais",
@@ -149,6 +281,60 @@
   "speed": [
     {
       "title": "Vitesse",
+      "protocol": "Artificial Analysis · Durée par tâche (min) · Plus court = mieux",
+      "lab": "Artificial Analysis",
+      "date": "2026-12-24",
+      "checked": "2026-12-24",
+      "url": "https://artificialanalysis.ai/leaderboards/models",
+      "rows": [
+        [
+          "Claude Opus 5.6 Max",
+          26.4
+        ],
+        [
+          "Claude Fable 5.2 Max",
+          51.3
+        ],
+        [
+          "GPT-6.3 Astra Max",
+          17.6
+        ],
+        [
+          "Gemini 4 Neon Xhigh",
+          20.2
+        ],
+        [
+          "Claude Sonnet 5.6 Max",
+          21.9
+        ],
+        [
+          "Gemini 4 Carbon High",
+          27
+        ],
+        [
+          "Gemini Helium Xhigh",
+          11.6
+        ],
+        [
+          "GPT-6.2 Sol Max",
+          11.7
+        ],
+        [
+          "Gemini 4 Hydrogen Xhigh",
+          13.7
+        ],
+        [
+          "GPT-6.1 Terra Max",
+          17.3
+        ]
+      ],
+      "note": "Même sélection pour LLM et Vitesse, les dix premiers modèles du tableau « Current » par indice le jour du relevé. Configuration « Default Fallback » pour Claude. Le classement porte sur la durée de la tâche entière, pas sur le débit de génération. Une barre plus courte correspond à un temps plus faible.",
+      "live": true,
+      "unit": " min",
+      "lower_is_better": true
+    },
+    {
+      "title": "Vitesse",
       "protocol": "API · Vitesse relative annoncée (GPT-4 Turbo = 1×)",
       "lab": "OpenAI",
       "date": "2024-05-13",
@@ -164,6 +350,105 @@
           1
         ]
       ]
+    }
+  ],
+  "lora": [
+    {
+      "title": "LoRA et entraînement complet",
+      "protocol": "Aegis 2.0 · Exactitude équilibrée (%) · 29 095 exemples",
+      "lab": "Alderete et al.",
+      "date": "2026-10-24",
+      "checked": "2026-12-24",
+      "url": "https://arxiv.org/pdf/2610.33813",
+      "rows": [
+        [
+          "Décodeur tête · LoRA",
+          78
+        ],
+        [
+          "Décodeur tête · complet",
+          80.8
+        ],
+        [
+          "Verdict · LoRA",
+          78.7
+        ],
+        [
+          "Verdict · complet",
+          81.3
+        ],
+        [
+          "Verdict motivé · LoRA",
+          82.7
+        ],
+        [
+          "Verdict motivé · complet",
+          82.6
+        ],
+        [
+          "Encodeur tête · LoRA",
+          82.6
+        ],
+        [
+          "Encodeur tête · complet",
+          84.6
+        ]
+      ],
+      "note": "Prépublication, tableau 2, lignes 1 à 8. Comparer les deux entraînements à format identique. Les moyennes portent sur 9 ou 15 initialisations. Un écart de 0,1 point ne suffit pas à départager les méthodes."
+    }
+  ],
+  "llm": [
+    {
+      "title": "LLM",
+      "protocol": "Artificial Analysis Intelligence Index · Points",
+      "lab": "Artificial Analysis",
+      "date": "2026-12-24",
+      "checked": "2026-12-24",
+      "url": "https://artificialanalysis.ai/leaderboards/models",
+      "rows": [
+        [
+          "Claude Opus 5.6 Max",
+          65
+        ],
+        [
+          "Claude Fable 5.2 Max",
+          62
+        ],
+        [
+          "GPT-6.3 Astra Max",
+          61
+        ],
+        [
+          "Gemini 4 Neon Xhigh",
+          59
+        ],
+        [
+          "Claude Sonnet 5.6 Max",
+          59
+        ],
+        [
+          "Gemini 4 Carbon High",
+          55
+        ],
+        [
+          "Gemini Helium Xhigh",
+          55
+        ],
+        [
+          "GPT-6.2 Sol Max",
+          54
+        ],
+        [
+          "Gemini 4 Hydrogen Xhigh",
+          51
+        ],
+        [
+          "GPT-6.1 Terra Max",
+          47
+        ]
+      ],
+      "note": "Même sélection pour LLM et Vitesse, les dix premiers modèles du tableau « Current » par indice le jour du relevé. Configuration « Default Fallback » pour Claude. Le score agrège plusieurs tâches.",
+      "live": true
     }
   ]
 }

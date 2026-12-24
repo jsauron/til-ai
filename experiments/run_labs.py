@@ -5,9 +5,11 @@ import json
 import math
 import re
 from collections import Counter
+from datetime import date
 from itertools import pairwise
 from pathlib import Path
 from statistics import mean
+from urllib.parse import urlsplit
 
 ROOT = Path(__file__).resolve().parent
 K = 3
@@ -223,8 +225,49 @@ def lab02(corpus, cases):
     return rows
 
 
-def load_cases():
-    corpus = json.loads((ROOT / "corpus.json").read_text(encoding="utf-8"))
+def verify_source(item):
+    """Chaque passage et URL doivent coexister dans la section sélectionnée de l’archive."""
+    day = date.fromisoformat(item["edition"])
+    bulletin = ROOT.parent / "digests" / day.strftime("%Y/%m/%Y-%m-%d.md")
+    lines = bulletin.read_text(encoding="utf-8").splitlines()
+    title = item["title"]
+    headings = [i for i, line in enumerate(lines) if line.startswith("#") and title in line]
+    if not title or len(headings) != 1:
+        raise ValueError(f"Rubrique introuvable ou ambiguë dans {bulletin}: {title}")
+    start = headings[0]
+    depth = len(lines[start].split(" ", 1)[0])
+    end = next(
+        (i for i in range(start + 1, len(lines)) if re.match(r"^#{1,%d} " % depth, lines[i])),
+        len(lines),
+    )
+    section = lines[start:end]
+    if not item["urls"] or not item["paragraphs"]:
+        raise ValueError(f"Source vide pour {title}")
+    for url in item["urls"]:
+        link = urlsplit(url)
+        if (
+            link.scheme != "https"
+            or not link.hostname
+            or re.search(r"[\s<>]", url)
+            or not any(f"]({url})" in line for line in section)
+        ):
+            raise ValueError(f"URL hors rubrique ou invalide pour {title}")
+    for paragraph in item["paragraphs"]:
+        if not paragraph.strip() or not any(paragraph in line for line in section):
+            raise ValueError(f"Texte non conforme au bulletin pour {title}")
+
+
+def snapshot():
+    entries = json.loads((ROOT / "corpus.json").read_text(encoding="utf-8"))
+    for item in entries.values():
+        verify_source(item)
+    return entries
+
+
+def load_cases(entries=None):
+    if entries is None:
+        entries = snapshot()
+    corpus = {key: [entry["title"], *entry["paragraphs"]] for key, entry in entries.items()}
     annotations = json.loads((ROOT / "questions.json").read_text(encoding="utf-8"))
     cases = []
     for item in annotations:
@@ -232,20 +275,23 @@ def load_cases():
         if not evidence or not item["question"].strip():
             raise ValueError(item)
         for doc, span in evidence.items():
-            if not span or not contains(tokens(" ".join(corpus[doc])), span):
+            if not span or not any(item["evidence"][doc] in p for p in corpus[doc]):
                 raise ValueError(f"Preuve introuvable dans {doc}")
         cases.append((terms(tokens(item["question"])), evidence))
     return corpus, cases
 
 
 def reports():
-    corpus, cases = load_cases()
+    entries = snapshot()
+    corpus, cases = load_cases(entries)
     for lab, directory, experiment in [
         ("LAB-01", "001-hybrid-retrieval", lab01),
         ("LAB-02", "002-chunking-strategies", lab02),
     ]:
         report = {
             "lab": lab,
+            "snapshot": max(i["edition"] for i in entries.values()),
+            "evidence_count": sum(len(spans) for _, spans in cases),
             "k": K,
             "queries": len(cases),
             "documents": len(corpus),
