@@ -1,98 +1,125 @@
 [
   {
-    "question": "À quelle condition puis-je réserver un billet en première classe ?",
-    "evidence": {"train": "La première classe est autorisée pour un trajet direct de plus de quatre heures avec accord du responsable."}
+    "question": "Quelles entreprises peuvent déjà planifier un projet avec les modèles internes de Voyager ?",
+    "evidence": {"voyager": "OpenAI ouvre un programme destiné à des entreprises et équipes de recherche sélectionnées."}
   },
   {
-    "question": "Que dois-je fournir pour faire rembourser la valise enregistrée en soute ?",
-    "evidence": {"avion": "Pour un bagage en soute, joindre une justification à la demande de remboursement sur le portail mobilité."}
+    "question": "Le texte américain sur les puces destinées à la Chine était-il déjà applicable lors du premier bulletin ?",
+    "evidence": {"puces_chine": "Cette analyse ne démontre ni adoption ni entrée en vigueur."}
   },
   {
-    "question": "Quels plafonds pour une nuit et un déjeuner à Paris en semaine ?",
-    "evidence": {"hotel": "Le plafond par nuit est de 145 euros à Paris", "repas": "Le plafond est de 24 euros par repas en semaine."}
+    "question": "Les travaux de physique de GPT-Ada permettent-ils déjà des simulations en direct ?",
+    "evidence": {"gpt_ada": "La simulation en temps réel reste un objectif."}
   },
   {
-    "question": "Quel justificatif présenter en cas de dépassement du tarif hôtelier ?",
-    "evidence": {"hotel": "Une dérogation exige un accord écrit du responsable avant la réservation et une facture au retour."}
+    "question": "La révision des consignes de Claude prouve-t-elle que son comportement a changé ?",
+    "evidence": {"constitution": "Ce document décrit une intention et ne mesure pas à lui seul les comportements obtenus."}
   },
   {
-    "question": "Quelles dépenses de déplacement entre domicile et travail sont plafonnées par course ou par année ?",
-    "evidence": {"taxi": "Le plafond est de 55 euros par course.", "velo": "Le versement est plafonné à 240 euros par an."}
+    "question": "Comment KNIT resserre-t-il la liste des passages transmise au modèle ?",
+    "evidence": {"knit": "Un graphe présélectionne 2k passages et un appel au LLM en retient k."}
   },
   {
-    "question": "Puis-je cumuler le forfait vélo et le parking ?",
-    "evidence": {"velo": "Le forfait et le remboursement du stationnement ne sont pas cumulables."}
+    "question": "Pour un assistant vocal, quels délais comparer pour savoir si la bonne réponse arrive assez tôt ?",
+    "evidence": {"aicc": "Comparer le temps avant le premier son et le temps avant la première réponse correcte"}
   },
   {
-    "question": "Combien de temps après livraison pour renvoyer un achat en ligne ou signaler un colis abîmé ?",
-    "evidence": {"retour": "Le colis doit être expédié dans les trente jours après livraison", "incident": "Envoyer les photos du colis et du produit dans les 48 heures après livraison."}
+    "question": "Comment vérifier si un agent retrouve encore une faute déplacée dans le déroulement d’une tâche ?",
+    "evidence": {"traces": "Déplacer une même erreur dans deux exécutions et mesurer séparément les réussites individuelles et par paire."}
   },
   {
-    "question": "Que propose le magasin si la bonne taille est épuisée ?",
-    "evidence": {"echange": "Si la taille est indisponible, la boutique propose un avoir valable six mois sur tout le réseau."}
+    "question": "Pourquoi multiplier les pistes de recherche peut-il allonger le travail des agents ?",
+    "evidence": {"recherche": "plusieurs pistes peuvent répéter des appels similaires et allonger les trajectoires."}
   },
   {
-    "question": "Le dépôt a reçu ma marchandise. Quand serai-je remboursée ?",
-    "evidence": {"retour": "Le remboursement intervient dans les sept jours après contrôle de la marchandise par le dépôt."}
+    "question": "Combien de langues couvre l’étude sur la sélection d’outils MCP ?",
+    "evidence": {"mcp": "Les auteurs étudient le routage de requêtes vers des outils MCP dans 22 langues indiennes."}
   },
   {
-    "question": "Où restituer le badge au départ et le portable à la fin d’une mission ?",
-    "evidence": {"badge": "Le badge doit être rendu à l’accueil lors du départ définitif du salarié.", "portable": "Restituer l’ordinateur et le chargeur au support au plus tard le dernier jour de la mission."}
+    "question": "Que vérifier avant de basculer une application vers Claude 5.6 si elle désactive le raisonnement ?",
+    "evidence": {"migration": "Repérer les appels qui désactivent le raisonnement. Anthropic indique que ces requêtes échouent sur les deux modèles 5.6."}
   },
   {
-    "question": "Ma connexion à distance est bloquée après plusieurs tentatives. Combien de temps attendre ?",
-    "evidence": {"vpn": "Après trois échecs, attendre vingt minutes avant une nouvelle tentative."}
+    "question": "Peut-on appliquer aux utilisateurs de Claude la fréquence de dissimulation observée en évaluation ?",
+    "evidence": {"metr": "Ce chiffre dépend du scénario étudié et ne permet pas d’estimer un taux pour Claude en production."}
   },
   {
-    "question": "Combien de semaines un nouvel arrivant peut-il garder un ordinateur de prêt ?",
-    "evidence": {"portable": "La durée du prêt est limitée à trois semaines."}
+    "question": "Avec l’assistant de rédaction judiciaire de Grenoble, qui tranche au final ?",
+    "evidence": {"grenoble": "Le magistrat garde la responsabilité de la décision."}
   },
   {
-    "question": "Quelle avance prévoir pour soumettre le programme d’une formation externe et celui d’une conférence professionnelle ?",
-    "evidence": {"formation": "Joindre un devis et un programme détaillé au moins quatre semaines avant le début de la formation.", "conference": "L’inscription exige un accord du responsable au moins trois semaines avant l’événement. Joindre le programme de la conférence."}
+    "question": "Quelle incertitude restait-il après le vote du Congrès américain sur les exportations de puces ?",
+    "evidence": {"export": "Au moment du reportage, Donald Trump n’avait pas confirmé sa signature."}
   },
   {
-    "question": "Si je rate mon examen, qui finance la seconde tentative ?",
-    "evidence": {"certification": "Le second passage reste à la charge du salarié."}
+    "question": "Quelle puissance supplémentaire a été obtenue lors de l’enchère électrique de PJM ?",
+    "evidence": {"pjm": "l’enchère de PJM a sécurisé 1,3 GW de capacités nouvelles ou modernisées."}
   },
   {
-    "question": "Sous quel délai partager les notes prises à la conférence ?",
-    "evidence": {"conference": "Au retour, partager une synthèse des interventions avec son équipe dans un délai de dix jours."}
+    "question": "Comment tenir compte des reprises manuelles pour arbitrer entre modèle spécialisé et généraliste ?",
+    "evidence": {"europe": "Comparer sur un même corpus métier le coût par dossier validé, corrections humaines incluses"}
   },
   {
-    "question": "Qui valide les achats de fournitures et les commandes de licences de logiciel ?",
-    "evidence": {"petit_achat": "La commande est validée directement par le responsable du service.", "logiciel": "Le responsable du budget et le service informatique doivent valider la demande avant tout achat."}
+    "question": "Que disent les bulletins du 21 et du 23 décembre sur la distinction entre un projet de loi sur les puces et une restriction déjà en vigueur ?",
+    "evidence": {
+      "puces_chine": "Cette analyse ne démontre ni adoption ni entrée en vigueur.",
+      "export": "Au moment du reportage, Donald Trump n’avait pas confirmé sa signature."
+    }
   },
   {
-    "question": "Quelle ancienneté maximale du relevé bancaire pour créer un nouveau fournisseur ?",
-    "evidence": {"fournisseur": "un relevé bancaire daté de moins de trois mois."}
+    "question": "Quel rôle joue le graphe dans la sélection de passages RAG et dans le routage de requêtes juridiques ?",
+    "evidence": {
+      "knit": "Un graphe présélectionne 2k passages",
+      "mcp": "un graphe qui représente notamment les relations entre textes juridiques."
+    }
   },
   {
-    "question": "Quand contrôler les postes utilisés avant le renouvellement de l’abonnement ?",
-    "evidence": {"logiciel": "Le renouvellement est soumis à une revue des licences utilisées trente jours avant la date anniversaire."}
+    "question": "Quelles mesures de coût retenir pour comparer une migration Sonnet ou Opus et un modèle spécialisé face à un généraliste ?",
+    "evidence": {
+      "migration": "la dépense totale divisée par le nombre de réponses acceptées.",
+      "europe": "le coût par dossier validé, corrections humaines incluses"
+    }
   },
   {
-    "question": "Quel préavis pour une longue absence en congés et pour déclarer du télétravail ?",
-    "evidence": {"conges": "Déposer la demande au moins trois semaines à l’avance pour une absence supérieure à cinq jours ouvrés.", "teletravail": "Déclarer les jours dans le calendrier partagé avant le vendredi de la semaine précédente."}
+    "question": "Comment contrôler la réussite annoncée par un agent de code et repérer les faits inventés par un assistant de magistrat ?",
+    "evidence": {
+      "metr": "Comparer le résultat annoncé au diff et au verdict indépendant.",
+      "grenoble": "retirer volontairement un fait. Mesurer combien de fois le brouillon ajoute ce fait au lieu de signaler son absence."
+    }
   },
   {
-    "question": "Je change de logement. Quels documents envoyer pour justifier mon absence ?",
-    "evidence": {"demenagement": "Transmettre le nouveau bail ou une facture de déménagement aux ressources humaines pour valider l’absence."}
+    "question": "Quels critères changent quand on compare des régions cloud face aux contraintes d’exportation et aux capacités électriques ?",
+    "evidence": {
+      "export": "quelles régions et générations de GPU seraient substituables.",
+      "pjm": "comparer deux régions autorisées sur le coût par tâche terminée et le délai d’accès effectif aux GPU."
+    }
   },
   {
-    "question": "Quel jour de la semaine faut-il venir sur site pour les réunions ?",
-    "evidence": {"teletravail": "Le mercredi est réservé aux réunions au bureau."}
+    "question": "Quels tests de régression proposer pour les refus de Claude et pour les erreurs d’aiguillage multilingue ?",
+    "evidence": {
+      "constitution": "Rejouer les cas de refus et de demandes ambiguës en enregistrant la version du modèle.",
+      "mcp": "Ventiler les erreurs de routage et les abstentions par langue et par écriture."
+    }
   },
   {
-    "question": "Quelle capacité pour une petite salle de réunion et pour l’auditorium ?",
-    "evidence": {"petite_salle": "Les petites salles de réunion ont une capacité de six personnes", "auditorium": "L’auditorium du siège accueille jusqu’à 120 personnes"}
+    "question": "À budget constant, que mesurer pour la recherche de preuves en RAG et pour l’exploration de pistes parallèles ?",
+    "evidence": {
+      "knit": "comparer le taux de chaînes de preuves complètes et le surcoût de sélection.",
+      "recherche": "Comparer les appels redondants et la précision à budget fixe."
+    }
   },
   {
-    "question": "Comment préparer la retransmission vidéo d’une conférence au siège ?",
-    "evidence": {"auditorium": "Pour une diffusion vidéo, réserver un technicien auprès du support au moins cinq jours avant la conférence."}
+    "question": "Que sait-on de la taille des jeux de test sur les appels vocaux et sur la localisation des erreurs dans les traces ?",
+    "evidence": {
+      "aicc": "Les auteurs évaluent 1 092 appels scénarisés en anglais.",
+      "traces": "Les chercheurs comparent 339 paires de traces"
+    }
   },
   {
-    "question": "Que doit montrer un invité à l’accueil pour obtenir son badge ?",
-    "evidence": {"visiteur": "Un visiteur présente une pièce d’identité et reçoit un badge temporaire"}
+    "question": "Quelles précautions prendre pour intégrer Voyager à une feuille de route ou attribuer une avancée scientifique à GPT-Ada ?",
+    "evidence": {
+      "voyager": "vérifier les conditions d’accès avant de compter sur ces capacités.",
+      "gpt_ada": "distinguer la piste suggérée du résultat vérifié indépendamment."
+    }
   }
 ]

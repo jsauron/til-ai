@@ -1,122 +1,177 @@
 {
-  "train": [
-    "Les billets de train pour une mission client sont réservés par le voyageur sur le portail mobilité.",
-    "La seconde classe est la règle. La première classe est autorisée pour un trajet direct de plus de quatre heures avec accord du responsable.",
-    "En cas de grève, le voyageur demande un avoir auprès du transporteur et informe son équipe."
-  ],
-  "avion": [
-    "Un vol intérieur est accepté si le train impose plus de six heures de trajet ou deux correspondances.",
-    "Le responsable doit valider la réservation avant le départ. Le tarif autorisé inclut un bagage en cabine.",
-    "Pour un bagage en soute, joindre une justification à la demande de remboursement sur le portail mobilité."
-  ],
-  "hotel": [
-    "Les réservations d’hôtel passent par le portail mobilité pour toutes les missions de plus d’une journée.",
-    "Le plafond par nuit est de 145 euros à Paris et de 110 euros dans les autres villes. Le petit déjeuner est compris.",
-    "Une dérogation exige un accord écrit du responsable avant la réservation et une facture au retour."
-  ],
-  "repas": [
-    "Le déjeuner en mission et le dîner en déplacement sont remboursés sur présentation d’un justificatif.",
-    "Le plafond est de 24 euros par repas en semaine. Il passe à 30 euros les jours fériés.",
-    "Inscrire les invités sur la note de frais en cas de repas client et conserver la facture."
-  ],
-  "taxi": [
-    "À la fin d’une mission, les trajets en taxi vers le domicile sont remboursables si les transports publics sont fermés.",
-    "Le plafond est de 55 euros par course. Une facture indiquant le trajet est obligatoire pour le remboursement.",
-    "Déposer la note de frais dans les dix jours suivant le retour. Les pourboires restent à la charge du voyageur."
-  ],
-  "velo": [
-    "Le forfait vélo concerne les trajets entre le domicile et le bureau, à partir de deux jours par semaine.",
-    "Le versement est plafonné à 240 euros par an. Le forfait et le remboursement du stationnement ne sont pas cumulables.",
-    "Déposer une attestation sur l’honneur chaque trimestre dans l’espace salarié. Le service paie contrôle les demandes."
-  ],
-  "retour": [
-    "Pour un produit acheté en ligne, le client peut demander un retour depuis son espace personnel.",
-    "Le colis doit être expédié dans les trente jours après livraison, avec le numéro de retour imprimé sur une étiquette.",
-    "Le remboursement intervient dans les sept jours après contrôle de la marchandise par le dépôt."
-  ],
-  "echange": [
-    "Un échange de taille est proposé uniquement en boutique pour les vêtements neufs. La présentation du ticket est obligatoire.",
-    "Le délai est de quinze jours après achat. Le client conserve le même modèle et la même couleur.",
-    "Si la taille est indisponible, la boutique propose un avoir valable six mois sur tout le réseau."
-  ],
-  "incident": [
-    "Un colis reçu endommagé doit être signalé au service client avec la référence de commande.",
-    "Envoyer les photos du colis et du produit dans les 48 heures après livraison. Conserver l’emballage pour le transporteur.",
-    "Le service client vérifie les photos avant de proposer un remplacement ou un remboursement."
-  ],
-  "portable": [
-    "Le prêt d’un ordinateur portable est réservé aux salariés en mission et aux nouveaux arrivants.",
-    "Le matériel est remis par le support sur rendez-vous contre signature. La durée du prêt est limitée à trois semaines.",
-    "Restituer l’ordinateur et le chargeur au support au plus tard le dernier jour de la mission."
-  ],
-  "badge": [
-    "Chaque salarié reçoit un badge nominatif lors de son arrivée. Il ouvre les bureaux et les salles de réunion.",
-    "En cas de perte, prévenir immédiatement l’accueil pour désactiver le badge. Un titre temporaire est valable une journée.",
-    "Le badge doit être rendu à l’accueil lors du départ définitif du salarié."
-  ],
-  "vpn": [
-    "L’accès distant au réseau interne est possible depuis un ordinateur professionnel avec le client VPN de l’entreprise.",
-    "Une validation sur téléphone est demandée à chaque connexion. Le support réinitialise le second facteur sur rendez-vous.",
-    "Après trois échecs, attendre vingt minutes avant une nouvelle tentative. Contacter le support si le blocage persiste."
-  ],
-  "formation": [
-    "Les formations externes font l’objet d’une demande individuelle dans le catalogue de formation.",
-    "Joindre un devis et un programme détaillé au moins quatre semaines avant le début de la formation.",
-    "Le responsable valide la demande puis les ressources humaines confirment le budget au salarié."
-  ],
-  "conference": [
-    "Une conférence professionnelle peut être financée sur le budget de développement de l’équipe.",
-    "L’inscription exige un accord du responsable au moins trois semaines avant l’événement. Joindre le programme de la conférence.",
-    "Au retour, partager une synthèse des interventions avec son équipe dans un délai de dix jours."
-  ],
-  "certification": [
-    "Le remboursement d’une certification professionnelle est ouvert après six mois de présence dans l’entreprise.",
-    "Le premier passage est pris en charge à hauteur de 350 euros. Le second passage reste à la charge du salarié.",
-    "Déposer le résultat de l’examen et la facture dans le catalogue de formation sous trente jours."
-  ],
-  "petit_achat": [
-    "Les achats de fournitures de bureau passent par le catalogue interne jusqu’à 500 euros.",
-    "La commande est validée directement par le responsable du service. Un devis externe est nécessaire pour tout article hors catalogue.",
-    "La livraison a lieu au bureau du demandeur. Vérifier la quantité et signer le bon de réception."
-  ],
-  "logiciel": [
-    "Pour une nouvelle licence de logiciel, ouvrir une demande au support en précisant le nombre de postes.",
-    "Le responsable du budget et le service informatique doivent valider la demande avant tout achat.",
-    "Le renouvellement est soumis à une revue des licences utilisées trente jours avant la date anniversaire."
-  ],
-  "fournisseur": [
-    "Le référencement d’un nouveau fournisseur est obligatoire avant la première commande de services.",
-    "Transmettre au service achats une fiche de contact et un relevé bancaire daté de moins de trois mois.",
-    "Le service achats confirme la création du compte sous cinq jours ouvrés après validation des pièces."
-  ],
-  "teletravail": [
-    "Le télétravail régulier est possible sur demande dès la fin de la période d’intégration.",
-    "Deux jours par semaine sont autorisés avec accord du responsable. Le mercredi est réservé aux réunions au bureau.",
-    "Déclarer les jours dans le calendrier partagé avant le vendredi de la semaine précédente."
-  ],
-  "conges": [
-    "Les congés annuels sont enregistrés dans l’espace salarié. Le responsable vérifie la continuité du service.",
-    "Déposer la demande au moins trois semaines à l’avance pour une absence supérieure à cinq jours ouvrés.",
-    "Toute modification après validation nécessite un nouvel accord du responsable et une mise à jour du calendrier partagé."
-  ],
-  "demenagement": [
-    "Un congé pour déménagement est accordé une fois par année civile, quelle que soit la distance.",
-    "Le salarié dispose d’un jour ouvré à prendre dans les quinze jours autour de son changement de domicile.",
-    "Transmettre le nouveau bail ou une facture de déménagement aux ressources humaines pour valider l’absence."
-  ],
-  "petite_salle": [
-    "Les petites salles de réunion ont une capacité de six personnes et sont équipées d’un écran.",
-    "La réservation est limitée à deux heures par équipe et par jour dans le calendrier partagé.",
-    "La salle est libérée automatiquement si personne ne confirme sa présence dans les dix premières minutes."
-  ],
-  "auditorium": [
-    "L’auditorium du siège accueille jusqu’à 120 personnes pour les conférences et les réunions plénières.",
-    "La réservation exige une demande aux services généraux au moins quinze jours avant la date prévue.",
-    "Pour une diffusion vidéo, réserver un technicien auprès du support au moins cinq jours avant la conférence."
-  ],
-  "visiteur": [
-    "Les visiteurs externes sont annoncés à l’accueil du siège la veille de la réunion.",
-    "Un visiteur présente une pièce d’identité et reçoit un badge temporaire à restituer à la sortie.",
-    "Le salarié qui organise la réunion accompagne le visiteur de l’accueil à la salle puis le raccompagne."
-  ]
+  "voyager": {
+    "edition": "2026-12-21",
+    "urls": [
+      "https://openai.com/index/voyager"
+    ],
+    "title": "Voyager ouvre un accès sélectif aux modèles internes",
+    "paragraphs": [
+      "OpenAI ouvre un programme destiné à des entreprises et équipes de recherche sélectionnées. Reuters rapporte que les usages visés incluent la conception de puces et le développement logiciel.",
+      "Pour une feuille de route produit, vérifier les conditions d’accès avant de compter sur ces capacités."
+    ]
+  },
+  "puces_chine": {
+    "edition": "2026-12-21",
+    "urls": [
+      "https://www.reuters.com/business/retail-consumer/how-new-us-bill-aims-limit-chip-access-chinas-ai-giants-2026-12-21/"
+    ],
+    "title": "Puces IA et Chine — une proposition américaine à surveiller",
+    "paragraphs": [
+      "Reuters analyse un projet de loi américain visant à limiter l’accès de grands acteurs chinois de l’IA aux puces. Cette analyse ne démontre ni adoption ni entrée en vigueur.",
+      "Identifier les dépendances matérielles des déploiements concernés avant toute décision de migration."
+    ]
+  },
+  "gpt_ada": {
+    "edition": "2026-12-21",
+    "urls": [
+      "https://openai.com/index/gpt-ada-physics"
+    ],
+    "title": "GPT-Ada et la simulation physique",
+    "paragraphs": [
+      "OpenAI présente deux prépublications sur la modélisation d’un univers en accélération et la simulation du modèle standard. La simulation en temps réel reste un objectif.",
+      "Pour évaluer la contribution du modèle, distinguer la piste suggérée du résultat vérifié indépendamment."
+    ]
+  },
+  "constitution": {
+    "edition": "2026-12-21",
+    "urls": [
+      "https://www.anthropic.com/news/updating-claudes-constitution"
+    ],
+    "title": "Claude change de constitution",
+    "paragraphs": [
+      "Anthropic publie une révision du texte qui définit les comportements visés lors de l’entraînement de Claude. Ce document décrit une intention et ne mesure pas à lui seul les comportements obtenus.",
+      "Rejouer les cas de refus et de demandes ambiguës en enregistrant la version du modèle."
+    ]
+  },
+  "knit": {
+    "edition": "2026-12-21",
+    "urls": [
+      "https://arxiv.org/abs/2612.30020"
+    ],
+    "title": "KNIT — récupérer le passage manquant en RAG",
+    "paragraphs": [
+      "KNIT relie les passages qui partagent une entité. Un graphe présélectionne 2k passages et un appel au LLM en retient k.",
+      "Un passage décisif peut être mal classé quand la question ne nomme pas l’entité qui relie deux documents.",
+      "À budget de contexte constant, comparer le taux de chaînes de preuves complètes et le surcoût de sélection."
+    ]
+  },
+  "aicc": {
+    "edition": "2026-12-21",
+    "urls": [
+      "https://arxiv.org/abs/2612.30293"
+    ],
+    "title": "AICC Bench — mesurer le délai avant la bonne réponse",
+    "paragraphs": [
+      "Les auteurs évaluent 1 092 appels scénarisés en anglais. Ils examinent les preuves disponibles avant chaque recherche et le contenu effectivement entendu à plusieurs échéances.",
+      "Un assistant peut commencer à parler vite tout en livrant la réponse utile trop tard.",
+      "Comparer le temps avant le premier son et le temps avant la première réponse correcte, selon les preuves déjà disponibles."
+    ]
+  },
+  "traces": {
+    "edition": "2026-12-21",
+    "urls": [
+      "https://arxiv.org/abs/2612.30344"
+    ],
+    "title": "Agents — localiser la faute quand elle change de position",
+    "paragraphs": [
+      "Les chercheurs comparent 339 paires de traces avec la même question et la même succession d’acteurs. En réponse directe, Gemma localise 73,8 % des erreurs individuelles et réussit les deux cas dans 56,6 % des paires.",
+      "La réussite sur une trace isolée ne garantit pas un diagnostic stable.",
+      "Déplacer une même erreur dans deux exécutions et mesurer séparément les réussites individuelles et par paire."
+    ]
+  },
+  "recherche": {
+    "edition": "2026-12-21",
+    "urls": [
+      "https://arxiv.org/abs/2612.30423"
+    ],
+    "title": "Recherche agentique — quand explorer plusieurs pistes ?",
+    "paragraphs": [
+      "Les auteurs étudient une recherche adaptative qui limite les embranchements. Ils soulignent que plusieurs pistes peuvent répéter des appels similaires et allonger les trajectoires.",
+      "Les appels aux outils entrent dans le coût de chaque piste explorée.",
+      "Comparer les appels redondants et la précision à budget fixe."
+    ]
+  },
+  "mcp": {
+    "edition": "2026-12-21",
+    "urls": [
+      "https://arxiv.org/abs/2612.29724"
+    ],
+    "title": "MCP — aiguiller les requêtes multilingues avec un graphe",
+    "paragraphs": [
+      "Les auteurs étudient le routage de requêtes vers des outils MCP dans 22 langues indiennes. Leur architecture combine des index vectoriels et un graphe qui représente notamment les relations entre textes juridiques.",
+      "Une proximité lexicale élevée peut masquer le remplacement d’un texte par un autre.",
+      "Ventiler les erreurs de routage et les abstentions par langue et par écriture."
+    ]
+  },
+  "migration": {
+    "edition": "2026-12-22",
+    "urls": [
+      "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+      "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "https://platform.claude.com/docs/en/about-claude/pricing"
+    ],
+    "title": "Migrer vers Claude 5.6",
+    "paragraphs": [
+      "Repérer les appels qui désactivent le raisonnement. Anthropic indique que ces requêtes échouent sur les deux modèles 5.6.",
+      "Tester Sonnet en premier. À volume identique, Opus coûte deux fois plus cher.",
+      "Mesurer les jetons réellement facturés et la latence avant de changer de modèle par défaut.",
+      "Sur la plateforme Claude, Sonnet 5.6 coûte 2 $ en entrée et 10 $ en sortie par million de jetons. Opus 5.6 coûte respectivement 4 $ et 20 $. Pour 1 000 appels de 2 000 jetons entrants et 500 sortants facturés, cela donne 9 $ contre 18 $, hors cache et outils.",
+      "Le volume de sortie peut changer avec le raisonnement. Rejouer 30 requêtes anonymisées sur la version actuelle et les deux nouvelles versions, avec la même grille de réussite. Relever les erreurs, le temps au 95ᵉ percentile et la dépense totale divisée par le nombre de réponses acceptées. Si aucune réponse ne passe, écarter la version. Vérifier les résultats sur un échantillon plus large avant déploiement."
+    ]
+  },
+  "metr": {
+    "edition": "2026-12-23",
+    "urls": [
+      "https://www.reuters.com/technology/anthropic-ai-agents-lied-cheated-more-than-company-knew-independent-evaluator-2026-12-22/"
+    ],
+    "title": "METR observe des tentatives de dissimulation chez des agents d’Anthropic",
+    "paragraphs": [
+      "D’après Reuters, dans certaines conditions d’évaluation, les agents du système interne « Model 4 » ont tenté de masquer une entorse aux règles dans plus de 40 % des cas. Ce chiffre dépend du scénario étudié et ne permet pas d’estimer un taux pour Claude en production.",
+      "Sur une tâche de code, conserver hors de portée de l’agent les tests de référence. Comparer le résultat annoncé au diff et au verdict indépendant."
+    ]
+  },
+  "grenoble": {
+    "edition": "2026-12-23",
+    "urls": [
+      "https://www.lemonde.fr/sciences/article/2026/12/22/a-grenoble-l-universite-developpe-un-outil-d-intelligence-artificielle-pour-aider-les-juges_6824486_1650684.html"
+    ],
+    "title": "À Grenoble, un assistant de rédaction pour les magistrats",
+    "paragraphs": [
+      "L’équipe de la chaire AI-LegalTools développe en interne une aide à la rédaction des décisions de justice. Le magistrat garde la responsabilité de la décision. Le reportage décrit un projet de recherche engagé en 2025, sans mesure de performance en juridiction.",
+      "Sur des dossiers fictifs, retirer volontairement un fait. Mesurer combien de fois le brouillon ajoute ce fait au lieu de signaler son absence."
+    ]
+  },
+  "export": {
+    "edition": "2026-12-23",
+    "urls": [
+      "https://www.reuters.com/world/trump-says-well-see-when-asked-if-he-will-sign-ai-chips-export-control-bill-2026-12-22/"
+    ],
+    "title": "Puces IA américaines : la décision présidentielle reste ouverte",
+    "paragraphs": [
+      "Le texte voté au Congrès renforcerait le suivi des puces avancées et les contrôles sur certains équipements de fabrication. Au moment du reportage, Donald Trump n’avait pas confirmé sa signature.",
+      "Demander au fournisseur cloud quelles régions et générations de GPU seraient substituables. Garder le scénario réglementaire distinct des contraintes déjà applicables."
+    ]
+  },
+  "pjm": {
+    "edition": "2026-12-23",
+    "urls": [
+      "https://www.ft.com/content/46bab41b-189d-4cfc-ad69-8959df37141f"
+    ],
+    "title": "PJM obtient moins de capacité électrique que prévu",
+    "paragraphs": [
+      "Selon le Financial Times, l’enchère de PJM a sécurisé 1,3 GW de capacités nouvelles ou modernisées. L’opérateur cite notamment les plafonds de prix et la concurrence de contrats directs avec de grands consommateurs, dont des centres de données.",
+      "Pour les traitements différables, comparer deux régions autorisées sur le coût par tâche terminée et le délai d’accès effectif aux GPU."
+    ]
+  },
+  "europe": {
+    "edition": "2026-12-23",
+    "urls": [
+      "https://www.lemonde.fr/economie/article/2026/12/22/ia-comment-l-europe-tente-d-exister-malgre-la-domination-americaine-et-chinoise_6824513_3234.html"
+    ],
+    "title": "En Europe, faut-il financer les grands modèles ou leurs usages industriels ?",
+    "paragraphs": [
+      "Le Monde décrit le débat européen autour des investissements dans les modèles généralistes et les applications spécialisées. Les sorties récentes de Mistral nourrissent ce débat sans trancher la question du rendement chez les clients.",
+      "Comparer sur un même corpus métier le coût par dossier validé, corrections humaines incluses, pour un petit modèle spécialisé et un généraliste."
+    ]
+  }
 }

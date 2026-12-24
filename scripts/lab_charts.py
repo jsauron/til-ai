@@ -65,7 +65,7 @@ def lab_panels(root: Path) -> tuple[list[str], dict[Path, str]]:
         return json.loads((root / "experiments" / directory / "results/metrics.json").read_text())
 
     search, chunks = read(SEARCH), read(CHUNKS)
-    if any(search[key] != chunks[key] for key in ("documents", "queries", "k")):
+    if any(search[key] != chunks[key] for key in ("documents", "queries", "k", "snapshot", "evidence_count")):
         raise ValueError("Les deux laboratoires doivent partager le même protocole de test")
     methods = {row["id"]: row for row in search["rows"]}
     lexical, rerank = methods["bm25"], methods["rerank"]
@@ -79,9 +79,12 @@ def lab_panels(root: Path) -> tuple[list[str], dict[Path, str]]:
     k = search["k"]
     lines = [
         "## Applied AI Lab", "",
-        f"Deux expériences locales sur **{search['queries']} questions et "
-        f"{search['documents']} documents fictifs**. Chaque question a le même poids. "
-        "[Reproduire les mesures](experiments/README.md)", "",
+        f"Peut-on retrouver les sources qui répondent à une question sur l’actualité IA ? "
+        f"Les deux expériences utilisent **{search['documents']} notices des bulletins de veille**, "
+        f"{search['queries']} questions annotées et {search['evidence_count']} extraits justificatifs. "
+        f"Le corpus est figé au {search['snapshot']} pour pouvoir reproduire les comparaisons.", "",
+        "[Consulter les sources](experiments/corpus.json) · "
+        "[Questions et extraits](experiments/questions.json) · [Reproduire les mesures](experiments/README.md)", "",
         f"### [LAB-01 · La recherche hybride améliore-t-elle le classement ?](experiments/{SEARCH}/)", "",
         f"![Rappel à {k} de BM25 et de la fusion réordonnée · {recall} % et {other} %]"
         "(assets/lab-01.svg)", "",
@@ -94,7 +97,7 @@ def lab_panels(root: Path) -> tuple[list[str], dict[Path, str]]:
         "(assets/lab-02.svg)", "",
         f"Le chevauchement fait passer la couverture de **{a} % à {b} %** "
         f"avec **{delta} %** de termes supplémentaires à indexer. "
-        "Ce volume inclut les répétitions. Le test ne fait aucun appel API.", "",
+        "Ce volume inclut les répétitions. Les extraits sont comparés aux textes archivés.", "",
     ]
     return lines, {
         root / "assets/lab-01.svg": chart(search, search=True),

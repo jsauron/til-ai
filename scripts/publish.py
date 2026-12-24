@@ -2,12 +2,12 @@
 import argparse
 import json
 import subprocess
-from datetime import date, datetime, time, timedelta, UTC
+from datetime import UTC, date, datetime, time, timedelta
 from pathlib import Path
-from urllib.parse import urlsplit
 
 from scripts.references import CURRENT, archive, reviewed
 from scripts.render import dashboard
+from scripts.story_sources import valid_source, validate_sources
 
 ROOT = Path(__file__).resolve().parents[1]
 ORIGIN = "https://github.com/jsauron/til-ai.git"
@@ -40,12 +40,12 @@ def validate(old: dict, new: dict, log: dict, day: date, digest: str, brief: str
     require(len(new["urls"]) == len(set(new["urls"])), "Duplicate URL index")
     require(set(new["urls"]) == seen | urls, "URL index mismatch")
     require(day.isoformat() in digest and day.isoformat() in brief, "Missing edition date")
+    validate_sources(digest)
+    validate_sources(brief)
     require(any(url in brief for url in urls), "Missing brief source")
     for row in added:
         url = row["url"]
-        link = urlsplit(url)
-        require(link.scheme == "https" and bool(link.hostname) and not link.username,
-                "Invalid source URL")
+        require(valid_source(url), "Invalid source URL")
         require(url in log["candidates"] and url in digest, "Missing source")
         stamp = datetime.fromisoformat(row["published_at"])
         require(stamp.tzinfo is not None and cutoff - timedelta(days=1) <= stamp < cutoff,

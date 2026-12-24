@@ -10,10 +10,28 @@ from experiments import run_labs as labs
 class TestLabs(unittest.TestCase):
     def test_annotations(self):
         corpus, cases = labs.load_cases()
-        self.assertEqual((len(corpus), len(cases)), (24, 24))
+        self.assertEqual((len(corpus), len(cases)), (15, 24))
         self.assertEqual(len({tuple(q) for q, _ in cases}), 24)
-        self.assertEqual(sum(len(spans) for _, spans in cases), 32)
+        self.assertEqual(sum(len(spans) for _, spans in cases), 33)
+        self.assertEqual(sum(len(spans) == 2 for _, spans in cases), 9)
         self.assertEqual({key for _, spans in cases for key in spans}, set(corpus))
+
+    def test_source_provenance(self):
+        entries = labs.snapshot()
+        self.assertEqual(
+            {e["edition"] for e in entries.values()}, {"2026-12-21", "2026-12-22", "2026-12-23"}
+        )
+        urls = [url for e in entries.values() for url in e["urls"]]
+        self.assertEqual(len(urls), len(set(urls)))
+        self.assertEqual(len(urls), 17)
+        for change in (
+            {"urls": ["Source directe"]},
+            {"urls": entries["aicc"]["urls"]},
+            {"paragraphs": entries["aicc"]["paragraphs"]},
+            {"edition": "2026-12-23"},
+        ):
+            with self.assertRaises(ValueError):
+                labs.verify_source(entries["knit"] | change)
 
     def test_top_k_counts_duplicate_parents_only_once(self):
         actual = labs.metrics(["a", "a", "b", "c"], {"a", "b", "c"})

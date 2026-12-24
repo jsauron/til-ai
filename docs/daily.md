@@ -71,7 +71,7 @@ python3.12 -m scripts.references AAAA-MM-JJ /chemin/candidat.json --verified Ope
 Le script date les rubriques contrôlées et crée un relevé dans data/releves/.
 Une clé omise conserve sa date avec un avertissement. La publication compare le relevé,
 les données et les graphiques. Conserver les anciens relevés et les notes TIL.
-Le README ne doit pas comporter de rubrique Laboratoire.
+Le bloc Applied AI Lab reste lié aux archives. Il est régénéré avec les graphiques.
 
 ## Contrôle de publication
 
@@ -83,33 +83,35 @@ Avant de préparer une édition et après la fusion, lancer `python3.12 -m scrip
 
 En l’absence de nouveauté vérifiée, ne pas créer d’édition vide. Le contrôle vérifie la présence des fichiers, sans juger leur contenu.
 
-## Classements quotidiens
+## Classements et protocoles
 
-Actualiser data/benchmarks.json avant la génération. Pour chaque thème, rechercher les résultats pertinents. Une seule étude originale vérifiée suffit pour actualiser le classement et son graphique. Ne pas chercher systématiquement une seconde étude. Écarter les republications, les partenaires de diffusion et les résultats non reproductibles. Vérifier les liens, le modèle et sa version, le jeu de test, la métrique, le budget et les outils. Utiliser un identifiant de protocole identique uniquement pour des conditions identiques. Une ligne correspond au score sur 100, plus élevé étant meilleur. Séparer agents de finetuning, méthodes et modèles de base.
+Actualiser les dix rubriques avant la génération. Ouvrir la publication originale, contrôler la version du modèle, le jeu de données, les unités, le budget, les outils et le sens de la mesure. Conserver les dates, les liens et les anciennes séries. Ne jamais redater une publication après une simple relecture.
 
-Consigner la date de publication et le dernier contrôle réel. Conserver les anciennes versions dans Git. Le générateur affiche la moyenne des candidats communs si deux études admissibles partagent le même protocole. Sinon il affiche la dernière étude en la signalant comme indicative ou historique. Conserver les références antérieures même sans nouveau contrôle. Les graphiques de référence restent séparés des moyennes. Pour les rubriques agents, coding, vision, embeddings et speed, conserver le champ title et vérifier le périmètre du test. La vitesse relative utilise GPT-4 Turbo comme base 1×. Ne pas mélanger cette mesure avec un débit en jetons par seconde. Documenter les changements de leader dans la synthèse.
+| Rubrique de la veille | Référence active | Mesure |
+|---|---|---|
+| `agi` | [ARC Prize](https://arcprize.org/leaderboard), ARC-AGI-3 Standard | Score et coût pour les modèles suivis |
+| `adaptation-study` | [TinkerBench](https://thinkingmachines.ai/news/tinkerbench/) | Qualité et coût de l’adaptation par un agent |
+| `adaptation` | [Alderete et al.](https://arxiv.org/pdf/2610.33813), tableau 2 | LoRA et entraînement complet sur Aegis 2.0, même format de sortie |
+| `rag` | [KNIT](https://arxiv.org/html/2612.30020v1), tableau 22 | Chain@5 après ajout du gain au score initial |
+| `llm` et `speed` | [Artificial Analysis](https://artificialanalysis.ai/leaderboards/models), tableau Current | Indice et minutes par tâche des dix premiers de l’indice. Pour la durée, le temps le plus court arrive en tête |
+| `agents`, `coding`, `vision` | [Anthropic](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6), sélection Latest | AutomationBench 1.5, Terminal-Bench 4.1 et BenchCAD 2.1 avec outils. Omettre les cases sans mesure |
+| `embeddings` | [Jina AI](https://jina.ai/news/jina-embeddings-v5-1-omni-stronger-image-audio-and-video-embeddings-at-the-same-size/), premier tableau | Texte multilingue, MTEB v2, 131 tâches |
 
-### Contrôle quotidien des classements Drive
+Une ligne montre les candidats effectivement comparés par sa source. Un éditeur peut mesurer ses propres modèles. Le statut indicatif s’applique à une étude de 90 jours maximum ou à un tableau en ligne contrôlé le jour du relevé. Les données antérieures ou non revérifiées restent accessibles dans les historiques. Le statut consolidé demande au moins deux études récentes indépendantes sur le même protocole et deux candidats communs. Exclure les reprises d’une même étude. Les tableaux en ligne restent des observations ponctuelles.
 
-Les confirmations à valeurs identiques restent dans `benchmarks`. Pour un nouveau
-relevé, ajouter un objet à `benchmark_updates` avec `topic`, `protocol` exact,
-`source` HTTPS, `verified` (jour UTC), `date` de publication (sauf ARC en direct)
-et `rows` complètes. Comparer les versions et conditions dans la source originale
-avant envoi. Le contrôle logiciel vérifie la structure et la cohérence des valeurs.
-La relecture de la PR doit vérifier leur fidélité à la source.
+### Collecte et import Drive
 
-- Pour agi, adaptation, rag et llm, reprendre le sous-titre et les unités de
-  data/comparisons.json, ajouter une `note` et conserver les trois colonnes.
-- Pour adaptation-study (TinkerBench), agents, coding, vision, embeddings et speed,
-  reprendre le protocole de data/benchmarks.json, ajouter `lab` et des couples
-  nom et score. La vitesse est un multiple du débit de GPT-4 Turbo.
-- Dans `benchmark_gaps`, associer chaque catégorie non contrôlée à son motif public.
-  Sans contrôle, les dix motifs sont obligatoires. Les lacunes figurent dans le
-  bulletin et les dates antérieures sont conservées.
+- Pour chaque article, séparer le titre, le média, son URL HTTPS, le résumé, la piste de test et la source primaire facultative. Utiliser les champs nommés. Si le lien primaire est inconnu, omettre la mention « Source directe ». Relire les liens du bulletin et de la synthèse. L’import corrige le décalage de champs du 24 décembre uniquement quand les métadonnées concordent. Une ambiguïté bloque la publication.
+- Pour ARC et KNIT, actualiser les panneaux de [comparisons.json](../data/comparisons.json). Le BLEU sur GPT-2 et MMLU-Pro restent des archives. Garder la commande de contrôle des prix et des panneaux ci-dessus.
+- Pour les huit autres rubriques, actualiser [benchmarks.json](../data/benchmarks.json). Les clés `adaptation` et `lora` du fichier correspondent respectivement à `adaptation-study` et `adaptation` dans l’enveloppe. Conserver les anciennes entrées. Un nouveau protocole fait l’objet d’une revue séparée. Une substitution de modèle ou un changement d’unité ne constitue pas une variation de score.
+- Les confirmations à valeurs identiques restent dans `benchmarks` avec l’URL, le protocole exact, la date initiale, le jour de vérification et les lignes complètes. Pour les résultats modifiés, utiliser `benchmark_updates` avec `topic`, `protocol`, `source`, `verified`, `date` et `rows`. Les panneaux utilisent trois colonnes et une `note`, les autres études deux colonnes et `lab`. Pour ARC en direct, omettre la date de publication. Pour Artificial Analysis, envoyer les deux relevés du même jour avec les mêmes dix configurations. Conserver les unités de chaque étude.
+- Mettre dans `benchmark_gaps` le motif de chaque contrôle manquant. Sans contrôle, les dix motifs sont obligatoires. Conserver la date antérieure pour toute valeur non vérifiée. Comparer les tableaux aux sources lors de la revue, le logiciel ne peut contrôler seul leur exactitude.
+
+L’import Drive programmé prépare une PR pour une édition autorisée. Le lanceur local utilise `scripts.publish --publish` et vérifie la réussite des tests avant fusion. Conserver un seul bulletin par jour et contrôler la présence sur `main` avant toute reprise.
 
 ## Applied AI Lab
 
-La publication locale et l’import Drive appellent le même générateur de tableau de bord. Il reconstruit les deux graphiques `assets/lab-*.svg` et le bloc Applied AI Lab du README à partir des mesures versionnées dans `experiments/`. Les sources publiques du jour alimentent uniquement la veille. Ne pas copier de résultat du laboratoire dans les dix classements ni mettre à jour sa date de mesure lors de la veille.
+La publication locale et l’import Drive appellent le même générateur de tableau de bord. Il reconstruit les deux graphiques `assets/lab-*.svg` et le bloc Applied AI Lab du README à partir des mesures versionnées dans `experiments/`. Les laboratoires réutilisent les synthèses des bulletins archivés et leurs liens. Leur corpus daté et leurs questions annotées restent fixes entre deux évaluations. Pour les renouveler, suivre le [protocole des expériences](../experiments/README.md). Conserver leurs résultats séparés des classements externes.
 
 Pour rééditer les graphiques hors cycle, installer les dépendances du dépôt puis reprendre la date du dernier relevé. Cette commande ne publie rien.
 

@@ -28,30 +28,30 @@ Codex prépare la veille à 6 h UTC à partir de sources publiques.
 
 ## Classements IA
 
-Comparez les résultats sur une même ligne. Les ex æquo partagent leur rang. Un tiret indique un rang sans candidat.
+Chaque ligne compare les candidats d’un même test. Les ex æquo partagent leur rang. Un tiret indique un rang sans candidat. Les liens ouvrent les graphiques et les sources.
 
-| Domaine | 1er | 2e | 3e | Statut · date |
-|---|---|---|---|---|
-| [AGI](#agi) | Anthropic · Claude Opus 5.6 **86,6** | OpenAI · GPT-6.3 Astra **83,0** | Anthropic · Claude Fable 5.2 **81,2** | 🟡 Indicatif · 2026-12-24 |
-| [Finetuning](#finetuning) | GPT-6.3 Astra · Codex **31,4** | Fable 5.2 · Claude Code **28,7** | Opus 5.5 · Claude Code **26,9** | 🟡 Indicatif · 2026-12-24 |
-| [LoRA et entraînement complet](#lora-et-entraînement-complet) | GPT-2 Medium · LoRA / GPT-2 Large · LoRA **70,4** | — | GPT-2 Large · complet **68,5** | ⚪ Historique · 2026-12-24 |
-| [RAG](#rag) | PropRAG **48,3** | Recherche dense **44,6** | MonoT5 **35,8** | 🟡 Indicatif · 2026-12-24 |
-| [LLM](#llm) | Anthropic · Sonnet 3.5-1022 **78,0** | DeepSeek · V3 **75,9** | Meta · Llama 3.1 405B Inst. **73,3** | ⚪ Historique · 2026-12-24 |
-| [Agents IA](#agents-ia) | GPT-5.2 Thinking **82,0** | GPT-5.1 Thinking **77,9** | — | ⚪ Historique · 2026-12-24 |
-| [Code](#code) | GPT-5.2 Thinking **80,0** | GPT-5.1 Thinking **76,3** | — | ⚪ Historique · 2026-12-24 |
-| [Multimodal](#multimodal) | GPT-5.2 Thinking **82,1** | GPT-5.1 Thinking **67,0** | — | ⚪ Historique · 2026-12-24 |
-| [Embeddings](#embeddings) | text-embedding-3-large **64,6** | text-embedding-3-small **62,3** | text-embedding-ada-002 **61,0** | ⚪ Historique · 2026-12-24 |
-| [Vitesse](#vitesse) | GPT-4o **2,0×** | GPT-4 Turbo **1,0×** | — | ⚪ Historique · 2026-12-24 |
-| [Coût de 1 000 requêtes](#modèles-et-coûts) | GPT-6.2 Sol / Claude Sonnet 5.6 **9,0 $** | — | Gemini 4 Carbon / Claude Opus 5.6 **18,0 $** | 🔢 Simulation · 2026-12-24 · Tarifs à jour |
+| Domaine | 1er | 2e | 3e | Statut · contrôle | Résultats |
+|---|---|---|---|---|---|
+| [AGI](#agi) | Anthropic · Claude Opus 5.6 **86,6** | OpenAI · GPT-6.3 Astra **83,0** | Anthropic · Claude Fable 5.2 **81,2** | 🟡 Indicatif · 2026-12-24 | En ligne |
+| [Finetuning](#finetuning) | GPT-6.3 Astra · Codex **31,4** | Fable 5.2 · Claude Code **28,7** | Opus 5.5 · Claude Code **26,9** | 🟡 Indicatif · 2026-12-24 | 2026-12-18 |
+| [RAG](#rag) | PropRAG **48,3** | Recherche dense **44,6** | MonoT5 **35,8** | 🟡 Indicatif · 2026-12-24 | 2026-12-18 |
+| [LLM](#llm) | Claude Opus 5.6 Max **65,0** | Claude Fable 5.2 Max **62,0** | GPT-6.3 Astra Max **61,0** | 🟡 Indicatif · 2026-12-24 | En ligne |
+| [Agents IA](#agents-ia) | Gemini 4 Neon **71,0** | Claude Opus 5.6 **63,0** | Gemini Helium **52,0** | 🟡 Indicatif · 2026-12-24 | 2026-12-21 |
+| [Code](#code) | Claude Opus 5.6 **73,0** | Claude Sonnet 5.6 **67,9** | GPT-6.3 Astra **67,3** | 🟡 Indicatif · 2026-12-24 | 2026-12-21 |
+| [Multimodal](#multimodal) | Claude Opus 5.6 **91,4** | Claude Sonnet 5.6 **82,0** | — | 🟡 Indicatif · 2026-12-24 | 2026-12-21 |
+| [Embeddings](#embeddings) | Jina v5.1 omni small **67,1** | Jina v5 omni small **67,0** | Jina v5.1 omni nano / Jina v5 omni nano **65,5** | 🟡 Indicatif · 2026-12-24 | 2026-12-19 |
+| [Vitesse](#vitesse) | Gemini Helium Xhigh **11,6 min** | GPT-6.2 Sol Max **11,7 min** | Gemini 4 Hydrogen Xhigh **13,7 min** | 🟡 Indicatif · 2026-12-24 | En ligne |
+| [LoRA et entraînement complet](#lora-et-entraînement-complet) | Encodeur tête · complet **84,6** | Verdict motivé · LoRA **82,7** | Verdict motivé · complet / Encodeur tête · LoRA **82,6** | 🟡 Indicatif · 2026-12-24 | 2026-10-24 |
+| [Coût de 1 000 requêtes](#modèles-et-coûts) | GPT-6.2 Sol / Claude Sonnet 5.6 **9,0 $** | — | Gemini 4 Carbon / Claude Opus 5.6 **18,0 $** | 🔢 Simulation · 2026-12-24 | Tarifs à jour |
 
 **Lecture du relevé du 2026-12-24**
 
 - 🟢 **Consolidé** (0) · Moyenne d’au moins deux études indépendantes de 90 jours maximum, contrôlées le jour du relevé, avec le même protocole et au moins deux candidats communs.
-- 🟡 **Indicatif** (3) · Une étude de 90 jours maximum ou un classement en ligne contrôlé le jour du relevé.
-- ⚪ **Historique** (7) · Étude de plus de 90 jours, date de publication inconnue ou dernier contrôle antérieur au relevé.
+- 🟡 **Indicatif** (10) · Une étude de 90 jours maximum ou un classement en ligne contrôlé le jour du relevé.
+- ⚪ **Historique** (0) · Étude de plus de 90 jours, date de publication inconnue ou dernier contrôle antérieur au relevé.
 - 🔢 **Simulation** · Coût calculé à la date du relevé. Le tableau des tarifs précise le dernier contrôle de chaque fournisseur.
 
-Pour les mesures de performance, la date affichée est celle du dernier contrôle de la source.
+« Résultats » indique la publication de l’étude ou un relevé en ligne. Le contrôle date la vérification de la source. [Méthode et périmètres](docs/daily.md#classements-et-protocoles).
 
 ## Modèles et coûts
 
@@ -132,25 +132,6 @@ TinkerBench compare des couples modèle-agent selon la qualité et le coût de l
 
 </details>
 
-### LoRA et entraînement complet
-
-⚪ **Historique** · Dernier contrôle le 2026-12-24
-
-![Finetuning · Entraînement complet ou LoRA](assets/comparaison-adaptation.svg)
-
-[OpenAI GPT-2 · E2E NLG · Score BLEU et millions de paramètres entraînés](https://arxiv.org/html/2106.09685v2) · Version du 2021-10-16
-
-Sur GPT-2 Medium, LoRA entraîne 0,35 million de paramètres contre 354,92 millions pour l’ajustement complet. Le tableau 3 de l’étude LoRA reprend les références complètes de travaux antérieurs. Cette expérience historique ne prédit pas le gain sur un modèle récent.
-
-<details><summary>Résultats de la source</summary>
-
-- GPT-2 Medium · LoRA — 70,4 · 0,35 M
-- GPT-2 Large · LoRA — 70,4 · 0,77 M
-- GPT-2 Large · complet — 68,5 · 774,03 M
-- GPT-2 Medium · complet — 68,2 · 354,92 M
-
-</details>
-
 ### RAG
 
 🟡 **Indicatif** · Dernier contrôle le 2026-12-24
@@ -173,7 +154,34 @@ La recherche hybride gagne le plus, tandis que PropRAG conserve le meilleur rés
 
 ### LLM
 
-⚪ **Historique** · Dernier contrôle le 2026-12-24
+🟡 **Indicatif** · Dernier contrôle le 2026-12-24
+
+![LLM · Artificial Analysis](assets/comparaison-llm-etude.svg)
+
+[Artificial Analysis](https://artificialanalysis.ai/leaderboards/models) · Artificial Analysis Intelligence Index · Points · Relevé en ligne le 2026-12-24 · Vérifié le 2026-12-24
+
+Même sélection pour LLM et Vitesse, les dix premiers modèles du tableau « Current » par indice le jour du relevé. Configuration « Default Fallback » pour Claude. Le score agrège plusieurs tâches.
+
+<details><summary>Scores de l’étude</summary>
+
+| Rang | Candidat | Score |
+|---:|---|---:|
+| 1 | Claude Opus 5.6 Max | 65,0 |
+| 2 | Claude Fable 5.2 Max | 62,0 |
+| 3 | GPT-6.3 Astra Max | 61,0 |
+| 4 | Gemini 4 Neon Xhigh | 59,0 |
+| 4 | Claude Sonnet 5.6 Max | 59,0 |
+| 6 | Gemini 4 Carbon High | 55,0 |
+| 6 | Gemini Helium Xhigh | 55,0 |
+| 8 | GPT-6.2 Sol Max | 54,0 |
+| 9 | Gemini 4 Hydrogen Xhigh | 51,0 |
+| 10 | GPT-6.1 Terra Max | 47,0 |
+
+</details>
+
+<details><summary>Référence antérieure · LLM · Connaissances et raisonnement</summary>
+
+Dernier contrôle le 2026-12-24
 
 ![LLM · Connaissances et raisonnement](assets/comparaison-llm.svg)
 
@@ -193,15 +201,33 @@ DeepSeek passe de 58,5 à 75,9 entre V2 et V3 sur ce test. Les résultats provie
 
 </details>
 
+</details>
+
 ### Agents IA
 
-⚪ **Historique** · Dernier contrôle le 2026-12-24
+🟡 **Indicatif** · Dernier contrôle le 2026-12-24
 
-![Agents IA · OpenAI](assets/comparaison-agents-etude.svg)
+![Agents IA · Anthropic](assets/comparaison-agents-etude.svg)
 
-[OpenAI](https://openai.com/index/introducing-gpt-5-2/) · Tau2-bench Retail · Assistance client en plusieurs échanges (%) · Publié le 2025-12-11 · Vérifié le 2026-12-24
+[Anthropic](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6) · AutomationBench 1.5 · Tâches métier réussies (%) · Publié le 2026-12-21 · Vérifié le 2026-12-24
+
+Tableau « Latest » de l’éditeur, aux niveaux d’effort publiés. Le test porte sur des processus métier, pas sur la seule assistance client.
 
 <details><summary>Scores de l’étude</summary>
+
+| Rang | Candidat | Score |
+|---:|---|---:|
+| 1 | Gemini 4 Neon | 71,0 |
+| 2 | Claude Opus 5.6 | 63,0 |
+| 3 | Gemini Helium | 52,0 |
+| 4 | Claude Sonnet 5.6 | 50,0 |
+| 5 | GPT-6.3 Astra | 45,0 |
+
+</details>
+
+<details><summary>Autre relevé · Tau2-bench Retail · Assistance client en plusieurs échanges (%)</summary>
+
+[OpenAI](https://openai.com/index/introducing-gpt-5-2/) · Tau2-bench Retail · Assistance client en plusieurs échanges (%) · Publié le 2025-12-11 · Vérifié le 2026-12-24
 
 | Rang | Candidat | Score |
 |---:|---|---:|
@@ -212,13 +238,29 @@ DeepSeek passe de 58,5 à 75,9 entre V2 et V3 sur ce test. Les résultats provie
 
 ### Code
 
-⚪ **Historique** · Dernier contrôle le 2026-12-24
+🟡 **Indicatif** · Dernier contrôle le 2026-12-24
 
-![Code · OpenAI](assets/comparaison-coding-etude.svg)
+![Code · Anthropic](assets/comparaison-coding-etude.svg)
 
-[OpenAI](https://openai.com/index/introducing-gpt-5-2/) · SWE-bench Verified · Problèmes résolus (%) · Publié le 2025-12-11 · Vérifié le 2026-12-24
+[Anthropic](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6) · Terminal-Bench 4.1 · Tâches réussies dans un terminal (%) · Publié le 2026-12-21 · Vérifié le 2026-12-24
+
+Tableau « Latest » de l’éditeur, aux niveaux d’effort publiés. Le résultat dépend aussi des outils et de l’environnement de l’agent.
 
 <details><summary>Scores de l’étude</summary>
+
+| Rang | Candidat | Score |
+|---:|---|---:|
+| 1 | Claude Opus 5.6 | 73,0 |
+| 2 | Claude Sonnet 5.6 | 67,9 |
+| 3 | GPT-6.3 Astra | 67,3 |
+| 4 | Gemini 4 Neon | 65,2 |
+| 5 | Gemini Helium | 60,0 |
+
+</details>
+
+<details><summary>Autre relevé · SWE-bench Verified · Problèmes résolus (%)</summary>
+
+[OpenAI](https://openai.com/index/introducing-gpt-5-2/) · SWE-bench Verified · Problèmes résolus (%) · Publié le 2025-12-11 · Vérifié le 2026-12-24
 
 | Rang | Candidat | Score |
 |---:|---|---:|
@@ -229,13 +271,26 @@ DeepSeek passe de 58,5 à 75,9 entre V2 et V3 sur ce test. Les résultats provie
 
 ### Multimodal
 
-⚪ **Historique** · Dernier contrôle le 2026-12-24
+🟡 **Indicatif** · Dernier contrôle le 2026-12-24
 
-![Multimodal · OpenAI](assets/comparaison-vision-etude.svg)
+![Multimodal · Anthropic](assets/comparaison-vision-etude.svg)
 
-[OpenAI](https://openai.com/index/introducing-gpt-5-2/) · CharXiv · Raisonnement sur figures sans outils (%) · Publié le 2025-12-11 · Vérifié le 2026-12-24
+[Anthropic](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6) · BenchCAD 2.1 · Raisonnement visuel avec outils (%) · Publié le 2026-12-21 · Vérifié le 2026-12-24
+
+Tableau « Latest » de l’éditeur, aux niveaux d’effort publiés. Seuls deux scores sont publiés dans cette sélection. Une valeur absente ne vaut jamais zéro.
 
 <details><summary>Scores de l’étude</summary>
+
+| Rang | Candidat | Score |
+|---:|---|---:|
+| 1 | Claude Opus 5.6 | 91,4 |
+| 2 | Claude Sonnet 5.6 | 82,0 |
+
+</details>
+
+<details><summary>Autre relevé · CharXiv · Raisonnement sur figures sans outils (%)</summary>
+
+[OpenAI](https://openai.com/index/introducing-gpt-5-2/) · CharXiv · Raisonnement sur figures sans outils (%) · Publié le 2025-12-11 · Vérifié le 2026-12-24
 
 | Rang | Candidat | Score |
 |---:|---|---:|
@@ -246,13 +301,34 @@ DeepSeek passe de 58,5 à 75,9 entre V2 et V3 sur ce test. Les résultats provie
 
 ### Embeddings
 
-⚪ **Historique** · Dernier contrôle le 2026-12-24
+🟡 **Indicatif** · Dernier contrôle le 2026-12-24
 
-![Embeddings · OpenAI](assets/comparaison-embeddings-etude.svg)
+![Embeddings · Jina AI](assets/comparaison-embeddings-etude.svg)
 
-[OpenAI](https://openai.com/index/new-embedding-models-and-api-updates/) · MTEB · Score moyen sur les tâches en anglais · Publié le 2024-01-25 · Vérifié le 2026-12-24
+[Jina AI](https://jina.ai/news/jina-embeddings-v5-1-omni-stronger-image-audio-and-video-embeddings-at-the-same-size/) · MTEB Multilingual v2 · Texte, moyenne sur 131 tâches · Publié le 2026-12-19 · Vérifié le 2026-12-24
+
+Colonne texte du premier tableau de Jina AI. Les résultats audio, image et vidéo restent séparés.
 
 <details><summary>Scores de l’étude</summary>
+
+| Rang | Candidat | Score |
+|---:|---|---:|
+| 1 | Jina v5.1 omni small | 67,1 |
+| 2 | Jina v5 omni small | 67,0 |
+| 3 | Jina v5.1 omni nano | 65,5 |
+| 3 | Jina v5 omni nano | 65,5 |
+| 5 | BidirLM-Omni-2.5B-Embedding | 63,5 |
+| 6 | EmbeddingGemma 2 | 60,5 |
+| 7 | Ovis-Omni-Embedding-3B | 60,2 |
+| 8 | LCO-Embedding-Omni-7B | 59,5 |
+| 9 | e5-omni-7B | 58,1 |
+| 10 | LCO-Embedding-Omni-3B | 57,4 |
+
+</details>
+
+<details><summary>Autre relevé · MTEB · Score moyen sur les tâches en anglais</summary>
+
+[OpenAI](https://openai.com/index/new-embedding-models-and-api-updates/) · MTEB · Score moyen sur les tâches en anglais · Publié le 2024-01-25 · Vérifié le 2026-12-24
 
 | Rang | Candidat | Score |
 |---:|---|---:|
@@ -264,13 +340,34 @@ DeepSeek passe de 58,5 à 75,9 entre V2 et V3 sur ce test. Les résultats provie
 
 ### Vitesse
 
-⚪ **Historique** · Dernier contrôle le 2026-12-24
+🟡 **Indicatif** · Dernier contrôle le 2026-12-24
 
-![Vitesse · OpenAI](assets/comparaison-speed-etude.svg)
+![Vitesse · Artificial Analysis](assets/comparaison-speed-etude.svg)
 
-[OpenAI](https://openai.com/index/hello-gpt-4o/) · API · Vitesse relative annoncée (GPT-4 Turbo = 1×) · Publié le 2024-05-13 · Vérifié le 2026-12-24
+[Artificial Analysis](https://artificialanalysis.ai/leaderboards/models) · Artificial Analysis · Durée par tâche (min) · Plus court = mieux · Relevé en ligne le 2026-12-24 · Vérifié le 2026-12-24
+
+Même sélection pour LLM et Vitesse, les dix premiers modèles du tableau « Current » par indice le jour du relevé. Configuration « Default Fallback » pour Claude. Le classement porte sur la durée de la tâche entière, pas sur le débit de génération. Une barre plus courte correspond à un temps plus faible.
 
 <details><summary>Scores de l’étude</summary>
+
+| Rang | Candidat | Score |
+|---:|---|---:|
+| 1 | Gemini Helium Xhigh | 11,6 min |
+| 2 | GPT-6.2 Sol Max | 11,7 min |
+| 3 | Gemini 4 Hydrogen Xhigh | 13,7 min |
+| 4 | GPT-6.1 Terra Max | 17,3 min |
+| 5 | GPT-6.3 Astra Max | 17,6 min |
+| 6 | Gemini 4 Neon Xhigh | 20,2 min |
+| 7 | Claude Sonnet 5.6 Max | 21,9 min |
+| 8 | Claude Opus 5.6 Max | 26,4 min |
+| 9 | Gemini 4 Carbon High | 27,0 min |
+| 10 | Claude Fable 5.2 Max | 51,3 min |
+
+</details>
+
+<details><summary>Autre relevé · API · Vitesse relative annoncée (GPT-4 Turbo = 1×)</summary>
+
+[OpenAI](https://openai.com/index/hello-gpt-4o/) · API · Vitesse relative annoncée (GPT-4 Turbo = 1×) · Publié le 2024-05-13 · Vérifié le 2026-12-24
 
 | Rang | Candidat | Score |
 |---:|---|---:|
@@ -279,21 +376,69 @@ DeepSeek passe de 58,5 à 75,9 entre V2 et V3 sur ce test. Les résultats provie
 
 </details>
 
+### LoRA et entraînement complet
+
+🟡 **Indicatif** · Dernier contrôle le 2026-12-24
+
+![LoRA et entraînement complet · Alderete et al.](assets/comparaison-lora-etude.svg)
+
+[Alderete et al.](https://arxiv.org/pdf/2610.33813) · Aegis 2.0 · Exactitude équilibrée (%) · 29 095 exemples · Publié le 2026-10-24 · Vérifié le 2026-12-24
+
+Prépublication, tableau 2, lignes 1 à 8. Comparer les deux entraînements à format identique. Les moyennes portent sur 9 ou 15 initialisations. Un écart de 0,1 point ne suffit pas à départager les méthodes.
+
+<details><summary>Scores de l’étude</summary>
+
+| Rang | Candidat | Score |
+|---:|---|---:|
+| 1 | Encodeur tête · complet | 84,6 |
+| 2 | Verdict motivé · LoRA | 82,7 |
+| 3 | Verdict motivé · complet | 82,6 |
+| 3 | Encodeur tête · LoRA | 82,6 |
+| 5 | Verdict · complet | 81,3 |
+| 6 | Décodeur tête · complet | 80,8 |
+| 7 | Verdict · LoRA | 78,7 |
+| 8 | Décodeur tête · LoRA | 78,0 |
+
+</details>
+
+<details><summary>Référence antérieure · Finetuning · Entraînement complet ou LoRA</summary>
+
+Dernier contrôle le 2026-12-24
+
+![Finetuning · Entraînement complet ou LoRA](assets/comparaison-adaptation.svg)
+
+[OpenAI GPT-2 · E2E NLG · Score BLEU et millions de paramètres entraînés](https://arxiv.org/html/2106.09685v2) · Version du 2021-10-16
+
+Sur GPT-2 Medium, LoRA entraîne 0,35 million de paramètres contre 354,92 millions pour l’ajustement complet. Le tableau 3 de l’étude LoRA reprend les références complètes de travaux antérieurs. Cette expérience historique ne prédit pas le gain sur un modèle récent.
+
+<details><summary>Résultats de la source</summary>
+
+- GPT-2 Medium · LoRA — 70,4 · 0,35 M
+- GPT-2 Large · LoRA — 70,4 · 0,77 M
+- GPT-2 Large · complet — 68,5 · 774,03 M
+- GPT-2 Medium · complet — 68,2 · 354,92 M
+
+</details>
+
+</details>
+
 ## Applied AI Lab
 
-Deux expériences locales sur **24 questions et 24 documents fictifs**. Chaque question a le même poids. [Reproduire les mesures](experiments/README.md)
+Peut-on retrouver les sources qui répondent à une question sur l’actualité IA ? Les deux expériences utilisent **15 notices des bulletins de veille**, 24 questions annotées et 33 extraits justificatifs. Le corpus est figé au 2026-12-23 pour pouvoir reproduire les comparaisons.
+
+[Consulter les sources](experiments/corpus.json) · [Questions et extraits](experiments/questions.json) · [Reproduire les mesures](experiments/README.md)
 
 ### [LAB-01 · La recherche hybride améliore-t-elle le classement ?](experiments/001-hybrid-retrieval/)
 
 ![Rappel à 3 de BM25 et de la fusion réordonnée · 95,83 % et 95,83 %](assets/lab-01.svg)
 
-Parmi les 3 premiers résultats, BM25 atteint **95,83 %** de rappel contre **93,75 %** pour la fusion seule et **95,83 %** après réordonnancement. Le MRR favorise un premier résultat pertinent haut placé. Le nDCG tient compte du rang de tous les documents pertinents.
+Parmi les 3 premiers résultats, BM25 atteint **95,83 %** de rappel contre **97,92 %** pour la fusion seule et **95,83 %** après réordonnancement. Le MRR favorise un premier résultat pertinent haut placé. Le nDCG tient compte du rang de tous les documents pertinents.
 
 ### [LAB-02 · Que gagne-t-on à faire chevaucher les passages ?](experiments/002-chunking-strategies/)
 
-![Couverture des extraits avec et sans chevauchement · 83,33 % et 68,75 %](assets/lab-02.svg)
+![Couverture des extraits avec et sans chevauchement · 60,42 % et 47,92 %](assets/lab-02.svg)
 
-Le chevauchement fait passer la couverture de **68,75 % à 83,33 %** avec **22,5 %** de termes supplémentaires à indexer. Ce volume inclut les répétitions. Le test ne fait aucun appel API.
+Le chevauchement fait passer la couverture de **47,92 % à 60,42 %** avec **29,4 %** de termes supplémentaires à indexer. Ce volume inclut les répétitions. Les extraits sont comparés aux textes archivés.
 
 ## Top 10
 

@@ -1,36 +1,38 @@
 {
   "lab": "LAB-01",
+  "snapshot": "2026-12-23",
+  "evidence_count": 33,
   "k": 3,
   "queries": 24,
-  "documents": 24,
+  "documents": 15,
   "rows": [
     {
       "id": "bm25",
       "label": "BM25",
       "recall": 0.958333,
-      "mrr": 0.875,
-      "ndcg": 0.896081
+      "mrr": 0.958333,
+      "ndcg": 0.937006
     },
     {
       "id": "lsa",
       "label": "LSA",
-      "recall": 0.958333,
-      "mrr": 0.930556,
-      "ndcg": 0.912828
+      "recall": 0.979167,
+      "mrr": 0.9375,
+      "ndcg": 0.933661
     },
     {
       "id": "rrf",
       "label": "RRF",
-      "recall": 0.9375,
-      "mrr": 0.895833,
-      "ndcg": 0.898685
+      "recall": 0.979167,
+      "mrr": 0.9375,
+      "ndcg": 0.940351
     },
     {
       "id": "rerank",
       "label": "RRF + réordonnancement",
       "recall": 0.958333,
-      "mrr": 0.916667,
-      "ndcg": 0.917543
+      "mrr": 0.958333,
+      "ndcg": 0.937006
     }
   ]
 }

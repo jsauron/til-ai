@@ -1,38 +1,40 @@
 {
   "lab": "LAB-02",
+  "snapshot": "2026-12-23",
+  "evidence_count": 33,
   "k": 3,
   "queries": 24,
-  "documents": 24,
+  "documents": 15,
   "rows": [
     {
       "id": "fixed",
       "label": "Fenêtres fixes",
-      "recall": 0.958333,
-      "mrr": 0.888889,
-      "ndcg": 0.906003,
-      "coverage": 0.6875,
-      "chunks": 48,
-      "tokens": 1243
+      "recall": 0.895833,
+      "mrr": 0.9375,
+      "ndcg": 0.887909,
+      "coverage": 0.479167,
+      "chunks": 42,
+      "tokens": 1053
     },
     {
       "id": "overlap",
       "label": "Chevauchement",
-      "recall": 0.958333,
-      "mrr": 0.861111,
+      "recall": 0.916667,
+      "mrr": 0.888889,
       "ndcg": 0.881825,
-      "coverage": 0.833333,
-      "chunks": 52,
-      "tokens": 1523
+      "coverage": 0.604167,
+      "chunks": 46,
+      "tokens": 1363
     },
     {
       "id": "section",
       "label": "Paragraphes",
-      "recall": 0.895833,
-      "mrr": 0.875,
-      "ndcg": 0.859757,
-      "coverage": 0.729167,
-      "chunks": 72,
-      "tokens": 1243
+      "recall": 0.9375,
+      "mrr": 0.951389,
+      "ndcg": 0.921381,
+      "coverage": 0.5625,
+      "chunks": 61,
+      "tokens": 1053
     }
   ]
 }
