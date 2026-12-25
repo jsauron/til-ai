@@ -17,14 +17,22 @@ def api(method, path, **fields):
     return json.loads(subprocess.check_output(args, cwd=ROOT, text=True))
 
 
-def check_pr(pr, branch, base, head):
+def check_pr(pr, branch, head):
     require(pr["state"] == "open" and not pr["draft"] and pr["user"]["login"] == BOT,
             "PR non autorisée pour la fusion automatique")
-    for side, ref, sha in (("base", "main", base), ("head", branch, head)):
+    for side, ref in (("base", "main"), ("head", branch)):
         target = pr[side]
-        require(target["repo"]["full_name"] == REPO and target["ref"] == ref
-                and target["sha"] == sha, f"La référence {side} a changé")
+        require(target["repo"]["full_name"] == REPO and target["ref"] == ref,
+                f"La référence {side} a changé")
+    require(pr["head"]["sha"] == head, "Le commit de la PR a changé")
     require(pr["commits"] == 1, "La PR doit contenir uniquement le commit du jour")
+
+
+def check_main(base):
+    # A PR opened before a change to main can still report the old base SHA.
+    # Only the live ref tells us if the tested checkout is still current.
+    require(git("ls-remote", "--exit-code", "origin", "refs/heads/main").split()[0] == base,
+            "main a changé depuis la validation")
 
 
 def publish(day, base):
@@ -44,8 +52,7 @@ def publish(day, base):
         return
 
     ref = "refs/heads/" + branch
-    require(git("ls-remote", "origin", "refs/heads/main").split()[0] == base,
-            "main a changé depuis la validation")
+    check_main(base)
     if git("ls-remote", "origin", ref):
         # A retry can produce a different commit timestamp. Compare the entire
         # resulting tree, without checking out or running the remote branch.
@@ -69,11 +76,12 @@ def publish(day, base):
     # GitHub computes mergeability asynchronously just after opening a PR.
     for _ in range(10):
         pr = api("GET", path)
-        check_pr(pr, branch, base, head)
+        check_pr(pr, branch, head)
         if pr["mergeable"] is not None:
             break
         time.sleep(2)
     require(pr["mergeable"] is True, "Fusion impossible ou encore en cours de calcul")
+    check_main(base)
     result = api("PUT", path + "/merge", sha=head, merge_method="merge")
     require(result.get("merged") is True and result.get("sha"), "Fusion non confirmée")
     merged = result["sha"]
