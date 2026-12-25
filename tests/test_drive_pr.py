@@ -20,6 +20,7 @@ class DrivePublication(unittest.TestCase):
                        head=ref(BRANCH, "local"), base=ref("main", "base"))
         self.existing = []
         self.remote = ""
+        self.base = "base"
         self.result = {"merged": True, "sha": "merged"}
         self.tree = "tree"
         self.api = self.enterContext(patch.object(drive_pr, "api", side_effect=self.github))
@@ -35,7 +36,7 @@ class DrivePublication(unittest.TestCase):
 
     def command(self, *args):
         if args[0] == "ls-remote":
-            return "base" if args[-1] == "refs/heads/main" else self.remote
+            return self.base if args[-1] == "refs/heads/main" else self.remote
         if args[0] == "rev-parse":
             return {"HEAD^": "base", "HEAD": "local", "FETCH_HEAD": self.remote,
                     "HEAD^{tree}": "tree", "merged^{tree}": "tree"}[args[1]]
@@ -56,6 +57,7 @@ class DrivePublication(unittest.TestCase):
     def test_resume_only_the_reproduced_bot_pr(self):
         self.remote = "remote"
         self.pr["head"]["sha"] = self.remote
+        self.pr["base"]["sha"] = "oldbase"
         self.existing = [self.pr]
         drive_pr.publish(DAY, "base")
         self.assertNotIn("push", [c.args[0] for c in self.git.call_args_list])
@@ -72,9 +74,21 @@ class DrivePublication(unittest.TestCase):
         for change in (dict(state="closed"), dict(draft=True), dict(commits=2),
                        dict(user={"login": "someone"}), dict(head=ref(BRANCH, "other")),
                        dict(head=ref(BRANCH, "local") | {"repo": {"full_name": "other/fork"}}),
-                       dict(base=ref("main", "new")), dict(base=ref("dev", "base"))):
+                       dict(base=ref("main", "base") | {"repo": {"full_name": "other/fork"}}),
+                       dict(base=ref("dev", "base"))):
             with self.subTest(change=change), self.assertRaises(ValueError):
-                drive_pr.check_pr(self.pr | change, BRANCH, "base", "local")
+                drive_pr.check_pr(self.pr | change, BRANCH, "local")
+
+    def test_live_main_changed_while_opening_pr(self):
+        def move_main(method, path, **args):
+            if method == "POST":
+                self.base = "new"
+            return self.github(method, path, **args)
+
+        self.api.side_effect = move_main
+        with self.assertRaisesRegex(ValueError, "main a changé"):
+            drive_pr.publish(DAY, "base")
+        self.assertEqual(self.writes(), ["POST"])
 
     def test_closed_pr_is_never_reopened(self):
         self.existing = [self.pr | dict(state="closed", merged_at=None)]
