@@ -12,6 +12,12 @@
 
 | Date | Publication | Evidence | Topics |
 |---|---|---|
+| 2026-12-25 | [Dify 1.21.1 précise les droits MCP et change la reprise des workflows](https://github.com/langgenius/dify/releases/tag/1.21.1) | Official | mcp, agents, déploiement |
+| 2026-12-25 | [LiteLLM 1.115.1 corrige une erreur de signature avec Claude](https://github.com/BerriAI/litellm/releases/tag/v1.115.1) | Official | inférence, outils, infrastructure |
+| 2026-12-24 | [smolagents 1.26.2 isole les sessions GradioUI](https://github.com/huggingface/smolagents/releases/tag/v1.26.2) | Official | agents, sécurité, mcp |
+| 2026-12-24 | [OpenAI Agents Python 0.30.0 modifie les contrôles d’entrée](https://github.com/openai/openai-agents-python/releases/tag/v0.30.0) | Official | agents, sdk, sécurité |
+| 2026-12-24 | [llama.cpp b13707 lit des vidéos avec vllm-d3](https://github.com/ggml-org/llama.cpp/releases/tag/b13707) | Official | vision, inférence, open-source |
+| 2026-12-24 | [Puces IA et Chine, Donald Trump annonce son intention de signer](https://www.reuters.com/world/trump-sign-chip-export-controls-into-law-soon-nbc-news-reports-2026-12-24/) | Reported | puces, régulation, infrastructure |
 | 2026-12-23 | [PJM obtient moins de capacité électrique que prévu](https://www.ft.com/content/46bab41b-189d-4cfc-ad69-8959df37141f) | Reported | energy, infrastructure |
 | 2026-12-23 | [Cloudflare signale une hausse de 3 000 % des appels à son équipe de réponse aux incidents](https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/) | Reported | security, agents |
 | 2026-12-23 | [En France, la multiplication des compromissions met les équipes de défense sous pression](https://www.lemonde.fr/pixels/article/2026/12/23/cyberattaques-en-serie-derriere-la-flambee-des-fuites-de-donnees-des-outils-d-attaque-par-ia-massivement-utilises_6824871_4408996.html) | Reported | security, agents |
