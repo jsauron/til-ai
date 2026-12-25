@@ -5,7 +5,7 @@ on:
   workflow_dispatch:
     inputs:
       publish:
-        description: Ouvrir une PR pour une édition autorisée
+        description: Publier et fusionner une édition autorisée après validation
         type: boolean
         default: false
 permissions: {}
@@ -25,6 +25,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
+          fetch-depth: 0
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
@@ -45,28 +46,14 @@ jobs:
           DRIVE_FOLDER: ${{ vars.TIL_DRIVE_FOLDER }}
           PUBLISH: ${{ (github.event_name == 'schedule' || inputs.publish) && 'yes' || 'no' }}
         run: python -m scripts.drive_sync
-      - name: Ouvrir la PR sans fusion automatique
+      - name: Contrôler les graphiques de l’édition testée
+        if: steps.edition.outputs.day != ''
+        run: sh .githooks/pre-commit
+      - name: Publier et fusionner la PR de cette édition
         if: steps.edition.outputs.day != ''
         env:
           DAY: ${{ steps.edition.outputs.day }}
           GH_TOKEN: ${{ github.token }}
         run: |
-          set -euo pipefail
-          branch="veille/$DAY"
-          test "$(git branch --show-current)" = "$branch"
-          sh .githooks/pre-commit
           gh auth setup-git
-          existing=$(gh pr list --head "$branch" --base main --state all --json number --jq length)
-          if [ "$existing" -gt 0 ]; then
-            echo 'PR déjà traitée.'
-            exit 0
-          fi
-          test "$(git rev-parse HEAD^)" = "$(git ls-remote origin refs/heads/main | cut -f1)"
-          if git ls-remote --exit-code origin "refs/heads/$branch" >/dev/null; then
-            git fetch origin "refs/heads/$branch"
-            git diff --quiet HEAD FETCH_HEAD || { echo 'Branche existante différente, intervention requise.'; exit 1; }
-          else
-            git push origin "HEAD:refs/heads/$branch"
-          fi
-          gh pr create --head "$branch" --base main --title "Veille IA du $DAY" \
-            --body $'Édition préparée avec Codex. Sources, dates, graphiques et tests contrôlés. Relecture avant fusion.\n\nCo-authored-by: Codex <codex@openai.com>'
+          python -m scripts.drive_pr

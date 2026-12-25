@@ -107,7 +107,15 @@ Une ligne montre les candidats effectivement comparés par sa source. Un éditeu
 - Les confirmations à valeurs identiques restent dans `benchmarks` avec l’URL, le protocole exact, la date initiale, le jour de vérification et les lignes complètes. Pour les résultats modifiés, utiliser `benchmark_updates` avec `topic`, `protocol`, `source`, `verified`, `date` et `rows`. Les panneaux utilisent trois colonnes et une `note`, les autres études deux colonnes et `lab`. Pour ARC en direct, omettre la date de publication. Pour Artificial Analysis, envoyer les deux relevés du même jour avec les mêmes dix configurations. Conserver les unités de chaque étude.
 - Mettre dans `benchmark_gaps` le motif de chaque contrôle manquant. Sans contrôle, les dix motifs sont obligatoires. Conserver la date antérieure pour toute valeur non vérifiée. Comparer les tableaux aux sources lors de la revue, le logiciel ne peut contrôler seul leur exactitude.
 
-L’import Drive programmé prépare une PR pour une édition autorisée. Le lanceur local utilise `scripts.publish --publish` et vérifie la réussite des tests avant fusion. Conserver un seul bulletin par jour et contrôler la présence sur `main` avant toute reprise.
+### Fusion automatique des éditions Drive
+
+À 07 h 37, 11 h 37 et 18 h 37 UTC, le workflow cherche une édition autorisée (`publish: true`) du jour ou de la veille. Si les deux restent à publier, la plus ancienne passe en premier et la suivante au prochain import. Un déclenchement manuel reste une simulation si la case de publication est décochée. Les horaires GitHub peuvent varier.
+
+L’import vérifie le bulletin, les données et la suite Python avant le commit. Il compare ensuite les graphiques et le README à l’index avant le push. Seul le commit généré par Drive porte `[skip ci]` pour éviter une deuxième exécution soumise à approbation. Le lanceur local `scripts.pr` et les PR de code conservent le workflow de tests habituel.
+
+GitHub Actions crée la branche `veille/AAAA-MM-JJ`, ouvre la PR et demande sa fusion sur `main` pour le commit contrôlé. Le workflow vérifie ensuite la présence de la fusion sur `main` et son contenu. Il ne force aucune protection. Ne pas rendre le contrôle redondant `TIL AI` obligatoire sur ces PR sans adapter ce mécanisme.
+
+Après une interruption, une PR ouverte du bot peut être reprise si le résultat de la fusion reproduit exactement l’édition validée. Une PR fermée sans fusion, un brouillon, une branche modifiée ou un conflit nécessitent une revue. Examiner le journal de l’import et la PR avant toute reprise. Ne jamais republier une édition déjà présente sur `main`.
 
 ## Applied AI Lab
 

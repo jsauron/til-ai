@@ -160,7 +160,8 @@ def main():
     os.chdir(ROOT)
     today = datetime.now(UTC).date()
     last = load(CURRENT)["checked"]
-    for day in (today, today - timedelta(days=1)):
+    # Advancing the snapshot to today would otherwise strand yesterday's open PR.
+    for day in (today - timedelta(days=1), today):
         key = day.isoformat()
         if key <= last or Path(f"docs/brief-{key}.md").exists():
             continue
@@ -173,7 +174,7 @@ def main():
             git("switch", "-c", "veille/" + key)
             # scripts.publish rejects any unrelated change in this clean checkout.
             git("add", "-A", "--", "README.md", "data", "docs", "assets", "digests")
-            commit_daily(key)
+            commit_daily(key, drive=True)
             with open(os.environ["GITHUB_OUTPUT"], "a") as output:
                 print("day=" + key, file=output)
         print("Validated", key)
