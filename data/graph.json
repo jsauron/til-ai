@@ -1,5 +1,169 @@
 {
   "nodes": {
+    "https://github.com/langgenius/dify/releases/tag/1.21.1": {
+      "kind": "publication",
+      "label": "Dify 1.21.1 précise les droits MCP et change la reprise des workflows"
+    },
+    "source:Dify": {
+      "kind": "source",
+      "label": "Dify"
+    },
+    "topic:mcp": {
+      "kind": "topic",
+      "label": "mcp"
+    },
+    "topic:agents": {
+      "kind": "topic",
+      "label": "agents"
+    },
+    "topic:déploiement": {
+      "kind": "topic",
+      "label": "déploiement"
+    },
+    "entity:Dify": {
+      "kind": "entity",
+      "label": "Dify"
+    },
+    "entity:MCP": {
+      "kind": "entity",
+      "label": "MCP"
+    },
+    "entity:Claude Code": {
+      "kind": "entity",
+      "label": "Claude Code"
+    },
+    "entity:Codex": {
+      "kind": "entity",
+      "label": "Codex"
+    },
+    "https://github.com/BerriAI/litellm/releases/tag/v1.115.1": {
+      "kind": "publication",
+      "label": "LiteLLM 1.115.1 corrige une erreur de signature avec Claude"
+    },
+    "source:BerriAI": {
+      "kind": "source",
+      "label": "BerriAI"
+    },
+    "topic:inférence": {
+      "kind": "topic",
+      "label": "inférence"
+    },
+    "topic:outils": {
+      "kind": "topic",
+      "label": "outils"
+    },
+    "topic:infrastructure": {
+      "kind": "topic",
+      "label": "infrastructure"
+    },
+    "entity:LiteLLM": {
+      "kind": "entity",
+      "label": "LiteLLM"
+    },
+    "entity:Claude": {
+      "kind": "entity",
+      "label": "Claude"
+    },
+    "entity:Amazon Bedrock": {
+      "kind": "entity",
+      "label": "Amazon Bedrock"
+    },
+    "https://github.com/huggingface/smolagents/releases/tag/v1.26.2": {
+      "kind": "publication",
+      "label": "smolagents 1.26.2 isole les sessions GradioUI"
+    },
+    "source:Hugging Face": {
+      "kind": "source",
+      "label": "Hugging Face"
+    },
+    "topic:sécurité": {
+      "kind": "topic",
+      "label": "sécurité"
+    },
+    "entity:Hugging Face": {
+      "kind": "entity",
+      "label": "Hugging Face"
+    },
+    "entity:smolagents": {
+      "kind": "entity",
+      "label": "smolagents"
+    },
+    "entity:GradioUI": {
+      "kind": "entity",
+      "label": "GradioUI"
+    },
+    "https://github.com/openai/openai-agents-python/releases/tag/v0.30.0": {
+      "kind": "publication",
+      "label": "OpenAI Agents Python 0.30.0 modifie les contrôles d’entrée"
+    },
+    "source:OpenAI": {
+      "kind": "source",
+      "label": "OpenAI"
+    },
+    "topic:sdk": {
+      "kind": "topic",
+      "label": "sdk"
+    },
+    "entity:OpenAI": {
+      "kind": "entity",
+      "label": "OpenAI"
+    },
+    "entity:Agents SDK": {
+      "kind": "entity",
+      "label": "Agents SDK"
+    },
+    "https://github.com/ggml-org/llama.cpp/releases/tag/b13707": {
+      "kind": "publication",
+      "label": "llama.cpp b13707 lit des vidéos avec vllm-d3"
+    },
+    "source:llama.cpp": {
+      "kind": "source",
+      "label": "llama.cpp"
+    },
+    "topic:vision": {
+      "kind": "topic",
+      "label": "vision"
+    },
+    "topic:open-source": {
+      "kind": "topic",
+      "label": "open-source"
+    },
+    "entity:llama.cpp": {
+      "kind": "entity",
+      "label": "llama.cpp"
+    },
+    "entity:vllm-d3": {
+      "kind": "entity",
+      "label": "vllm-d3"
+    },
+    "https://www.reuters.com/world/trump-sign-chip-export-controls-into-law-soon-nbc-news-reports-2026-12-24/": {
+      "kind": "publication",
+      "label": "Puces IA et Chine, Donald Trump annonce son intention de signer"
+    },
+    "source:Reuters": {
+      "kind": "source",
+      "label": "Reuters"
+    },
+    "topic:puces": {
+      "kind": "topic",
+      "label": "puces"
+    },
+    "topic:régulation": {
+      "kind": "topic",
+      "label": "régulation"
+    },
+    "entity:États-Unis": {
+      "kind": "entity",
+      "label": "États-Unis"
+    },
+    "entity:Chine": {
+      "kind": "entity",
+      "label": "Chine"
+    },
+    "entity:Congrès américain": {
+      "kind": "entity",
+      "label": "Congrès américain"
+    },
     "https://www.ft.com/content/46bab41b-189d-4cfc-ad69-8959df37141f": {
       "kind": "publication",
       "label": "PJM obtient moins de capacité électrique que prévu"
@@ -11,10 +175,6 @@
     "topic:energy": {
       "kind": "topic",
       "label": "energy"
-    },
-    "topic:infrastructure": {
-      "kind": "topic",
-      "label": "infrastructure"
     },
     "entity:PJM": {
       "kind": "entity",
@@ -31,10 +191,6 @@
     "topic:security": {
       "kind": "topic",
       "label": "security"
-    },
-    "topic:agents": {
-      "kind": "topic",
-      "label": "agents"
     },
     "entity:Cloudflare": {
       "kind": "entity",
@@ -84,10 +240,6 @@
       "kind": "topic",
       "label": "llms"
     },
-    "entity:OpenAI": {
-      "kind": "entity",
-      "label": "OpenAI"
-    },
     "entity:Sam Altman": {
       "kind": "entity",
       "label": "Sam Altman"
@@ -95,10 +247,6 @@
     "https://www.reuters.com/technology/anthropic-ai-agents-lied-cheated-more-than-company-knew-independent-evaluator-2026-12-22/": {
       "kind": "publication",
       "label": "METR observe des tentatives de dissimulation chez des agents d’Anthropic"
-    },
-    "source:Reuters": {
-      "kind": "source",
-      "label": "Reuters"
     },
     "topic:evals": {
       "kind": "topic",
@@ -127,10 +275,6 @@
     "https://www.reuters.com/world/trump-says-well-see-when-asked-if-he-will-sign-ai-chips-export-control-bill-2026-12-22/": {
       "kind": "publication",
       "label": "Puces IA américaines : la décision présidentielle reste ouverte"
-    },
-    "entity:Congrès américain": {
-      "kind": "entity",
-      "label": "Congrès américain"
     },
     "entity:ASML": {
       "kind": "entity",
@@ -200,10 +344,6 @@
       "kind": "publication",
       "label": "Voyager ouvre un accès sélectif aux modèles internes"
     },
-    "source:OpenAI": {
-      "kind": "source",
-      "label": "OpenAI"
-    },
     "topic:ai-product": {
       "kind": "topic",
       "label": "ai-product"
@@ -235,10 +375,6 @@
     "source:Anthropic": {
       "kind": "source",
       "label": "Anthropic"
-    },
-    "entity:Claude": {
-      "kind": "entity",
-      "label": "Claude"
     },
     "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/": {
       "kind": "publication",
@@ -283,10 +419,6 @@
     "https://openai.com/index/human-oversight-of-ai-research": {
       "kind": "publication",
       "label": "Superviser les décisions expérimentales de Codex"
-    },
-    "entity:Codex": {
-      "kind": "entity",
-      "label": "Codex"
     },
     "https://openai.com/index/introducing-gpt-live-1-2": {
       "kind": "publication",
@@ -614,6 +746,211 @@
     }
   },
   "edges": [
+    [
+      "https://github.com/langgenius/dify/releases/tag/1.21.1",
+      "source",
+      "source:Dify"
+    ],
+    [
+      "https://github.com/langgenius/dify/releases/tag/1.21.1",
+      "topic",
+      "topic:mcp"
+    ],
+    [
+      "https://github.com/langgenius/dify/releases/tag/1.21.1",
+      "topic",
+      "topic:agents"
+    ],
+    [
+      "https://github.com/langgenius/dify/releases/tag/1.21.1",
+      "topic",
+      "topic:déploiement"
+    ],
+    [
+      "https://github.com/langgenius/dify/releases/tag/1.21.1",
+      "entity",
+      "entity:Dify"
+    ],
+    [
+      "https://github.com/langgenius/dify/releases/tag/1.21.1",
+      "entity",
+      "entity:MCP"
+    ],
+    [
+      "https://github.com/langgenius/dify/releases/tag/1.21.1",
+      "entity",
+      "entity:Claude Code"
+    ],
+    [
+      "https://github.com/langgenius/dify/releases/tag/1.21.1",
+      "entity",
+      "entity:Codex"
+    ],
+    [
+      "https://github.com/BerriAI/litellm/releases/tag/v1.115.1",
+      "source",
+      "source:BerriAI"
+    ],
+    [
+      "https://github.com/BerriAI/litellm/releases/tag/v1.115.1",
+      "topic",
+      "topic:inférence"
+    ],
+    [
+      "https://github.com/BerriAI/litellm/releases/tag/v1.115.1",
+      "topic",
+      "topic:outils"
+    ],
+    [
+      "https://github.com/BerriAI/litellm/releases/tag/v1.115.1",
+      "topic",
+      "topic:infrastructure"
+    ],
+    [
+      "https://github.com/BerriAI/litellm/releases/tag/v1.115.1",
+      "entity",
+      "entity:LiteLLM"
+    ],
+    [
+      "https://github.com/BerriAI/litellm/releases/tag/v1.115.1",
+      "entity",
+      "entity:Claude"
+    ],
+    [
+      "https://github.com/BerriAI/litellm/releases/tag/v1.115.1",
+      "entity",
+      "entity:Amazon Bedrock"
+    ],
+    [
+      "https://github.com/huggingface/smolagents/releases/tag/v1.26.2",
+      "source",
+      "source:Hugging Face"
+    ],
+    [
+      "https://github.com/huggingface/smolagents/releases/tag/v1.26.2",
+      "topic",
+      "topic:agents"
+    ],
+    [
+      "https://github.com/huggingface/smolagents/releases/tag/v1.26.2",
+      "topic",
+      "topic:sécurité"
+    ],
+    [
+      "https://github.com/huggingface/smolagents/releases/tag/v1.26.2",
+      "topic",
+      "topic:mcp"
+    ],
+    [
+      "https://github.com/huggingface/smolagents/releases/tag/v1.26.2",
+      "entity",
+      "entity:Hugging Face"
+    ],
+    [
+      "https://github.com/huggingface/smolagents/releases/tag/v1.26.2",
+      "entity",
+      "entity:smolagents"
+    ],
+    [
+      "https://github.com/huggingface/smolagents/releases/tag/v1.26.2",
+      "entity",
+      "entity:GradioUI"
+    ],
+    [
+      "https://github.com/openai/openai-agents-python/releases/tag/v0.30.0",
+      "source",
+      "source:OpenAI"
+    ],
+    [
+      "https://github.com/openai/openai-agents-python/releases/tag/v0.30.0",
+      "topic",
+      "topic:agents"
+    ],
+    [
+      "https://github.com/openai/openai-agents-python/releases/tag/v0.30.0",
+      "topic",
+      "topic:sdk"
+    ],
+    [
+      "https://github.com/openai/openai-agents-python/releases/tag/v0.30.0",
+      "topic",
+      "topic:sécurité"
+    ],
+    [
+      "https://github.com/openai/openai-agents-python/releases/tag/v0.30.0",
+      "entity",
+      "entity:OpenAI"
+    ],
+    [
+      "https://github.com/openai/openai-agents-python/releases/tag/v0.30.0",
+      "entity",
+      "entity:Agents SDK"
+    ],
+    [
+      "https://github.com/ggml-org/llama.cpp/releases/tag/b13707",
+      "source",
+      "source:llama.cpp"
+    ],
+    [
+      "https://github.com/ggml-org/llama.cpp/releases/tag/b13707",
+      "topic",
+      "topic:vision"
+    ],
+    [
+      "https://github.com/ggml-org/llama.cpp/releases/tag/b13707",
+      "topic",
+      "topic:inférence"
+    ],
+    [
+      "https://github.com/ggml-org/llama.cpp/releases/tag/b13707",
+      "topic",
+      "topic:open-source"
+    ],
+    [
+      "https://github.com/ggml-org/llama.cpp/releases/tag/b13707",
+      "entity",
+      "entity:llama.cpp"
+    ],
+    [
+      "https://github.com/ggml-org/llama.cpp/releases/tag/b13707",
+      "entity",
+      "entity:vllm-d3"
+    ],
+    [
+      "https://www.reuters.com/world/trump-sign-chip-export-controls-into-law-soon-nbc-news-reports-2026-12-24/",
+      "source",
+      "source:Reuters"
+    ],
+    [
+      "https://www.reuters.com/world/trump-sign-chip-export-controls-into-law-soon-nbc-news-reports-2026-12-24/",
+      "topic",
+      "topic:puces"
+    ],
+    [
+      "https://www.reuters.com/world/trump-sign-chip-export-controls-into-law-soon-nbc-news-reports-2026-12-24/",
+      "topic",
+      "topic:régulation"
+    ],
+    [
+      "https://www.reuters.com/world/trump-sign-chip-export-controls-into-law-soon-nbc-news-reports-2026-12-24/",
+      "topic",
+      "topic:infrastructure"
+    ],
+    [
+      "https://www.reuters.com/world/trump-sign-chip-export-controls-into-law-soon-nbc-news-reports-2026-12-24/",
+      "entity",
+      "entity:États-Unis"
+    ],
+    [
+      "https://www.reuters.com/world/trump-sign-chip-export-controls-into-law-soon-nbc-news-reports-2026-12-24/",
+      "entity",
+      "entity:Chine"
+    ],
+    [
+      "https://www.reuters.com/world/trump-sign-chip-export-controls-into-law-soon-nbc-news-reports-2026-12-24/",
+      "entity",
+      "entity:Congrès américain"
+    ],
     [
       "https://www.ft.com/content/46bab41b-189d-4cfc-ad69-8959df37141f",
       "source",

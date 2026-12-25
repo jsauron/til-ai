@@ -2,11 +2,84 @@
 
 Search counts cover logged domain targets only. Archive counts include all editions. Missing logs remain unknown.
 
+## 2026-12-25 · Web public FR et EN, du 2026-12-24T06:00:00Z inclus au 2026-12-25T06:00:00Z exclu. Sources primaires et presse, contrôles des prix et des protocoles le 2026-12-25.
+
+| Topic | Domains searched | Selected in search | Archived | Status |
+|---|---|---:|---:|---|
+| Anthropic | anthropic.com, platform.claude.com | 0 | 0 | Checked, none retained |
+| Google DeepMind | deepmind.google, blog.google, ai.google.dev | 0 | 0 | Checked, none retained |
+| Meta | about.fb.com, ai.meta.com | 0 | 0 | Checked, none retained |
+| Mistral et modèles ouverts | mistral.ai, huggingface.co, github.com | 0 | 0 | Checked, none retained |
+| OpenAI | openai.com, developers.openai.com, github.com | 0 | 0 | Checked, none retained |
+| adaptation | arxiv.org | 0 | 0 | Checked, none retained |
+| adaptation-study | thinkingmachines.ai | 0 | 0 | Checked, none retained |
+| agents | anthropic.com, openai.com | 3 | 22 | Selected |
+| agents de code et MCP | github.com, tbench.ai | 0 | 0 | Checked, none retained |
+| agi | arcprize.org, metr.org, anthropic.com, openai.com, deepmind.google | 0 | 5 | Checked, none retained |
+| ai-architecture | — | 0 | 0 | No search log |
+| ai-coding | — | 0 | 4 | No search log |
+| ai-product | — | 0 | 3 | No search log |
+| business | — | 0 | 4 | No search log |
+| coding | tbench.ai, anthropic.com, openai.com | 0 | 0 | Checked, none retained |
+| coûts | developers.openai.com, platform.claude.com, ai.google.dev | 0 | 0 | Checked, none retained |
+| embeddings | jina.ai, openai.com, arxiv.org | 0 | 0 | Checked, none retained |
+| energy | — | 0 | 2 | No search log |
+| evals | — | 0 | 16 | No search log |
+| fine-tuning | — | 0 | 1 | No search log |
+| fundamentals | — | 0 | 0 | No search log |
+| governance | — | 0 | 11 | No search log |
+| inference | — | 0 | 9 | No search log |
+| infrastructure | — | 2 | 6 | No search log |
+| llm | artificialanalysis.ai, arxiv.org, github.com | 0 | 1 | Checked, none retained |
+| llm-ops | — | 0 | 3 | No search log |
+| llms | — | 0 | 9 | No search log |
+| multimodal | — | 0 | 7 | No search log |
+| open-data | — | 0 | 1 | No search log |
+| open-weights | — | 0 | 1 | No search log |
+| puces et décisions publiques | reuters.com, whitehouse.gov | 0 | 0 | Checked, none retained |
+| rag | arxiv.org | 0 | 3 | Checked, none retained |
+| recherche | arxiv.org, nature.com, science.org | 0 | 0 | Checked, none retained |
+| research | — | 0 | 6 | No search log |
+| robotics | — | 0 | 1 | No search log |
+| security | — | 0 | 11 | No search log |
+| society | — | 0 | 1 | No search log |
+| speed | artificialanalysis.ai, openai.com | 0 | 0 | Checked, none retained |
+| sécurité | metr.org, lemonde.fr, github.com | 2 | 2 | Selected |
+| vision | benchcad.com, anthropic.com, openai.com | 1 | 1 | Selected |
+| world-models | — | 0 | 1 | No search log |
+| énergie | energy.gov, iea.org, ec.europa.eu | 0 | 0 | Checked, none retained |
+
+### Reviewed links
+
+- Selected · <https://github.com/langgenius/dify/releases/tag/1.21.1>
+- Selected · <https://github.com/huggingface/smolagents/releases/tag/v1.26.2>
+- Selected · <https://github.com/openai/openai-agents-python/releases/tag/v0.30.0>
+- Selected · <https://github.com/BerriAI/litellm/releases/tag/v1.115.1>
+- Selected · <https://github.com/ggml-org/llama.cpp/releases/tag/b13707>
+- Selected · <https://www.reuters.com/world/trump-sign-chip-export-controls-into-law-soon-nbc-news-reports-2026-12-24/>
+- Excluded · <https://developers.openai.com/api/docs/pricing>
+- Excluded · <https://ai.google.dev/gemini-api/docs/pricing#gemini-4-carbon>
+- Excluded · <https://platform.claude.com/docs/en/about-claude/pricing>
+- Excluded · <https://arcprize.org/leaderboard>
+- Excluded · <https://arcprize.org/results/anthropic-claude-opus-5-6>
+- Excluded · <https://arxiv.org/pdf/2610.33813>
+- Excluded · <https://arxiv.org/html/2106.09685v2>
+- Excluded · <https://arxiv.org/html/2612.30020v1>
+- Excluded · <https://artificialanalysis.ai/leaderboards/models>
+- Excluded · <https://arxiv.org/html/2412.19437v1>
+- Excluded · <https://thinkingmachines.ai/news/tinkerbench/>
+- Related · <https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6>
+- Excluded · <https://jina.ai/news/jina-embeddings-v5-1-omni-stronger-image-audio-and-video-embeddings-at-the-same-size/>
+- Excluded · <https://openai.com/index/introducing-gpt-5-2/>
+- Excluded · <https://openai.com/index/new-embedding-models-and-api-updates/>
+- Excluded · <https://openai.com/index/hello-gpt-4o/>
+- Excluded · <https://metr.org/time-horizons/>
+- Excluded · <https://www.anthropic.com/news/piloting-a-speed-limit>
 ## 2026-12-24 · Du 23 décembre à 06 h au 24 décembre 2026 à 06 h UTC, borne finale exclue. Les heures correspondent aux articles de presse, à la minute près.
 
 | Topic | Domains searched | Selected in search | Archived | Status |
 |---|---|---:|---:|---|
-| agents | thinkingmachines.ai, openai.com | 3 | 19 | Selected |
+| agents | thinkingmachines.ai, openai.com | 3 | 22 | Selected |
 | agi | arcprize.org | 0 | 5 | Checked, none retained |
 | ai-architecture | — | 0 | 0 | No search log |
 | ai-coding | — | 0 | 4 | No search log |
@@ -18,7 +91,7 @@ Search counts cover logged domain targets only. Archive counts include all editi
 | fundamentals | — | 0 | 0 | No search log |
 | governance | techcrunch.com | 1 | 11 | Selected |
 | inference | — | 0 | 9 | No search log |
-| infrastructure | — | 0 | 4 | No search log |
+| infrastructure | — | 0 | 6 | No search log |
 | llm-ops | — | 0 | 3 | No search log |
 | llms | — | 1 | 9 | No search log |
 | multimodal | — | 0 | 7 | No search log |
@@ -42,7 +115,7 @@ Search counts cover logged domain targets only. Archive counts include all editi
 
 | Topic | Domains searched | Selected in search | Archived | Status |
 |---|---|---:|---:|---|
-| agents | reuters.com, github.blog | 2 | 19 | Selected |
+| agents | reuters.com, github.blog | 2 | 22 | Selected |
 | agi | arcprize.org, metr.org | 0 | 5 | Checked, none retained |
 | ai-architecture | — | 0 | 0 | No search log |
 | ai-coding | — | 0 | 4 | No search log |
@@ -54,7 +127,7 @@ Search counts cover logged domain targets only. Archive counts include all editi
 | fundamentals | — | 0 | 0 | No search log |
 | governance | lemonde.fr, reuters.com | 2 | 11 | Selected |
 | inference | — | 0 | 9 | No search log |
-| infrastructure | — | 2 | 4 | No search log |
+| infrastructure | — | 2 | 6 | No search log |
 | llm-ops | — | 0 | 3 | No search log |
 | llms | mistral.ai, developers.openai.com, ai.google.dev, platform.claude.com | 1 | 9 | Selected |
 | multimodal | — | 0 | 7 | No search log |
@@ -78,7 +151,7 @@ Search counts cover logged domain targets only. Archive counts include all editi
 
 | Topic | Domains searched | Selected in search | Archived | Status |
 |---|---|---:|---:|---|
-| agents | — | 0 | 19 | No search log |
+| agents | — | 0 | 22 | No search log |
 | agi | metr.org, arcprize.org | 0 | 5 | Checked, none retained |
 | ai-architecture | — | 0 | 0 | No search log |
 | ai-coding | — | 0 | 4 | No search log |
@@ -90,7 +163,7 @@ Search counts cover logged domain targets only. Archive counts include all editi
 | fundamentals | — | 0 | 0 | No search log |
 | governance | — | 0 | 11 | No search log |
 | inference | — | 0 | 9 | No search log |
-| infrastructure | — | 0 | 4 | No search log |
+| infrastructure | — | 0 | 6 | No search log |
 | llm | anthropic.com, techcrunch.com | 1 | 1 | Selected |
 | llm-ops | — | 0 | 3 | No search log |
 | llms | — | 0 | 9 | No search log |
@@ -114,7 +187,7 @@ Search counts cover logged domain targets only. Archive counts include all editi
 
 | Topic | Domains searched | Selected in search | Archived | Status |
 |---|---|---:|---:|---|
-| agents | — | 1 | 19 | No search log |
+| agents | — | 1 | 22 | No search log |
 | agi | arcprize.org, metr.org | 0 | 5 | Checked, none retained |
 | ai-architecture | — | 0 | 0 | No search log |
 | ai-coding | — | 0 | 4 | No search log |
@@ -126,7 +199,7 @@ Search counts cover logged domain targets only. Archive counts include all editi
 | fundamentals | — | 0 | 0 | No search log |
 | governance | — | 0 | 11 | No search log |
 | inference | — | 0 | 9 | No search log |
-| infrastructure | — | 1 | 4 | No search log |
+| infrastructure | — | 1 | 6 | No search log |
 | llm-ops | — | 0 | 3 | No search log |
 | llms | — | 0 | 9 | No search log |
 | multimodal | — | 1 | 7 | No search log |

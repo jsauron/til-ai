@@ -843,6 +843,119 @@
       ],
       "source": "TechCrunch",
       "evidence": "Reported"
+    },
+    {
+      "title": "Dify 1.21.1 précise les droits MCP et change la reprise des workflows",
+      "url": "https://github.com/langgenius/dify/releases/tag/1.21.1",
+      "published_at": "2026-12-25T04:20:58Z",
+      "date": "2026-12-25",
+      "tags": [
+        "mcp",
+        "agents",
+        "déploiement"
+      ],
+      "score": 94,
+      "source": "Dify",
+      "evidence": "Official",
+      "entities": [
+        "Dify",
+        "MCP",
+        "Claude Code",
+        "Codex"
+      ]
+    },
+    {
+      "title": "smolagents 1.26.2 isole les sessions GradioUI",
+      "url": "https://github.com/huggingface/smolagents/releases/tag/v1.26.2",
+      "published_at": "2026-12-24T09:12:52Z",
+      "date": "2026-12-24",
+      "tags": [
+        "agents",
+        "sécurité",
+        "mcp"
+      ],
+      "score": 92,
+      "source": "Hugging Face",
+      "evidence": "Official",
+      "entities": [
+        "Hugging Face",
+        "smolagents",
+        "GradioUI"
+      ]
+    },
+    {
+      "title": "OpenAI Agents Python 0.30.0 modifie les contrôles d’entrée",
+      "url": "https://github.com/openai/openai-agents-python/releases/tag/v0.30.0",
+      "published_at": "2026-12-24T08:30:07Z",
+      "date": "2026-12-24",
+      "tags": [
+        "agents",
+        "sdk",
+        "sécurité"
+      ],
+      "score": 90,
+      "source": "OpenAI",
+      "evidence": "Official",
+      "entities": [
+        "OpenAI",
+        "Agents SDK"
+      ]
+    },
+    {
+      "title": "LiteLLM 1.115.1 corrige une erreur de signature avec Claude",
+      "url": "https://github.com/BerriAI/litellm/releases/tag/v1.115.1",
+      "published_at": "2026-12-25T02:10:08Z",
+      "date": "2026-12-25",
+      "tags": [
+        "inférence",
+        "outils",
+        "infrastructure"
+      ],
+      "score": 85,
+      "source": "BerriAI",
+      "evidence": "Official",
+      "entities": [
+        "LiteLLM",
+        "Claude",
+        "Amazon Bedrock"
+      ]
+    },
+    {
+      "title": "llama.cpp b13707 lit des vidéos avec vllm-d3",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13707",
+      "published_at": "2026-12-24T23:19:03Z",
+      "date": "2026-12-24",
+      "tags": [
+        "vision",
+        "inférence",
+        "open-source"
+      ],
+      "score": 78,
+      "source": "llama.cpp",
+      "evidence": "Official",
+      "entities": [
+        "llama.cpp",
+        "vllm-d3"
+      ]
+    },
+    {
+      "title": "Puces IA et Chine, Donald Trump annonce son intention de signer",
+      "url": "https://www.reuters.com/world/trump-sign-chip-export-controls-into-law-soon-nbc-news-reports-2026-12-24/",
+      "published_at": "2026-12-24T17:56:42Z",
+      "date": "2026-12-24",
+      "tags": [
+        "puces",
+        "régulation",
+        "infrastructure"
+      ],
+      "score": 81,
+      "source": "Reuters",
+      "evidence": "Reported",
+      "entities": [
+        "États-Unis",
+        "Chine",
+        "Congrès américain"
+      ]
     }
   ],
   "urls": [
@@ -904,7 +1017,13 @@
     "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
     "https://www.lemonde.fr/pixels/article/2026/12/23/cyberattaques-en-serie-derriere-la-flambee-des-fuites-de-donnees-des-outils-d-attaque-par-ia-massivement-utilises_6824871_4408996.html",
     "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
-    "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"
+    "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+    "https://github.com/langgenius/dify/releases/tag/1.21.1",
+    "https://github.com/huggingface/smolagents/releases/tag/v1.26.2",
+    "https://github.com/openai/openai-agents-python/releases/tag/v0.30.0",
+    "https://github.com/BerriAI/litellm/releases/tag/v1.115.1",
+    "https://github.com/ggml-org/llama.cpp/releases/tag/b13707",
+    "https://www.reuters.com/world/trump-sign-chip-export-controls-into-law-soon-nbc-news-reports-2026-12-24/"
   ],
   "last_success": null
 }

@@ -494,5 +494,592 @@
         }
       ]
     }
+  },
+  "2026-12-25": {
+    "scope": "Web public FR et EN, du 2026-12-24T06:00:00Z inclus au 2026-12-25T06:00:00Z exclu. Sources primaires et presse, contrôles des prix et des protocoles le 2026-12-25.",
+    "queries": {
+      "OpenAI": [
+        "openai.com",
+        "developers.openai.com",
+        "github.com"
+      ],
+      "Anthropic": [
+        "anthropic.com",
+        "platform.claude.com"
+      ],
+      "Google DeepMind": [
+        "deepmind.google",
+        "blog.google",
+        "ai.google.dev"
+      ],
+      "Meta": [
+        "about.fb.com",
+        "ai.meta.com"
+      ],
+      "Mistral et modèles ouverts": [
+        "mistral.ai",
+        "huggingface.co",
+        "github.com"
+      ],
+      "recherche": [
+        "arxiv.org",
+        "nature.com",
+        "science.org"
+      ],
+      "agents de code et MCP": [
+        "github.com",
+        "tbench.ai"
+      ],
+      "sécurité": [
+        "metr.org",
+        "lemonde.fr",
+        "github.com"
+      ],
+      "puces et décisions publiques": [
+        "reuters.com",
+        "whitehouse.gov"
+      ],
+      "énergie": [
+        "energy.gov",
+        "iea.org",
+        "ec.europa.eu"
+      ],
+      "coûts": [
+        "developers.openai.com",
+        "platform.claude.com",
+        "ai.google.dev"
+      ],
+      "agi": [
+        "arcprize.org",
+        "metr.org",
+        "anthropic.com",
+        "openai.com",
+        "deepmind.google"
+      ],
+      "adaptation": [
+        "arxiv.org"
+      ],
+      "rag": [
+        "arxiv.org"
+      ],
+      "llm": [
+        "artificialanalysis.ai",
+        "arxiv.org",
+        "github.com"
+      ],
+      "adaptation-study": [
+        "thinkingmachines.ai"
+      ],
+      "agents": [
+        "anthropic.com",
+        "openai.com"
+      ],
+      "coding": [
+        "tbench.ai",
+        "anthropic.com",
+        "openai.com"
+      ],
+      "vision": [
+        "benchcad.com",
+        "anthropic.com",
+        "openai.com"
+      ],
+      "embeddings": [
+        "jina.ai",
+        "openai.com",
+        "arxiv.org"
+      ],
+      "speed": [
+        "artificialanalysis.ai",
+        "openai.com"
+      ]
+    },
+    "candidates": [
+      "https://github.com/langgenius/dify/releases/tag/1.21.1",
+      "https://github.com/huggingface/smolagents/releases/tag/v1.26.2",
+      "https://github.com/openai/openai-agents-python/releases/tag/v0.30.0",
+      "https://github.com/BerriAI/litellm/releases/tag/v1.115.1",
+      "https://github.com/ggml-org/llama.cpp/releases/tag/b13707",
+      "https://www.reuters.com/world/trump-sign-chip-export-controls-into-law-soon-nbc-news-reports-2026-12-24/",
+      "https://developers.openai.com/api/docs/pricing",
+      "https://ai.google.dev/gemini-api/docs/pricing#gemini-4-carbon",
+      "https://platform.claude.com/docs/en/about-claude/pricing",
+      "https://arcprize.org/leaderboard",
+      "https://arcprize.org/results/anthropic-claude-opus-5-6",
+      "https://arxiv.org/pdf/2610.33813",
+      "https://arxiv.org/html/2106.09685v2",
+      "https://arxiv.org/html/2612.30020v1",
+      "https://artificialanalysis.ai/leaderboards/models",
+      "https://arxiv.org/html/2412.19437v1",
+      "https://thinkingmachines.ai/news/tinkerbench/",
+      "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "https://jina.ai/news/jina-embeddings-v5-1-omni-stronger-image-audio-and-video-embeddings-at-the-same-size/",
+      "https://openai.com/index/introducing-gpt-5-2/",
+      "https://openai.com/index/new-embedding-models-and-api-updates/",
+      "https://openai.com/index/hello-gpt-4o/",
+      "https://metr.org/time-horizons/",
+      "https://www.anthropic.com/news/piloting-a-speed-limit"
+    ],
+    "cutoff": "2026-12-25T06:00:00Z",
+    "highlights": [
+      "Dify 1.21.1 permet de limiter un client MCP à la lecture et impose un ordre de migration pour les workflows en pause.",
+      "smolagents 1.26.2 sépare la mémoire, les fichiers et l’exécuteur de chaque session GradioUI.",
+      "OpenAI Agents Python 0.30.0 permet de choisir le format transmis aux contrôles initiaux et corrige la reprise avant un transfert entre agents."
+    ],
+    "benchmark_gaps": {},
+    "benchmark_snapshot": {
+      "adaptation": [
+        {
+          "lab": "Thinking Machines Lab",
+          "url": "https://thinkingmachines.ai/news/tinkerbench/",
+          "date": "2026-12-18",
+          "checked": "2026-12-25",
+          "protocol": "TinkerBench · Pareto lift sur 100 · 250 $ · 3 essais",
+          "rows": [
+            [
+              "GPT-6.3 Astra · Codex",
+              31.4
+            ],
+            [
+              "Fable 5.2 · Claude Code",
+              28.7
+            ],
+            [
+              "Opus 5.5 · Claude Code",
+              26.9
+            ],
+            [
+              "GPT-6.2 Astra · Codex",
+              24.6
+            ],
+            [
+              "Gemini 4 Neon · Antigravity",
+              24.2
+            ],
+            [
+              "GPT-6.2 Sol · Codex",
+              19.7
+            ],
+            [
+              "Gemini 4 Carbon · Antigravity",
+              18.2
+            ],
+            [
+              "Haiku 5.5 · Claude Code",
+              16.5
+            ],
+            [
+              "Kimi K3.1 Pro · Kimi Code",
+              12.4
+            ],
+            [
+              "Amazon Ergo 1.0 · OpenCode",
+              11.4
+            ],
+            [
+              "Sonnet 5 · Claude Code",
+              11.2
+            ],
+            [
+              "DeepSeek V4.1 Flash 1214 · OpenCode",
+              11.1
+            ],
+            [
+              "Inkling 2 Small · OpenCode",
+              11.0
+            ]
+          ]
+        }
+      ],
+      "agents": [
+        {
+          "title": "Agents IA",
+          "protocol": "AutomationBench 1.5 · Tâches métier réussies (%)",
+          "lab": "Anthropic",
+          "date": "2026-12-21",
+          "checked": "2026-12-25",
+          "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+          "rows": [
+            [
+              "Claude Opus 5.6",
+              63
+            ],
+            [
+              "Claude Sonnet 5.6",
+              50
+            ],
+            [
+              "GPT-6.3 Astra",
+              45
+            ],
+            [
+              "Gemini 4 Neon",
+              71
+            ],
+            [
+              "Gemini Helium",
+              52
+            ]
+          ],
+          "note": "Tableau « Latest » de l’éditeur, aux niveaux d’effort publiés. Le test porte sur des processus métier, pas sur la seule assistance client."
+        },
+        {
+          "title": "Agents IA",
+          "protocol": "Tau2-bench Retail · Assistance client en plusieurs échanges (%)",
+          "lab": "OpenAI",
+          "date": "2025-12-11",
+          "checked": "2026-12-25",
+          "url": "https://openai.com/index/introducing-gpt-5-2/",
+          "rows": [
+            [
+              "GPT-5.2 Thinking",
+              82
+            ],
+            [
+              "GPT-5.1 Thinking",
+              77.9
+            ]
+          ]
+        }
+      ],
+      "coding": [
+        {
+          "title": "Code",
+          "protocol": "Terminal-Bench 4.1 · Tâches réussies dans un terminal (%)",
+          "lab": "Anthropic",
+          "date": "2026-12-21",
+          "checked": "2026-12-25",
+          "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+          "rows": [
+            [
+              "Claude Opus 5.6",
+              73
+            ],
+            [
+              "Claude Sonnet 5.6",
+              67.9
+            ],
+            [
+              "GPT-6.3 Astra",
+              67.3
+            ],
+            [
+              "Gemini 4 Neon",
+              65.2
+            ],
+            [
+              "Gemini Helium",
+              60
+            ]
+          ],
+          "note": "Tableau « Latest » de l’éditeur, aux niveaux d’effort publiés. Le résultat dépend aussi des outils et de l’environnement de l’agent."
+        },
+        {
+          "title": "Code",
+          "protocol": "SWE-bench Verified · Problèmes résolus (%)",
+          "lab": "OpenAI",
+          "date": "2025-12-11",
+          "checked": "2026-12-25",
+          "url": "https://openai.com/index/introducing-gpt-5-2/",
+          "rows": [
+            [
+              "GPT-5.2 Thinking",
+              80
+            ],
+            [
+              "GPT-5.1 Thinking",
+              76.3
+            ]
+          ]
+        }
+      ],
+      "vision": [
+        {
+          "title": "Multimodal",
+          "protocol": "BenchCAD 2.1 · Raisonnement visuel avec outils (%)",
+          "lab": "Anthropic",
+          "date": "2026-12-21",
+          "checked": "2026-12-25",
+          "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+          "rows": [
+            [
+              "Claude Opus 5.6",
+              91.4
+            ],
+            [
+              "Claude Sonnet 5.6",
+              82
+            ]
+          ],
+          "note": "Tableau « Latest » de l’éditeur, aux niveaux d’effort publiés. Seuls deux scores sont publiés dans cette sélection. Une valeur absente ne vaut jamais zéro."
+        },
+        {
+          "title": "Multimodal",
+          "protocol": "CharXiv · Raisonnement sur figures sans outils (%)",
+          "lab": "OpenAI",
+          "date": "2025-12-11",
+          "checked": "2026-12-25",
+          "url": "https://openai.com/index/introducing-gpt-5-2/",
+          "rows": [
+            [
+              "GPT-5.2 Thinking",
+              82.1
+            ],
+            [
+              "GPT-5.1 Thinking",
+              67
+            ]
+          ]
+        }
+      ],
+      "embeddings": [
+        {
+          "title": "Embeddings",
+          "protocol": "MTEB Multilingual v2 · Texte, moyenne sur 131 tâches",
+          "lab": "Jina AI",
+          "date": "2026-12-19",
+          "checked": "2026-12-25",
+          "url": "https://jina.ai/news/jina-embeddings-v5-1-omni-stronger-image-audio-and-video-embeddings-at-the-same-size/",
+          "rows": [
+            [
+              "Jina v5.1 omni small",
+              67.1
+            ],
+            [
+              "Jina v5.1 omni nano",
+              65.5
+            ],
+            [
+              "Jina v5 omni small",
+              67
+            ],
+            [
+              "Jina v5 omni nano",
+              65.5
+            ],
+            [
+              "EmbeddingGemma 2",
+              60.5
+            ],
+            [
+              "BidirLM-Omni-2.5B-Embedding",
+              63.5
+            ],
+            [
+              "LCO-Embedding-Omni-3B",
+              57.4
+            ],
+            [
+              "Ovis-Omni-Embedding-3B",
+              60.2
+            ],
+            [
+              "LCO-Embedding-Omni-7B",
+              59.5
+            ],
+            [
+              "e5-omni-7B",
+              58.1
+            ]
+          ],
+          "note": "Colonne texte du premier tableau de Jina AI. Les résultats audio, image et vidéo restent séparés."
+        },
+        {
+          "title": "Embeddings",
+          "protocol": "MTEB · Score moyen sur les tâches en anglais",
+          "lab": "OpenAI",
+          "date": "2024-01-25",
+          "checked": "2026-12-25",
+          "url": "https://openai.com/index/new-embedding-models-and-api-updates/",
+          "rows": [
+            [
+              "text-embedding-3-large",
+              64.6
+            ],
+            [
+              "text-embedding-3-small",
+              62.3
+            ],
+            [
+              "text-embedding-ada-002",
+              61
+            ]
+          ]
+        }
+      ],
+      "speed": [
+        {
+          "title": "Vitesse",
+          "protocol": "Artificial Analysis · Durée par tâche (min) · Plus court = mieux",
+          "lab": "Artificial Analysis",
+          "date": "2026-12-25",
+          "checked": "2026-12-25",
+          "url": "https://artificialanalysis.ai/leaderboards/models",
+          "rows": [
+            [
+              "Claude Opus 5.6 Max",
+              26.6
+            ],
+            [
+              "Claude Fable 5.2 Max",
+              51.8
+            ],
+            [
+              "GPT-6.3 Astra Max",
+              18.9
+            ],
+            [
+              "Gemini 4 Neon Xhigh",
+              20.7
+            ],
+            [
+              "Claude Sonnet 5.6 Max",
+              22.0
+            ],
+            [
+              "Gemini 4 Carbon High",
+              29.5
+            ],
+            [
+              "Gemini Helium Xhigh",
+              11.9
+            ],
+            [
+              "GPT-6.2 Sol Max",
+              12.1
+            ],
+            [
+              "Gemini 4 Hydrogen Xhigh",
+              14.0
+            ],
+            [
+              "GPT-6.1 Terra Max",
+              17.8
+            ]
+          ],
+          "note": "Même sélection pour LLM et Vitesse, les dix premiers modèles du tableau « Current » par indice le jour du relevé. Configuration « Default Fallback » pour Claude. Le classement porte sur la durée de la tâche entière, pas sur le débit de génération. Une barre plus courte correspond à un temps plus faible.",
+          "live": true,
+          "unit": " min",
+          "lower_is_better": true
+        },
+        {
+          "title": "Vitesse",
+          "protocol": "API · Vitesse relative annoncée (GPT-4 Turbo = 1×)",
+          "lab": "OpenAI",
+          "date": "2024-05-13",
+          "checked": "2026-12-25",
+          "url": "https://openai.com/index/hello-gpt-4o/",
+          "rows": [
+            [
+              "GPT-4o",
+              2
+            ],
+            [
+              "GPT-4 Turbo",
+              1
+            ]
+          ]
+        }
+      ],
+      "lora": [
+        {
+          "title": "LoRA et entraînement complet",
+          "protocol": "Aegis 2.0 · Exactitude équilibrée (%) · 29 095 exemples",
+          "lab": "Alderete et al.",
+          "date": "2026-10-24",
+          "checked": "2026-12-25",
+          "url": "https://arxiv.org/pdf/2610.33813",
+          "rows": [
+            [
+              "Décodeur tête · LoRA",
+              78
+            ],
+            [
+              "Décodeur tête · complet",
+              80.8
+            ],
+            [
+              "Verdict · LoRA",
+              78.7
+            ],
+            [
+              "Verdict · complet",
+              81.3
+            ],
+            [
+              "Verdict motivé · LoRA",
+              82.7
+            ],
+            [
+              "Verdict motivé · complet",
+              82.6
+            ],
+            [
+              "Encodeur tête · LoRA",
+              82.6
+            ],
+            [
+              "Encodeur tête · complet",
+              84.6
+            ]
+          ],
+          "note": "Prépublication, tableau 2, lignes 1 à 8. Comparer les deux entraînements à format identique. Les moyennes portent sur 9 ou 15 initialisations. Un écart de 0,1 point ne suffit pas à départager les méthodes."
+        }
+      ],
+      "llm": [
+        {
+          "title": "LLM",
+          "protocol": "Artificial Analysis Intelligence Index · Points",
+          "lab": "Artificial Analysis",
+          "date": "2026-12-25",
+          "checked": "2026-12-25",
+          "url": "https://artificialanalysis.ai/leaderboards/models",
+          "rows": [
+            [
+              "Claude Opus 5.6 Max",
+              65
+            ],
+            [
+              "Claude Fable 5.2 Max",
+              62
+            ],
+            [
+              "GPT-6.3 Astra Max",
+              61
+            ],
+            [
+              "Gemini 4 Neon Xhigh",
+              59
+            ],
+            [
+              "Claude Sonnet 5.6 Max",
+              59
+            ],
+            [
+              "Gemini 4 Carbon High",
+              55
+            ],
+            [
+              "Gemini Helium Xhigh",
+              55
+            ],
+            [
+              "GPT-6.2 Sol Max",
+              54
+            ],
+            [
+              "Gemini 4 Hydrogen Xhigh",
+              51
+            ],
+            [
+              "GPT-6.1 Terra Max",
+              47
+            ]
+          ],
+          "note": "Même sélection pour LLM et Vitesse, les dix premiers modèles du tableau « Current » par indice le jour du relevé. Configuration « Default Fallback » pour Claude. Le score agrège plusieurs tâches.",
+          "live": true
+        }
+      ]
+    }
   }
 }
