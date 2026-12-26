@@ -68,6 +68,142 @@
       "kind": "entity",
       "label": "Amazon Bedrock"
     },
+    "https://github.com/vllm-project/vllm/releases/tag/v0.36.0": {
+      "kind": "publication",
+      "label": "vLLM 0.36.0 étend la prise en charge de Qwen4 MoE"
+    },
+    "source:vLLM": {
+      "kind": "source",
+      "label": "vLLM"
+    },
+    "topic:modèles ouverts": {
+      "kind": "topic",
+      "label": "modèles ouverts"
+    },
+    "topic:GPU": {
+      "kind": "topic",
+      "label": "GPU"
+    },
+    "entity:vLLM": {
+      "kind": "entity",
+      "label": "vLLM"
+    },
+    "entity:Qwen4 MoE": {
+      "kind": "entity",
+      "label": "Qwen4 MoE"
+    },
+    "entity:NVIDIA": {
+      "kind": "entity",
+      "label": "NVIDIA"
+    },
+    "entity:AMD": {
+      "kind": "entity",
+      "label": "AMD"
+    },
+    "entity:Intel": {
+      "kind": "entity",
+      "label": "Intel"
+    },
+    "https://github.com/ggml-org/llama.cpp/releases/tag/b13714": {
+      "kind": "publication",
+      "label": "llama.cpp b13714 accélère surtout la lecture du prompt sur Adreno"
+    },
+    "source:ggml-org": {
+      "kind": "source",
+      "label": "ggml-org"
+    },
+    "topic:OpenCL": {
+      "kind": "topic",
+      "label": "OpenCL"
+    },
+    "topic:embarqué": {
+      "kind": "topic",
+      "label": "embarqué"
+    },
+    "entity:llama.cpp": {
+      "kind": "entity",
+      "label": "llama.cpp"
+    },
+    "entity:Qwen4": {
+      "kind": "entity",
+      "label": "Qwen4"
+    },
+    "entity:Qualcomm Adreno": {
+      "kind": "entity",
+      "label": "Qualcomm Adreno"
+    },
+    "https://github.com/QwenLM/qwen-code/releases/tag/bun-aot-preview-v0.31.1": {
+      "kind": "publication",
+      "label": "Qwen Code teste des binaires autonomes sur ARM64"
+    },
+    "source:QwenLM": {
+      "kind": "source",
+      "label": "QwenLM"
+    },
+    "topic:agents de code": {
+      "kind": "topic",
+      "label": "agents de code"
+    },
+    "topic:CLI": {
+      "kind": "topic",
+      "label": "CLI"
+    },
+    "topic:ARM64": {
+      "kind": "topic",
+      "label": "ARM64"
+    },
+    "entity:Qwen Code": {
+      "kind": "entity",
+      "label": "Qwen Code"
+    },
+    "entity:Bun": {
+      "kind": "entity",
+      "label": "Bun"
+    },
+    "https://github.com/openclaw/openclaw/releases/tag/v2026.12.24-beta.1": {
+      "kind": "publication",
+      "label": "OpenClaw teste la restauration des conversations après un échec"
+    },
+    "source:OpenClaw": {
+      "kind": "source",
+      "label": "OpenClaw"
+    },
+    "topic:fiabilité": {
+      "kind": "topic",
+      "label": "fiabilité"
+    },
+    "topic:bêta": {
+      "kind": "topic",
+      "label": "bêta"
+    },
+    "entity:OpenClaw": {
+      "kind": "entity",
+      "label": "OpenClaw"
+    },
+    "https://www.theguardian.com/us-news/2026/dec/25/new-york-kathy-hochul-datacenters": {
+      "kind": "publication",
+      "label": "New York prolonge le moratoire sur les grands centres de données"
+    },
+    "source:The Guardian": {
+      "kind": "source",
+      "label": "The Guardian"
+    },
+    "topic:énergie": {
+      "kind": "topic",
+      "label": "énergie"
+    },
+    "topic:décision publique": {
+      "kind": "topic",
+      "label": "décision publique"
+    },
+    "entity:État de New York": {
+      "kind": "entity",
+      "label": "État de New York"
+    },
+    "entity:Kristen Gonzalez": {
+      "kind": "entity",
+      "label": "Kristen Gonzalez"
+    },
     "https://github.com/huggingface/smolagents/releases/tag/v1.26.2": {
       "kind": "publication",
       "label": "smolagents 1.26.2 isole les sessions GradioUI"
@@ -127,10 +263,6 @@
     "topic:open-source": {
       "kind": "topic",
       "label": "open-source"
-    },
-    "entity:llama.cpp": {
-      "kind": "entity",
-      "label": "llama.cpp"
     },
     "entity:vllm-d3": {
       "kind": "entity",
@@ -620,10 +752,6 @@
       "kind": "publication",
       "label": "vLLM 0.35.0 et la maintenance du serveur d’inférence"
     },
-    "source:vLLM": {
-      "kind": "source",
-      "label": "vLLM"
-    },
     "topic:llm-ops": {
       "kind": "topic",
       "label": "llm-ops"
@@ -820,6 +948,171 @@
       "https://github.com/BerriAI/litellm/releases/tag/v1.115.1",
       "entity",
       "entity:Amazon Bedrock"
+    ],
+    [
+      "https://github.com/vllm-project/vllm/releases/tag/v0.36.0",
+      "source",
+      "source:vLLM"
+    ],
+    [
+      "https://github.com/vllm-project/vllm/releases/tag/v0.36.0",
+      "topic",
+      "topic:inférence"
+    ],
+    [
+      "https://github.com/vllm-project/vllm/releases/tag/v0.36.0",
+      "topic",
+      "topic:modèles ouverts"
+    ],
+    [
+      "https://github.com/vllm-project/vllm/releases/tag/v0.36.0",
+      "topic",
+      "topic:GPU"
+    ],
+    [
+      "https://github.com/vllm-project/vllm/releases/tag/v0.36.0",
+      "entity",
+      "entity:vLLM"
+    ],
+    [
+      "https://github.com/vllm-project/vllm/releases/tag/v0.36.0",
+      "entity",
+      "entity:Qwen4 MoE"
+    ],
+    [
+      "https://github.com/vllm-project/vllm/releases/tag/v0.36.0",
+      "entity",
+      "entity:NVIDIA"
+    ],
+    [
+      "https://github.com/vllm-project/vllm/releases/tag/v0.36.0",
+      "entity",
+      "entity:AMD"
+    ],
+    [
+      "https://github.com/vllm-project/vllm/releases/tag/v0.36.0",
+      "entity",
+      "entity:Intel"
+    ],
+    [
+      "https://github.com/ggml-org/llama.cpp/releases/tag/b13714",
+      "source",
+      "source:ggml-org"
+    ],
+    [
+      "https://github.com/ggml-org/llama.cpp/releases/tag/b13714",
+      "topic",
+      "topic:inférence"
+    ],
+    [
+      "https://github.com/ggml-org/llama.cpp/releases/tag/b13714",
+      "topic",
+      "topic:OpenCL"
+    ],
+    [
+      "https://github.com/ggml-org/llama.cpp/releases/tag/b13714",
+      "topic",
+      "topic:embarqué"
+    ],
+    [
+      "https://github.com/ggml-org/llama.cpp/releases/tag/b13714",
+      "entity",
+      "entity:llama.cpp"
+    ],
+    [
+      "https://github.com/ggml-org/llama.cpp/releases/tag/b13714",
+      "entity",
+      "entity:Qwen4"
+    ],
+    [
+      "https://github.com/ggml-org/llama.cpp/releases/tag/b13714",
+      "entity",
+      "entity:Qualcomm Adreno"
+    ],
+    [
+      "https://github.com/QwenLM/qwen-code/releases/tag/bun-aot-preview-v0.31.1",
+      "source",
+      "source:QwenLM"
+    ],
+    [
+      "https://github.com/QwenLM/qwen-code/releases/tag/bun-aot-preview-v0.31.1",
+      "topic",
+      "topic:agents de code"
+    ],
+    [
+      "https://github.com/QwenLM/qwen-code/releases/tag/bun-aot-preview-v0.31.1",
+      "topic",
+      "topic:CLI"
+    ],
+    [
+      "https://github.com/QwenLM/qwen-code/releases/tag/bun-aot-preview-v0.31.1",
+      "topic",
+      "topic:ARM64"
+    ],
+    [
+      "https://github.com/QwenLM/qwen-code/releases/tag/bun-aot-preview-v0.31.1",
+      "entity",
+      "entity:Qwen Code"
+    ],
+    [
+      "https://github.com/QwenLM/qwen-code/releases/tag/bun-aot-preview-v0.31.1",
+      "entity",
+      "entity:Bun"
+    ],
+    [
+      "https://github.com/openclaw/openclaw/releases/tag/v2026.12.24-beta.1",
+      "source",
+      "source:OpenClaw"
+    ],
+    [
+      "https://github.com/openclaw/openclaw/releases/tag/v2026.12.24-beta.1",
+      "topic",
+      "topic:agents"
+    ],
+    [
+      "https://github.com/openclaw/openclaw/releases/tag/v2026.12.24-beta.1",
+      "topic",
+      "topic:fiabilité"
+    ],
+    [
+      "https://github.com/openclaw/openclaw/releases/tag/v2026.12.24-beta.1",
+      "topic",
+      "topic:bêta"
+    ],
+    [
+      "https://github.com/openclaw/openclaw/releases/tag/v2026.12.24-beta.1",
+      "entity",
+      "entity:OpenClaw"
+    ],
+    [
+      "https://www.theguardian.com/us-news/2026/dec/25/new-york-kathy-hochul-datacenters",
+      "source",
+      "source:The Guardian"
+    ],
+    [
+      "https://www.theguardian.com/us-news/2026/dec/25/new-york-kathy-hochul-datacenters",
+      "topic",
+      "topic:énergie"
+    ],
+    [
+      "https://www.theguardian.com/us-news/2026/dec/25/new-york-kathy-hochul-datacenters",
+      "topic",
+      "topic:infrastructure"
+    ],
+    [
+      "https://www.theguardian.com/us-news/2026/dec/25/new-york-kathy-hochul-datacenters",
+      "topic",
+      "topic:décision publique"
+    ],
+    [
+      "https://www.theguardian.com/us-news/2026/dec/25/new-york-kathy-hochul-datacenters",
+      "entity",
+      "entity:État de New York"
+    ],
+    [
+      "https://www.theguardian.com/us-news/2026/dec/25/new-york-kathy-hochul-datacenters",
+      "entity",
+      "entity:Kristen Gonzalez"
     ],
     [
       "https://github.com/huggingface/smolagents/releases/tag/v1.26.2",

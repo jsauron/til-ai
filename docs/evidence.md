@@ -14,6 +14,11 @@
 |---|---|---|
 | 2026-12-25 | [Dify 1.21.1 précise les droits MCP et change la reprise des workflows](https://github.com/langgenius/dify/releases/tag/1.21.1) | Official | mcp, agents, déploiement |
 | 2026-12-25 | [LiteLLM 1.115.1 corrige une erreur de signature avec Claude](https://github.com/BerriAI/litellm/releases/tag/v1.115.1) | Official | inférence, outils, infrastructure |
+| 2026-12-25 | [vLLM 0.36.0 étend la prise en charge de Qwen4 MoE](https://github.com/vllm-project/vllm/releases/tag/v0.36.0) | Official | inférence, modèles ouverts, GPU |
+| 2026-12-25 | [llama.cpp b13714 accélère surtout la lecture du prompt sur Adreno](https://github.com/ggml-org/llama.cpp/releases/tag/b13714) | Official | inférence, OpenCL, embarqué |
+| 2026-12-25 | [Qwen Code teste des binaires autonomes sur ARM64](https://github.com/QwenLM/qwen-code/releases/tag/bun-aot-preview-v0.31.1) | Official | agents de code, CLI, ARM64 |
+| 2026-12-25 | [OpenClaw teste la restauration des conversations après un échec](https://github.com/openclaw/openclaw/releases/tag/v2026.12.24-beta.1) | Official | agents, fiabilité, bêta |
+| 2026-12-25 | [New York prolonge le moratoire sur les grands centres de données](https://www.theguardian.com/us-news/2026/dec/25/new-york-kathy-hochul-datacenters) | Reported | énergie, infrastructure, décision publique |
 | 2026-12-24 | [smolagents 1.26.2 isole les sessions GradioUI](https://github.com/huggingface/smolagents/releases/tag/v1.26.2) | Official | agents, sécurité, mcp |
 | 2026-12-24 | [OpenAI Agents Python 0.30.0 modifie les contrôles d’entrée](https://github.com/openai/openai-agents-python/releases/tag/v0.30.0) | Official | agents, sdk, sécurité |
 | 2026-12-24 | [llama.cpp b13707 lit des vidéos avec vllm-d3](https://github.com/ggml-org/llama.cpp/releases/tag/b13707) | Official | vision, inférence, open-source |

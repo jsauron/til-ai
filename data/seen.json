@@ -956,6 +956,99 @@
         "Chine",
         "Congrès américain"
       ]
+    },
+    {
+      "title": "vLLM 0.36.0 étend la prise en charge de Qwen4 MoE",
+      "url": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0",
+      "published_at": "2026-12-25T10:21:00Z",
+      "date": "2026-12-25",
+      "tags": [
+        "inférence",
+        "modèles ouverts",
+        "GPU"
+      ],
+      "score": 90,
+      "source": "vLLM",
+      "evidence": "Official",
+      "entities": [
+        "vLLM",
+        "Qwen4 MoE",
+        "NVIDIA",
+        "AMD",
+        "Intel"
+      ]
+    },
+    {
+      "title": "llama.cpp b13714 accélère surtout la lecture du prompt sur Adreno",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13714",
+      "published_at": "2026-12-25T21:42:00Z",
+      "date": "2026-12-25",
+      "tags": [
+        "inférence",
+        "OpenCL",
+        "embarqué"
+      ],
+      "score": 86,
+      "source": "ggml-org",
+      "evidence": "Official",
+      "entities": [
+        "llama.cpp",
+        "Qwen4",
+        "Qualcomm Adreno"
+      ]
+    },
+    {
+      "title": "Qwen Code teste des binaires autonomes sur ARM64",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/bun-aot-preview-v0.31.1",
+      "published_at": "2026-12-25T16:06:00Z",
+      "date": "2026-12-25",
+      "tags": [
+        "agents de code",
+        "CLI",
+        "ARM64"
+      ],
+      "score": 79,
+      "source": "QwenLM",
+      "evidence": "Official",
+      "entities": [
+        "Qwen Code",
+        "Bun"
+      ]
+    },
+    {
+      "title": "OpenClaw teste la restauration des conversations après un échec",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.24-beta.1",
+      "published_at": "2026-12-25T19:32:00Z",
+      "date": "2026-12-25",
+      "tags": [
+        "agents",
+        "fiabilité",
+        "bêta"
+      ],
+      "score": 75,
+      "source": "OpenClaw",
+      "evidence": "Official",
+      "entities": [
+        "OpenClaw"
+      ]
+    },
+    {
+      "title": "New York prolonge le moratoire sur les grands centres de données",
+      "url": "https://www.theguardian.com/us-news/2026/dec/25/new-york-kathy-hochul-datacenters",
+      "published_at": "2026-12-25T20:12:00Z",
+      "date": "2026-12-25",
+      "tags": [
+        "énergie",
+        "infrastructure",
+        "décision publique"
+      ],
+      "score": 81,
+      "source": "The Guardian",
+      "evidence": "Reported",
+      "entities": [
+        "État de New York",
+        "Kristen Gonzalez"
+      ]
     }
   ],
   "urls": [
@@ -1023,7 +1116,12 @@
     "https://github.com/openai/openai-agents-python/releases/tag/v0.30.0",
     "https://github.com/BerriAI/litellm/releases/tag/v1.115.1",
     "https://github.com/ggml-org/llama.cpp/releases/tag/b13707",
-    "https://www.reuters.com/world/trump-sign-chip-export-controls-into-law-soon-nbc-news-reports-2026-12-24/"
+    "https://www.reuters.com/world/trump-sign-chip-export-controls-into-law-soon-nbc-news-reports-2026-12-24/",
+    "https://github.com/vllm-project/vllm/releases/tag/v0.36.0",
+    "https://github.com/ggml-org/llama.cpp/releases/tag/b13714",
+    "https://github.com/QwenLM/qwen-code/releases/tag/bun-aot-preview-v0.31.1",
+    "https://github.com/openclaw/openclaw/releases/tag/v2026.12.24-beta.1",
+    "https://www.theguardian.com/us-news/2026/dec/25/new-york-kathy-hochul-datacenters"
   ],
   "last_success": null
 }
