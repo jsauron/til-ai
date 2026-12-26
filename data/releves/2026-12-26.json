@@ -1,0 +1,215 @@
+{
+  "links": {
+    "OpenAI": "https://developers.openai.com/api/docs/pricing",
+    "Google": "https://ai.google.dev/gemini-api/docs/pricing#gemini-4-carbon",
+    "Anthropic": "https://platform.claude.com/docs/en/about-claude/pricing"
+  },
+  "prices": [
+    [
+      "OpenAI",
+      "GPT-6.2 Sol",
+      2,
+      10
+    ],
+    [
+      "Google",
+      "Gemini 4 Carbon",
+      4,
+      20
+    ],
+    [
+      "Anthropic",
+      "Claude Fable 5.2",
+      8,
+      40
+    ],
+    [
+      "OpenAI",
+      "GPT-6.3 Astra",
+      8,
+      40
+    ],
+    [
+      "Anthropic",
+      "Claude Sonnet 5.6",
+      2,
+      10
+    ],
+    [
+      "Anthropic",
+      "Claude Opus 5.6",
+      4,
+      20
+    ]
+  ],
+  "panels": {
+    "agi": {
+      "title": "AGI · Résolution de tâches interactives",
+      "subtitle": "ARC-AGI-3 standard · Score en % et coût total indiqué par ARC Prize",
+      "source": "https://arcprize.org/leaderboard",
+      "note": "Opus 5.6 devance GPT-6.3 Astra de 3,6 points parmi les modèles suivis. Les coûts diffèrent. Ce test ne mesure ni la distance à l’AGI ni l’autonomie en production.",
+      "rows": [
+        [
+          "OpenAI · GPT-6.3 Astra",
+          83,
+          "22 100 $"
+        ],
+        [
+          "OpenAI · GPT-6.2 Astra",
+          70.3,
+          "29 500 $"
+        ],
+        [
+          "OpenAI · GPT-6.2 Sol",
+          54.9,
+          "6 600 $"
+        ],
+        [
+          "Anthropic · Claude Fable 5.2",
+          81.2,
+          "21 900 $"
+        ],
+        [
+          "Anthropic · Claude Sonnet 5.5",
+          24.3,
+          "7 400 $"
+        ],
+        [
+          "Google · Gemini 4 Carbon",
+          65.1,
+          "7 200 $"
+        ],
+        [
+          "DeepSeek · V4.1 Flash 1214",
+          1.2,
+          "902,69 $"
+        ],
+        [
+          "Anthropic · Claude Opus 5.6",
+          86.6,
+          "12 000 $"
+        ],
+        [
+          "Anthropic · Claude Sonnet 5.6",
+          70.7,
+          "7 200 $"
+        ]
+      ],
+      "published": null
+    },
+    "adaptation": {
+      "title": "Finetuning · Entraînement complet ou LoRA",
+      "subtitle": "OpenAI GPT-2 · E2E NLG · Score BLEU et millions de paramètres entraînés",
+      "source": "https://arxiv.org/html/2106.09685v2",
+      "note": "Sur GPT-2 Medium, LoRA entraîne 0,35 million de paramètres contre 354,92 millions pour l’ajustement complet. Le tableau 3 de l’étude LoRA reprend les références complètes de travaux antérieurs. Cette expérience historique ne prédit pas le gain sur un modèle récent.",
+      "rows": [
+        [
+          "GPT-2 Medium · complet",
+          68.2,
+          "354,92 M"
+        ],
+        [
+          "GPT-2 Medium · LoRA",
+          70.4,
+          "0,35 M"
+        ],
+        [
+          "GPT-2 Large · complet",
+          68.5,
+          "774,03 M"
+        ],
+        [
+          "GPT-2 Large · LoRA",
+          70.4,
+          "0,77 M"
+        ]
+      ]
+    },
+    "rag": {
+      "title": "RAG · Retrouver tous les passages nécessaires",
+      "subtitle": "MuSiQue · 1 417 questions · Chain@5 en % avant et après KNIT, gain en points",
+      "source": "https://arxiv.org/html/2612.30020v1",
+      "note": "La recherche hybride gagne le plus, tandis que PropRAG conserve le meilleur résultat final. Le tableau 22 de cette prépublication mesure la présence des passages nécessaires parmi les cinq retenus. La qualité de la réponse finale reste à tester.",
+      "rows": [
+        [
+          "BM25",
+          9.7,
+          6.8
+        ],
+        [
+          "Recherche hybride",
+          18.1,
+          13.9
+        ],
+        [
+          "MonoT5",
+          22.5,
+          13.3
+        ],
+        [
+          "Recherche dense",
+          34.9,
+          9.7
+        ],
+        [
+          "PropRAG",
+          40.7,
+          7.6
+        ]
+      ]
+    },
+    "llm": {
+      "title": "LLM · Connaissances et raisonnement",
+      "subtitle": "MMLU-Pro · Réponses exactes en % · Comparaison historique publiée par DeepSeek",
+      "source": "https://arxiv.org/html/2412.19437v1",
+      "note": "DeepSeek passe de 58,5 à 75,9 entre V2 et V3 sur ce test. Les résultats proviennent du rapport technique de V3 et concernent les versions indiquées. Pour choisir un modèle actuel, reproduire la comparaison sur des exemples métier.",
+      "rows": [
+        [
+          "DeepSeek · V2-0506",
+          58.5,
+          ""
+        ],
+        [
+          "DeepSeek · V2.5-0905",
+          66.2,
+          ""
+        ],
+        [
+          "DeepSeek · V3",
+          75.9,
+          ""
+        ],
+        [
+          "Alibaba · Qwen2.5 72B Inst.",
+          71.6,
+          ""
+        ],
+        [
+          "Meta · Llama 3.1 405B Inst.",
+          73.3,
+          ""
+        ],
+        [
+          "Anthropic · Sonnet 3.5-1022",
+          78,
+          ""
+        ],
+        [
+          "OpenAI · GPT-4o 0513",
+          72.6,
+          ""
+        ]
+      ]
+    }
+  },
+  "checked": "2026-12-26",
+  "verified": {
+    "agi": "2026-12-26",
+    "adaptation": "2026-12-26",
+    "rag": "2026-12-26",
+    "llm": "2026-12-26",
+    "OpenAI": "2026-12-26",
+    "Google": "2026-12-26",
+    "Anthropic": "2026-12-26"
+  }
+}

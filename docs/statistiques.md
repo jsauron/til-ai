@@ -1,17 +1,17 @@
 # Tendances et couverture
 
-Du 2026-11-26 au 2026-12-25 · 62 articles
+Du 2026-11-27 au 2026-12-26 · 67 articles
 
 ## Nature des publications
 
 | Catégorie | Nombre | Part |
 |---|---:|---:|
-| Annonce officielle | 31 | 50,0 % |
-| Presse | 13 | 21,0 % |
-| Note de recherche | 8 | 12,9 % |
-| Prépublication | 6 | 9,7 % |
-| Autorité publique | 3 | 4,8 % |
-| Étude de cas | 1 | 1,6 % |
+| Annonce officielle | 35 | 52,2 % |
+| Presse | 14 | 20,9 % |
+| Note de recherche | 8 | 11,9 % |
+| Prépublication | 6 | 9,0 % |
+| Autorité publique | 3 | 4,5 % |
+| Étude de cas | 1 | 1,5 % |
 
 ## Veille AGI
 
