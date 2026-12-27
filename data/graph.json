@@ -1,5 +1,165 @@
 {
   "nodes": {
+    "https://www.reuters.com/world/asia-pacific/sk-hynix-starts-hbm4e-chip-production-samsung-rivalry-intensifies-2026-12-27/": {
+      "kind": "publication",
+      "label": "SK hynix lance la production de mémoire HBM4E à huit couches"
+    },
+    "source:Reuters": {
+      "kind": "source",
+      "label": "Reuters"
+    },
+    "topic:puces": {
+      "kind": "topic",
+      "label": "puces"
+    },
+    "topic:énergie": {
+      "kind": "topic",
+      "label": "énergie"
+    },
+    "topic:infrastructure": {
+      "kind": "topic",
+      "label": "infrastructure"
+    },
+    "entity:SK hynix": {
+      "kind": "entity",
+      "label": "SK hynix"
+    },
+    "entity:HBM4E": {
+      "kind": "entity",
+      "label": "HBM4E"
+    },
+    "https://github.com/ggml-org/llama.cpp/releases/tag/b13725": {
+      "kind": "publication",
+      "label": "llama.cpp relance la recherche de place pour le cache MoE"
+    },
+    "source:ggml-org": {
+      "kind": "source",
+      "label": "ggml-org"
+    },
+    "topic:inférence": {
+      "kind": "topic",
+      "label": "inférence"
+    },
+    "topic:MoE": {
+      "kind": "topic",
+      "label": "MoE"
+    },
+    "topic:GPU": {
+      "kind": "topic",
+      "label": "GPU"
+    },
+    "entity:llama.cpp": {
+      "kind": "entity",
+      "label": "llama.cpp"
+    },
+    "entity:Vulkan": {
+      "kind": "entity",
+      "label": "Vulkan"
+    },
+    "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.7": {
+      "kind": "publication",
+      "label": "LangChain corrige la lecture des outils sans paramètres"
+    },
+    "source:LangChain": {
+      "kind": "source",
+      "label": "LangChain"
+    },
+    "topic:MCP": {
+      "kind": "topic",
+      "label": "MCP"
+    },
+    "topic:agents": {
+      "kind": "topic",
+      "label": "agents"
+    },
+    "topic:interopérabilité": {
+      "kind": "topic",
+      "label": "interopérabilité"
+    },
+    "entity:LangChain": {
+      "kind": "entity",
+      "label": "LangChain"
+    },
+    "entity:langchain-core": {
+      "kind": "entity",
+      "label": "langchain-core"
+    },
+    "entity:MCP": {
+      "kind": "entity",
+      "label": "MCP"
+    },
+    "https://github.com/QwenLM/qwen-code/releases/tag/v0.32.0": {
+      "kind": "publication",
+      "label": "Qwen Code 0.32.0 change le chargement des compétences"
+    },
+    "source:QwenLM": {
+      "kind": "source",
+      "label": "QwenLM"
+    },
+    "topic:agents de code": {
+      "kind": "topic",
+      "label": "agents de code"
+    },
+    "topic:permissions": {
+      "kind": "topic",
+      "label": "permissions"
+    },
+    "entity:Qwen Code": {
+      "kind": "entity",
+      "label": "Qwen Code"
+    },
+    "https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.10": {
+      "kind": "publication",
+      "label": "OpenCode Native préserve les réponses arrivées en fin de tâche"
+    },
+    "source:OpenCode": {
+      "kind": "source",
+      "label": "OpenCode"
+    },
+    "topic:ACP": {
+      "kind": "topic",
+      "label": "ACP"
+    },
+    "topic:CLI": {
+      "kind": "topic",
+      "label": "CLI"
+    },
+    "entity:OpenCode": {
+      "kind": "entity",
+      "label": "OpenCode"
+    },
+    "entity:ACP": {
+      "kind": "entity",
+      "label": "ACP"
+    },
+    "entity:Rust": {
+      "kind": "entity",
+      "label": "Rust"
+    },
+    "https://www.numerama.com/tech/2408415-jespere-que-ce-sera-utile-le-createur-de-claude-code-affirme-avoir-transforme-sa-facon-dutiliser-son-propre-outil-et-partage-ses-conseils-pour-lui-deleguer-presque-tout.html": {
+      "kind": "publication",
+      "label": "Claude Code, comment vérifier le travail délégué"
+    },
+    "source:Numerama": {
+      "kind": "source",
+      "label": "Numerama"
+    },
+    "topic:évaluation": {
+      "kind": "topic",
+      "label": "évaluation"
+    },
+    "entity:Anthropic": {
+      "kind": "entity",
+      "label": "Anthropic"
+    },
+    "entity:Claude Code": {
+      "kind": "entity",
+      "label": "Claude Code"
+    },
+    "entity:Boris Cherny": {
+      "kind": "entity",
+      "label": "Boris Cherny"
+    },
     "https://github.com/langgenius/dify/releases/tag/1.21.1": {
       "kind": "publication",
       "label": "Dify 1.21.1 précise les droits MCP et change la reprise des workflows"
@@ -12,10 +172,6 @@
       "kind": "topic",
       "label": "mcp"
     },
-    "topic:agents": {
-      "kind": "topic",
-      "label": "agents"
-    },
     "topic:déploiement": {
       "kind": "topic",
       "label": "déploiement"
@@ -23,14 +179,6 @@
     "entity:Dify": {
       "kind": "entity",
       "label": "Dify"
-    },
-    "entity:MCP": {
-      "kind": "entity",
-      "label": "MCP"
-    },
-    "entity:Claude Code": {
-      "kind": "entity",
-      "label": "Claude Code"
     },
     "entity:Codex": {
       "kind": "entity",
@@ -44,17 +192,9 @@
       "kind": "source",
       "label": "BerriAI"
     },
-    "topic:inférence": {
-      "kind": "topic",
-      "label": "inférence"
-    },
     "topic:outils": {
       "kind": "topic",
       "label": "outils"
-    },
-    "topic:infrastructure": {
-      "kind": "topic",
-      "label": "infrastructure"
     },
     "entity:LiteLLM": {
       "kind": "entity",
@@ -80,10 +220,6 @@
       "kind": "topic",
       "label": "modèles ouverts"
     },
-    "topic:GPU": {
-      "kind": "topic",
-      "label": "GPU"
-    },
     "entity:vLLM": {
       "kind": "entity",
       "label": "vLLM"
@@ -108,10 +244,6 @@
       "kind": "publication",
       "label": "llama.cpp b13714 accélère surtout la lecture du prompt sur Adreno"
     },
-    "source:ggml-org": {
-      "kind": "source",
-      "label": "ggml-org"
-    },
     "topic:OpenCL": {
       "kind": "topic",
       "label": "OpenCL"
@@ -119,10 +251,6 @@
     "topic:embarqué": {
       "kind": "topic",
       "label": "embarqué"
-    },
-    "entity:llama.cpp": {
-      "kind": "entity",
-      "label": "llama.cpp"
     },
     "entity:Qwen4": {
       "kind": "entity",
@@ -136,25 +264,9 @@
       "kind": "publication",
       "label": "Qwen Code teste des binaires autonomes sur ARM64"
     },
-    "source:QwenLM": {
-      "kind": "source",
-      "label": "QwenLM"
-    },
-    "topic:agents de code": {
-      "kind": "topic",
-      "label": "agents de code"
-    },
-    "topic:CLI": {
-      "kind": "topic",
-      "label": "CLI"
-    },
     "topic:ARM64": {
       "kind": "topic",
       "label": "ARM64"
-    },
-    "entity:Qwen Code": {
-      "kind": "entity",
-      "label": "Qwen Code"
     },
     "entity:Bun": {
       "kind": "entity",
@@ -187,10 +299,6 @@
     "source:The Guardian": {
       "kind": "source",
       "label": "The Guardian"
-    },
-    "topic:énergie": {
-      "kind": "topic",
-      "label": "énergie"
     },
     "topic:décision publique": {
       "kind": "topic",
@@ -271,14 +379,6 @@
     "https://www.reuters.com/world/trump-sign-chip-export-controls-into-law-soon-nbc-news-reports-2026-12-24/": {
       "kind": "publication",
       "label": "Puces IA et Chine, Donald Trump annonce son intention de signer"
-    },
-    "source:Reuters": {
-      "kind": "source",
-      "label": "Reuters"
-    },
-    "topic:puces": {
-      "kind": "topic",
-      "label": "puces"
     },
     "topic:régulation": {
       "kind": "topic",
@@ -387,10 +487,6 @@
     "entity:METR": {
       "kind": "entity",
       "label": "METR"
-    },
-    "entity:Anthropic": {
-      "kind": "entity",
-      "label": "Anthropic"
     },
     "https://www.lemonde.fr/sciences/article/2026/12/22/a-grenoble-l-universite-developpe-un-outil-d-intelligence-artificielle-pour-aider-les-juges_6824486_1650684.html": {
       "kind": "publication",
@@ -874,6 +970,201 @@
     }
   },
   "edges": [
+    [
+      "https://www.reuters.com/world/asia-pacific/sk-hynix-starts-hbm4e-chip-production-samsung-rivalry-intensifies-2026-12-27/",
+      "source",
+      "source:Reuters"
+    ],
+    [
+      "https://www.reuters.com/world/asia-pacific/sk-hynix-starts-hbm4e-chip-production-samsung-rivalry-intensifies-2026-12-27/",
+      "topic",
+      "topic:puces"
+    ],
+    [
+      "https://www.reuters.com/world/asia-pacific/sk-hynix-starts-hbm4e-chip-production-samsung-rivalry-intensifies-2026-12-27/",
+      "topic",
+      "topic:énergie"
+    ],
+    [
+      "https://www.reuters.com/world/asia-pacific/sk-hynix-starts-hbm4e-chip-production-samsung-rivalry-intensifies-2026-12-27/",
+      "topic",
+      "topic:infrastructure"
+    ],
+    [
+      "https://www.reuters.com/world/asia-pacific/sk-hynix-starts-hbm4e-chip-production-samsung-rivalry-intensifies-2026-12-27/",
+      "entity",
+      "entity:SK hynix"
+    ],
+    [
+      "https://www.reuters.com/world/asia-pacific/sk-hynix-starts-hbm4e-chip-production-samsung-rivalry-intensifies-2026-12-27/",
+      "entity",
+      "entity:HBM4E"
+    ],
+    [
+      "https://github.com/ggml-org/llama.cpp/releases/tag/b13725",
+      "source",
+      "source:ggml-org"
+    ],
+    [
+      "https://github.com/ggml-org/llama.cpp/releases/tag/b13725",
+      "topic",
+      "topic:inférence"
+    ],
+    [
+      "https://github.com/ggml-org/llama.cpp/releases/tag/b13725",
+      "topic",
+      "topic:MoE"
+    ],
+    [
+      "https://github.com/ggml-org/llama.cpp/releases/tag/b13725",
+      "topic",
+      "topic:GPU"
+    ],
+    [
+      "https://github.com/ggml-org/llama.cpp/releases/tag/b13725",
+      "entity",
+      "entity:llama.cpp"
+    ],
+    [
+      "https://github.com/ggml-org/llama.cpp/releases/tag/b13725",
+      "entity",
+      "entity:Vulkan"
+    ],
+    [
+      "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.7",
+      "source",
+      "source:LangChain"
+    ],
+    [
+      "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.7",
+      "topic",
+      "topic:MCP"
+    ],
+    [
+      "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.7",
+      "topic",
+      "topic:agents"
+    ],
+    [
+      "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.7",
+      "topic",
+      "topic:interopérabilité"
+    ],
+    [
+      "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.7",
+      "entity",
+      "entity:LangChain"
+    ],
+    [
+      "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.7",
+      "entity",
+      "entity:langchain-core"
+    ],
+    [
+      "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.7",
+      "entity",
+      "entity:MCP"
+    ],
+    [
+      "https://github.com/QwenLM/qwen-code/releases/tag/v0.32.0",
+      "source",
+      "source:QwenLM"
+    ],
+    [
+      "https://github.com/QwenLM/qwen-code/releases/tag/v0.32.0",
+      "topic",
+      "topic:agents de code"
+    ],
+    [
+      "https://github.com/QwenLM/qwen-code/releases/tag/v0.32.0",
+      "topic",
+      "topic:MCP"
+    ],
+    [
+      "https://github.com/QwenLM/qwen-code/releases/tag/v0.32.0",
+      "topic",
+      "topic:permissions"
+    ],
+    [
+      "https://github.com/QwenLM/qwen-code/releases/tag/v0.32.0",
+      "entity",
+      "entity:Qwen Code"
+    ],
+    [
+      "https://github.com/QwenLM/qwen-code/releases/tag/v0.32.0",
+      "entity",
+      "entity:MCP"
+    ],
+    [
+      "https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.10",
+      "source",
+      "source:OpenCode"
+    ],
+    [
+      "https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.10",
+      "topic",
+      "topic:agents de code"
+    ],
+    [
+      "https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.10",
+      "topic",
+      "topic:ACP"
+    ],
+    [
+      "https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.10",
+      "topic",
+      "topic:CLI"
+    ],
+    [
+      "https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.10",
+      "entity",
+      "entity:OpenCode"
+    ],
+    [
+      "https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.10",
+      "entity",
+      "entity:ACP"
+    ],
+    [
+      "https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.10",
+      "entity",
+      "entity:Rust"
+    ],
+    [
+      "https://www.numerama.com/tech/2408415-jespere-que-ce-sera-utile-le-createur-de-claude-code-affirme-avoir-transforme-sa-facon-dutiliser-son-propre-outil-et-partage-ses-conseils-pour-lui-deleguer-presque-tout.html",
+      "source",
+      "source:Numerama"
+    ],
+    [
+      "https://www.numerama.com/tech/2408415-jespere-que-ce-sera-utile-le-createur-de-claude-code-affirme-avoir-transforme-sa-facon-dutiliser-son-propre-outil-et-partage-ses-conseils-pour-lui-deleguer-presque-tout.html",
+      "topic",
+      "topic:agents de code"
+    ],
+    [
+      "https://www.numerama.com/tech/2408415-jespere-que-ce-sera-utile-le-createur-de-claude-code-affirme-avoir-transforme-sa-facon-dutiliser-son-propre-outil-et-partage-ses-conseils-pour-lui-deleguer-presque-tout.html",
+      "topic",
+      "topic:évaluation"
+    ],
+    [
+      "https://www.numerama.com/tech/2408415-jespere-que-ce-sera-utile-le-createur-de-claude-code-affirme-avoir-transforme-sa-facon-dutiliser-son-propre-outil-et-partage-ses-conseils-pour-lui-deleguer-presque-tout.html",
+      "topic",
+      "topic:MCP"
+    ],
+    [
+      "https://www.numerama.com/tech/2408415-jespere-que-ce-sera-utile-le-createur-de-claude-code-affirme-avoir-transforme-sa-facon-dutiliser-son-propre-outil-et-partage-ses-conseils-pour-lui-deleguer-presque-tout.html",
+      "entity",
+      "entity:Anthropic"
+    ],
+    [
+      "https://www.numerama.com/tech/2408415-jespere-que-ce-sera-utile-le-createur-de-claude-code-affirme-avoir-transforme-sa-facon-dutiliser-son-propre-outil-et-partage-ses-conseils-pour-lui-deleguer-presque-tout.html",
+      "entity",
+      "entity:Claude Code"
+    ],
+    [
+      "https://www.numerama.com/tech/2408415-jespere-que-ce-sera-utile-le-createur-de-claude-code-affirme-avoir-transforme-sa-facon-dutiliser-son-propre-outil-et-partage-ses-conseils-pour-lui-deleguer-presque-tout.html",
+      "entity",
+      "entity:Boris Cherny"
+    ],
     [
       "https://github.com/langgenius/dify/releases/tag/1.21.1",
       "source",
