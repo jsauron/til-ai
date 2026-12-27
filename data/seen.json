@@ -1049,6 +1049,117 @@
         "État de New York",
         "Kristen Gonzalez"
       ]
+    },
+    {
+      "title": "LangChain corrige la lecture des outils sans paramètres",
+      "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.7",
+      "published_at": "2026-12-26T22:43:00Z",
+      "date": "2026-12-26",
+      "tags": [
+        "MCP",
+        "agents",
+        "interopérabilité"
+      ],
+      "score": 93,
+      "source": "LangChain",
+      "evidence": "Official",
+      "entities": [
+        "LangChain",
+        "langchain-core",
+        "MCP"
+      ]
+    },
+    {
+      "title": "Qwen Code 0.32.0 change le chargement des compétences",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.32.0",
+      "published_at": "2026-12-26T07:10:00Z",
+      "date": "2026-12-26",
+      "tags": [
+        "agents de code",
+        "MCP",
+        "permissions"
+      ],
+      "score": 90,
+      "source": "QwenLM",
+      "evidence": "Official",
+      "entities": [
+        "Qwen Code",
+        "MCP"
+      ]
+    },
+    {
+      "title": "SK hynix lance la production de mémoire HBM4E à huit couches",
+      "url": "https://www.reuters.com/world/asia-pacific/sk-hynix-starts-hbm4e-chip-production-samsung-rivalry-intensifies-2026-12-27/",
+      "published_at": "2026-12-27T00:12:25Z",
+      "date": "2026-12-27",
+      "tags": [
+        "puces",
+        "énergie",
+        "infrastructure"
+      ],
+      "score": 86,
+      "source": "Reuters",
+      "evidence": "Reported",
+      "entities": [
+        "SK hynix",
+        "HBM4E"
+      ]
+    },
+    {
+      "title": "llama.cpp relance la recherche de place pour le cache MoE",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13725",
+      "published_at": "2026-12-27T00:00:00Z",
+      "date": "2026-12-27",
+      "tags": [
+        "inférence",
+        "MoE",
+        "GPU"
+      ],
+      "score": 82,
+      "source": "ggml-org",
+      "evidence": "Official",
+      "entities": [
+        "llama.cpp",
+        "Vulkan"
+      ]
+    },
+    {
+      "title": "OpenCode Native préserve les réponses arrivées en fin de tâche",
+      "url": "https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.10",
+      "published_at": "2026-12-26T12:11:00Z",
+      "date": "2026-12-26",
+      "tags": [
+        "agents de code",
+        "ACP",
+        "CLI"
+      ],
+      "score": 77,
+      "source": "OpenCode",
+      "evidence": "Official",
+      "entities": [
+        "OpenCode",
+        "ACP",
+        "Rust"
+      ]
+    },
+    {
+      "title": "Claude Code, comment vérifier le travail délégué",
+      "url": "https://www.numerama.com/tech/2408415-jespere-que-ce-sera-utile-le-createur-de-claude-code-affirme-avoir-transforme-sa-facon-dutiliser-son-propre-outil-et-partage-ses-conseils-pour-lui-deleguer-presque-tout.html",
+      "published_at": "2026-12-26T09:11:00Z",
+      "date": "2026-12-26",
+      "tags": [
+        "agents de code",
+        "évaluation",
+        "MCP"
+      ],
+      "score": 70,
+      "source": "Numerama",
+      "evidence": "Reported",
+      "entities": [
+        "Anthropic",
+        "Claude Code",
+        "Boris Cherny"
+      ]
     }
   ],
   "urls": [
@@ -1121,7 +1232,13 @@
     "https://github.com/ggml-org/llama.cpp/releases/tag/b13714",
     "https://github.com/QwenLM/qwen-code/releases/tag/bun-aot-preview-v0.31.1",
     "https://github.com/openclaw/openclaw/releases/tag/v2026.12.24-beta.1",
-    "https://www.theguardian.com/us-news/2026/dec/25/new-york-kathy-hochul-datacenters"
+    "https://www.theguardian.com/us-news/2026/dec/25/new-york-kathy-hochul-datacenters",
+    "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.7",
+    "https://github.com/QwenLM/qwen-code/releases/tag/v0.32.0",
+    "https://www.reuters.com/world/asia-pacific/sk-hynix-starts-hbm4e-chip-production-samsung-rivalry-intensifies-2026-12-27/",
+    "https://github.com/ggml-org/llama.cpp/releases/tag/b13725",
+    "https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.10",
+    "https://www.numerama.com/tech/2408415-jespere-que-ce-sera-utile-le-createur-de-claude-code-affirme-avoir-transforme-sa-facon-dutiliser-son-propre-outil-et-partage-ses-conseils-pour-lui-deleguer-presque-tout.html"
   ],
   "last_success": null
 }

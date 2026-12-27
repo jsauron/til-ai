@@ -12,6 +12,12 @@
 
 | Date | Publication | Evidence | Topics |
 |---|---|---|
+| 2026-12-27 | [SK hynix lance la production de mémoire HBM4E à huit couches](https://www.reuters.com/world/asia-pacific/sk-hynix-starts-hbm4e-chip-production-samsung-rivalry-intensifies-2026-12-27/) | Reported | puces, énergie, infrastructure |
+| 2026-12-27 | [llama.cpp relance la recherche de place pour le cache MoE](https://github.com/ggml-org/llama.cpp/releases/tag/b13725) | Official | inférence, MoE, GPU |
+| 2026-12-26 | [LangChain corrige la lecture des outils sans paramètres](https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.7) | Official | MCP, agents, interopérabilité |
+| 2026-12-26 | [Qwen Code 0.32.0 change le chargement des compétences](https://github.com/QwenLM/qwen-code/releases/tag/v0.32.0) | Official | agents de code, MCP, permissions |
+| 2026-12-26 | [OpenCode Native préserve les réponses arrivées en fin de tâche](https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.10) | Official | agents de code, ACP, CLI |
+| 2026-12-26 | [Claude Code, comment vérifier le travail délégué](https://www.numerama.com/tech/2408415-jespere-que-ce-sera-utile-le-createur-de-claude-code-affirme-avoir-transforme-sa-facon-dutiliser-son-propre-outil-et-partage-ses-conseils-pour-lui-deleguer-presque-tout.html) | Reported | agents de code, évaluation, MCP |
 | 2026-12-25 | [Dify 1.21.1 précise les droits MCP et change la reprise des workflows](https://github.com/langgenius/dify/releases/tag/1.21.1) | Official | mcp, agents, déploiement |
 | 2026-12-25 | [LiteLLM 1.115.1 corrige une erreur de signature avec Claude](https://github.com/BerriAI/litellm/releases/tag/v1.115.1) | Official | inférence, outils, infrastructure |
 | 2026-12-25 | [vLLM 0.36.0 étend la prise en charge de Qwen4 MoE](https://github.com/vllm-project/vllm/releases/tag/v0.36.0) | Official | inférence, modèles ouverts, GPU |
