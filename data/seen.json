@@ -1160,6 +1160,100 @@
         "Claude Code",
         "Boris Cherny"
       ]
+    },
+    {
+      "title": "Mistral confirme une intrusion dans des espaces de travail Vibe",
+      "url": "https://www.cyberattaque.org/cyberattaque-mistral-ai-confirme-une-intrusion-dans-vibe/",
+      "published_at": "2026-12-27T11:42:00Z",
+      "date": "2026-12-27",
+      "tags": [
+        "sécurité",
+        "agents de code",
+        "confidentialité"
+      ],
+      "score": 95,
+      "source": "Cyberattaque.org",
+      "evidence": "Reported",
+      "entities": [
+        "Mistral AI",
+        "Vibe"
+      ]
+    },
+    {
+      "title": "Langfuse prépare l’évaluation de conversations entières",
+      "url": "https://github.com/langfuse/langfuse/releases/tag/v4.106.0",
+      "published_at": "2026-12-27T07:14:00Z",
+      "date": "2026-12-27",
+      "tags": [
+        "évaluation",
+        "observabilité",
+        "MCP"
+      ],
+      "score": 91,
+      "source": "Langfuse",
+      "evidence": "Official",
+      "entities": [
+        "Langfuse",
+        "OpenTelemetry",
+        "Redis",
+        "MCP"
+      ]
+    },
+    {
+      "title": "Qwen Code teste le renommage d’un modèle sans perdre ses références",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.32.0-nightly.20261227.86ebe1c4",
+      "published_at": "2026-12-27T22:03:00Z",
+      "date": "2026-12-27",
+      "tags": [
+        "agents de code",
+        "routage",
+        "configuration"
+      ],
+      "score": 84,
+      "source": "QwenLM",
+      "evidence": "Official",
+      "entities": [
+        "Qwen Code",
+        "OpenAI API"
+      ]
+    },
+    {
+      "title": "llama.cpp propose un mode déterministe pour certains calculs sur GPU Intel",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13740",
+      "published_at": "2026-12-28T03:06:00Z",
+      "date": "2026-12-28",
+      "tags": [
+        "inférence",
+        "reproductibilité",
+        "SYCL"
+      ],
+      "score": 81,
+      "source": "ggml-org",
+      "evidence": "Official",
+      "entities": [
+        "llama.cpp",
+        "Intel",
+        "oneDNN"
+      ]
+    },
+    {
+      "title": "Puces IA, Donald Trump dit vouloir laisser passer le texte sans le signer",
+      "url": "https://www.reuters.com/world/us/trump-says-he-will-let-export-control-bill-become-law-without-his-signature-2026-12-27/",
+      "published_at": "2026-12-27T21:39:55Z",
+      "date": "2026-12-27",
+      "tags": [
+        "puces",
+        "infrastructure",
+        "décision publique"
+      ],
+      "score": 80,
+      "source": "Reuters",
+      "evidence": "Reported",
+      "entities": [
+        "États-Unis",
+        "Chine",
+        "Congrès américain"
+      ]
     }
   ],
   "urls": [
@@ -1238,7 +1332,12 @@
     "https://www.reuters.com/world/asia-pacific/sk-hynix-starts-hbm4e-chip-production-samsung-rivalry-intensifies-2026-12-27/",
     "https://github.com/ggml-org/llama.cpp/releases/tag/b13725",
     "https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.10",
-    "https://www.numerama.com/tech/2408415-jespere-que-ce-sera-utile-le-createur-de-claude-code-affirme-avoir-transforme-sa-facon-dutiliser-son-propre-outil-et-partage-ses-conseils-pour-lui-deleguer-presque-tout.html"
+    "https://www.numerama.com/tech/2408415-jespere-que-ce-sera-utile-le-createur-de-claude-code-affirme-avoir-transforme-sa-facon-dutiliser-son-propre-outil-et-partage-ses-conseils-pour-lui-deleguer-presque-tout.html",
+    "https://www.cyberattaque.org/cyberattaque-mistral-ai-confirme-une-intrusion-dans-vibe/",
+    "https://github.com/langfuse/langfuse/releases/tag/v4.106.0",
+    "https://github.com/QwenLM/qwen-code/releases/tag/v0.32.0-nightly.20261227.86ebe1c4",
+    "https://github.com/ggml-org/llama.cpp/releases/tag/b13740",
+    "https://www.reuters.com/world/us/trump-says-he-will-let-export-control-bill-become-law-without-his-signature-2026-12-27/"
   ],
   "last_success": null
 }

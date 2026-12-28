@@ -1,13 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="780" height="1252" viewBox="0 0 780 1252" role="img" aria-label="Articles par source · 30 jours">
-<rect width="780" height="1252" rx="14" fill="#090909"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="1316" viewBox="0 0 780 1316" role="img" aria-label="Articles par source · 30 jours">
+<rect width="780" height="1316" rx="14" fill="#090909"/>
 <text x="24" y="34" fill="#fafafa" font-size="18" font-family="sans-serif">Articles par source · 30 jours</text>
 <text x="24" y="69" fill="#dddddd" font-size="16" font-family="sans-serif">1. OpenAI</text>
 <rect x="295" y="56" width="410.0" height="15" rx="4" fill="#cccccc"/>
 <text x="715.0" y="68" fill="#fafafa" font-size="16">9</text>
 <text x="24" y="101" fill="#dddddd" font-size="16" font-family="sans-serif">2. Reuters</text>
-<rect x="295" y="88" width="273.3" height="15" rx="4" fill="#cccccc"/>
-<text x="578.3" y="100" fill="#fafafa" font-size="16">6</text>
-<text x="24" y="133" fill="#dddddd" font-size="16" font-family="sans-serif">2. Anthropic</text>
+<rect x="295" y="88" width="318.9" height="15" rx="4" fill="#cccccc"/>
+<text x="623.9" y="100" fill="#fafafa" font-size="16">7</text>
+<text x="24" y="133" fill="#dddddd" font-size="16" font-family="sans-serif">3. Anthropic</text>
 <rect x="295" y="120" width="273.3" height="15" rx="4" fill="#cccccc"/>
 <text x="578.3" y="132" fill="#fafafa" font-size="16">6</text>
 <text x="24" y="165" fill="#dddddd" font-size="16" font-family="sans-serif">4. arXiv cs.CL</text>
@@ -25,16 +25,16 @@
 <text x="24" y="293" fill="#dddddd" font-size="16" font-family="sans-serif">7. Le Monde</text>
 <rect x="295" y="280" width="136.7" height="15" rx="4" fill="#cccccc"/>
 <text x="441.7" y="292" fill="#fafafa" font-size="16">3</text>
-<text x="24" y="325" fill="#dddddd" font-size="16" font-family="sans-serif">9. Google</text>
-<rect x="295" y="312" width="91.1" height="15" rx="4" fill="#cccccc"/>
-<text x="396.1" y="324" fill="#fafafa" font-size="16">2</text>
-<text x="24" y="357" fill="#dddddd" font-size="16" font-family="sans-serif">9. vLLM</text>
-<rect x="295" y="344" width="91.1" height="15" rx="4" fill="#cccccc"/>
-<text x="396.1" y="356" fill="#fafafa" font-size="16">2</text>
-<text x="24" y="389" fill="#dddddd" font-size="16" font-family="sans-serif">9. ggml-org</text>
+<text x="24" y="325" fill="#dddddd" font-size="16" font-family="sans-serif">7. ggml-org</text>
+<rect x="295" y="312" width="136.7" height="15" rx="4" fill="#cccccc"/>
+<text x="441.7" y="324" fill="#fafafa" font-size="16">3</text>
+<text x="24" y="357" fill="#dddddd" font-size="16" font-family="sans-serif">7. QwenLM</text>
+<rect x="295" y="344" width="136.7" height="15" rx="4" fill="#cccccc"/>
+<text x="441.7" y="356" fill="#fafafa" font-size="16">3</text>
+<text x="24" y="389" fill="#dddddd" font-size="16" font-family="sans-serif">11. Google</text>
 <rect x="295" y="376" width="91.1" height="15" rx="4" fill="#cccccc"/>
 <text x="396.1" y="388" fill="#fafafa" font-size="16">2</text>
-<text x="24" y="421" fill="#dddddd" font-size="16" font-family="sans-serif">9. QwenLM</text>
+<text x="24" y="421" fill="#dddddd" font-size="16" font-family="sans-serif">11. vLLM</text>
 <rect x="295" y="408" width="91.1" height="15" rx="4" fill="#cccccc"/>
 <text x="396.1" y="420" fill="#fafafa" font-size="16">2</text>
 <text x="24" y="453" fill="#dddddd" font-size="16" font-family="sans-serif">13. Meta</text>
@@ -112,4 +112,10 @@
 <text x="24" y="1221" fill="#dddddd" font-size="16" font-family="sans-serif">13. Numerama</text>
 <rect x="295" y="1208" width="45.6" height="15" rx="4" fill="#cccccc"/>
 <text x="350.6" y="1220" fill="#fafafa" font-size="16">1</text>
+<text x="24" y="1253" fill="#dddddd" font-size="16" font-family="sans-serif">13. Cyberattaque.org</text>
+<rect x="295" y="1240" width="45.6" height="15" rx="4" fill="#cccccc"/>
+<text x="350.6" y="1252" fill="#fafafa" font-size="16">1</text>
+<text x="24" y="1285" fill="#dddddd" font-size="16" font-family="sans-serif">13. Langfuse</text>
+<rect x="295" y="1272" width="45.6" height="15" rx="4" fill="#cccccc"/>
+<text x="350.6" y="1284" fill="#fafafa" font-size="16">1</text>
 </svg>

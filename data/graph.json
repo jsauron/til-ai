@@ -1,5 +1,37 @@
 {
   "nodes": {
+    "https://github.com/ggml-org/llama.cpp/releases/tag/b13740": {
+      "kind": "publication",
+      "label": "llama.cpp propose un mode déterministe pour certains calculs sur GPU Intel"
+    },
+    "source:ggml-org": {
+      "kind": "source",
+      "label": "ggml-org"
+    },
+    "topic:inférence": {
+      "kind": "topic",
+      "label": "inférence"
+    },
+    "topic:reproductibilité": {
+      "kind": "topic",
+      "label": "reproductibilité"
+    },
+    "topic:SYCL": {
+      "kind": "topic",
+      "label": "SYCL"
+    },
+    "entity:llama.cpp": {
+      "kind": "entity",
+      "label": "llama.cpp"
+    },
+    "entity:Intel": {
+      "kind": "entity",
+      "label": "Intel"
+    },
+    "entity:oneDNN": {
+      "kind": "entity",
+      "label": "oneDNN"
+    },
     "https://www.reuters.com/world/asia-pacific/sk-hynix-starts-hbm4e-chip-production-samsung-rivalry-intensifies-2026-12-27/": {
       "kind": "publication",
       "label": "SK hynix lance la production de mémoire HBM4E à huit couches"
@@ -32,14 +64,6 @@
       "kind": "publication",
       "label": "llama.cpp relance la recherche de place pour le cache MoE"
     },
-    "source:ggml-org": {
-      "kind": "source",
-      "label": "ggml-org"
-    },
-    "topic:inférence": {
-      "kind": "topic",
-      "label": "inférence"
-    },
     "topic:MoE": {
       "kind": "topic",
       "label": "MoE"
@@ -48,13 +72,117 @@
       "kind": "topic",
       "label": "GPU"
     },
-    "entity:llama.cpp": {
-      "kind": "entity",
-      "label": "llama.cpp"
-    },
     "entity:Vulkan": {
       "kind": "entity",
       "label": "Vulkan"
+    },
+    "https://www.cyberattaque.org/cyberattaque-mistral-ai-confirme-une-intrusion-dans-vibe/": {
+      "kind": "publication",
+      "label": "Mistral confirme une intrusion dans des espaces de travail Vibe"
+    },
+    "source:Cyberattaque.org": {
+      "kind": "source",
+      "label": "Cyberattaque.org"
+    },
+    "topic:sécurité": {
+      "kind": "topic",
+      "label": "sécurité"
+    },
+    "topic:agents de code": {
+      "kind": "topic",
+      "label": "agents de code"
+    },
+    "topic:confidentialité": {
+      "kind": "topic",
+      "label": "confidentialité"
+    },
+    "entity:Mistral AI": {
+      "kind": "entity",
+      "label": "Mistral AI"
+    },
+    "entity:Vibe": {
+      "kind": "entity",
+      "label": "Vibe"
+    },
+    "https://github.com/langfuse/langfuse/releases/tag/v4.106.0": {
+      "kind": "publication",
+      "label": "Langfuse prépare l’évaluation de conversations entières"
+    },
+    "source:Langfuse": {
+      "kind": "source",
+      "label": "Langfuse"
+    },
+    "topic:évaluation": {
+      "kind": "topic",
+      "label": "évaluation"
+    },
+    "topic:observabilité": {
+      "kind": "topic",
+      "label": "observabilité"
+    },
+    "topic:MCP": {
+      "kind": "topic",
+      "label": "MCP"
+    },
+    "entity:Langfuse": {
+      "kind": "entity",
+      "label": "Langfuse"
+    },
+    "entity:OpenTelemetry": {
+      "kind": "entity",
+      "label": "OpenTelemetry"
+    },
+    "entity:Redis": {
+      "kind": "entity",
+      "label": "Redis"
+    },
+    "entity:MCP": {
+      "kind": "entity",
+      "label": "MCP"
+    },
+    "https://github.com/QwenLM/qwen-code/releases/tag/v0.32.0-nightly.20261227.86ebe1c4": {
+      "kind": "publication",
+      "label": "Qwen Code teste le renommage d’un modèle sans perdre ses références"
+    },
+    "source:QwenLM": {
+      "kind": "source",
+      "label": "QwenLM"
+    },
+    "topic:routage": {
+      "kind": "topic",
+      "label": "routage"
+    },
+    "topic:configuration": {
+      "kind": "topic",
+      "label": "configuration"
+    },
+    "entity:Qwen Code": {
+      "kind": "entity",
+      "label": "Qwen Code"
+    },
+    "entity:OpenAI API": {
+      "kind": "entity",
+      "label": "OpenAI API"
+    },
+    "https://www.reuters.com/world/us/trump-says-he-will-let-export-control-bill-become-law-without-his-signature-2026-12-27/": {
+      "kind": "publication",
+      "label": "Puces IA, Donald Trump dit vouloir laisser passer le texte sans le signer"
+    },
+    "topic:décision publique": {
+      "kind": "topic",
+      "label": "décision publique"
+    },
+    "entity:États-Unis": {
+      "kind": "entity",
+      "label": "États-Unis"
+    },
+    "entity:Chine": {
+      "kind": "entity",
+      "label": "Chine"
+    },
+    "entity:Congrès américain": {
+      "kind": "entity",
+      "label": "Congrès américain"
     },
     "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.7": {
       "kind": "publication",
@@ -63,10 +191,6 @@
     "source:LangChain": {
       "kind": "source",
       "label": "LangChain"
-    },
-    "topic:MCP": {
-      "kind": "topic",
-      "label": "MCP"
     },
     "topic:agents": {
       "kind": "topic",
@@ -84,29 +208,13 @@
       "kind": "entity",
       "label": "langchain-core"
     },
-    "entity:MCP": {
-      "kind": "entity",
-      "label": "MCP"
-    },
     "https://github.com/QwenLM/qwen-code/releases/tag/v0.32.0": {
       "kind": "publication",
       "label": "Qwen Code 0.32.0 change le chargement des compétences"
     },
-    "source:QwenLM": {
-      "kind": "source",
-      "label": "QwenLM"
-    },
-    "topic:agents de code": {
-      "kind": "topic",
-      "label": "agents de code"
-    },
     "topic:permissions": {
       "kind": "topic",
       "label": "permissions"
-    },
-    "entity:Qwen Code": {
-      "kind": "entity",
-      "label": "Qwen Code"
     },
     "https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.10": {
       "kind": "publication",
@@ -143,10 +251,6 @@
     "source:Numerama": {
       "kind": "source",
       "label": "Numerama"
-    },
-    "topic:évaluation": {
-      "kind": "topic",
-      "label": "évaluation"
     },
     "entity:Anthropic": {
       "kind": "entity",
@@ -236,10 +340,6 @@
       "kind": "entity",
       "label": "AMD"
     },
-    "entity:Intel": {
-      "kind": "entity",
-      "label": "Intel"
-    },
     "https://github.com/ggml-org/llama.cpp/releases/tag/b13714": {
       "kind": "publication",
       "label": "llama.cpp b13714 accélère surtout la lecture du prompt sur Adreno"
@@ -300,10 +400,6 @@
       "kind": "source",
       "label": "The Guardian"
     },
-    "topic:décision publique": {
-      "kind": "topic",
-      "label": "décision publique"
-    },
     "entity:État de New York": {
       "kind": "entity",
       "label": "État de New York"
@@ -319,10 +415,6 @@
     "source:Hugging Face": {
       "kind": "source",
       "label": "Hugging Face"
-    },
-    "topic:sécurité": {
-      "kind": "topic",
-      "label": "sécurité"
     },
     "entity:Hugging Face": {
       "kind": "entity",
@@ -383,18 +475,6 @@
     "topic:régulation": {
       "kind": "topic",
       "label": "régulation"
-    },
-    "entity:États-Unis": {
-      "kind": "entity",
-      "label": "États-Unis"
-    },
-    "entity:Chine": {
-      "kind": "entity",
-      "label": "Chine"
-    },
-    "entity:Congrès américain": {
-      "kind": "entity",
-      "label": "Congrès américain"
     },
     "https://www.ft.com/content/46bab41b-189d-4cfc-ad69-8959df37141f": {
       "kind": "publication",
@@ -511,10 +591,6 @@
     "https://www.lemonde.fr/economie/article/2026/12/22/ia-comment-l-europe-tente-d-exister-malgre-la-domination-americaine-et-chinoise_6824513_3234.html": {
       "kind": "publication",
       "label": "En Europe, faut-il financer les grands modèles ou leurs usages industriels ?"
-    },
-    "entity:Mistral AI": {
-      "kind": "entity",
-      "label": "Mistral AI"
     },
     "entity:Union européenne": {
       "kind": "entity",
@@ -971,6 +1047,41 @@
   },
   "edges": [
     [
+      "https://github.com/ggml-org/llama.cpp/releases/tag/b13740",
+      "source",
+      "source:ggml-org"
+    ],
+    [
+      "https://github.com/ggml-org/llama.cpp/releases/tag/b13740",
+      "topic",
+      "topic:inférence"
+    ],
+    [
+      "https://github.com/ggml-org/llama.cpp/releases/tag/b13740",
+      "topic",
+      "topic:reproductibilité"
+    ],
+    [
+      "https://github.com/ggml-org/llama.cpp/releases/tag/b13740",
+      "topic",
+      "topic:SYCL"
+    ],
+    [
+      "https://github.com/ggml-org/llama.cpp/releases/tag/b13740",
+      "entity",
+      "entity:llama.cpp"
+    ],
+    [
+      "https://github.com/ggml-org/llama.cpp/releases/tag/b13740",
+      "entity",
+      "entity:Intel"
+    ],
+    [
+      "https://github.com/ggml-org/llama.cpp/releases/tag/b13740",
+      "entity",
+      "entity:oneDNN"
+    ],
+    [
       "https://www.reuters.com/world/asia-pacific/sk-hynix-starts-hbm4e-chip-production-samsung-rivalry-intensifies-2026-12-27/",
       "source",
       "source:Reuters"
@@ -1029,6 +1140,141 @@
       "https://github.com/ggml-org/llama.cpp/releases/tag/b13725",
       "entity",
       "entity:Vulkan"
+    ],
+    [
+      "https://www.cyberattaque.org/cyberattaque-mistral-ai-confirme-une-intrusion-dans-vibe/",
+      "source",
+      "source:Cyberattaque.org"
+    ],
+    [
+      "https://www.cyberattaque.org/cyberattaque-mistral-ai-confirme-une-intrusion-dans-vibe/",
+      "topic",
+      "topic:sécurité"
+    ],
+    [
+      "https://www.cyberattaque.org/cyberattaque-mistral-ai-confirme-une-intrusion-dans-vibe/",
+      "topic",
+      "topic:agents de code"
+    ],
+    [
+      "https://www.cyberattaque.org/cyberattaque-mistral-ai-confirme-une-intrusion-dans-vibe/",
+      "topic",
+      "topic:confidentialité"
+    ],
+    [
+      "https://www.cyberattaque.org/cyberattaque-mistral-ai-confirme-une-intrusion-dans-vibe/",
+      "entity",
+      "entity:Mistral AI"
+    ],
+    [
+      "https://www.cyberattaque.org/cyberattaque-mistral-ai-confirme-une-intrusion-dans-vibe/",
+      "entity",
+      "entity:Vibe"
+    ],
+    [
+      "https://github.com/langfuse/langfuse/releases/tag/v4.106.0",
+      "source",
+      "source:Langfuse"
+    ],
+    [
+      "https://github.com/langfuse/langfuse/releases/tag/v4.106.0",
+      "topic",
+      "topic:évaluation"
+    ],
+    [
+      "https://github.com/langfuse/langfuse/releases/tag/v4.106.0",
+      "topic",
+      "topic:observabilité"
+    ],
+    [
+      "https://github.com/langfuse/langfuse/releases/tag/v4.106.0",
+      "topic",
+      "topic:MCP"
+    ],
+    [
+      "https://github.com/langfuse/langfuse/releases/tag/v4.106.0",
+      "entity",
+      "entity:Langfuse"
+    ],
+    [
+      "https://github.com/langfuse/langfuse/releases/tag/v4.106.0",
+      "entity",
+      "entity:OpenTelemetry"
+    ],
+    [
+      "https://github.com/langfuse/langfuse/releases/tag/v4.106.0",
+      "entity",
+      "entity:Redis"
+    ],
+    [
+      "https://github.com/langfuse/langfuse/releases/tag/v4.106.0",
+      "entity",
+      "entity:MCP"
+    ],
+    [
+      "https://github.com/QwenLM/qwen-code/releases/tag/v0.32.0-nightly.20261227.86ebe1c4",
+      "source",
+      "source:QwenLM"
+    ],
+    [
+      "https://github.com/QwenLM/qwen-code/releases/tag/v0.32.0-nightly.20261227.86ebe1c4",
+      "topic",
+      "topic:agents de code"
+    ],
+    [
+      "https://github.com/QwenLM/qwen-code/releases/tag/v0.32.0-nightly.20261227.86ebe1c4",
+      "topic",
+      "topic:routage"
+    ],
+    [
+      "https://github.com/QwenLM/qwen-code/releases/tag/v0.32.0-nightly.20261227.86ebe1c4",
+      "topic",
+      "topic:configuration"
+    ],
+    [
+      "https://github.com/QwenLM/qwen-code/releases/tag/v0.32.0-nightly.20261227.86ebe1c4",
+      "entity",
+      "entity:Qwen Code"
+    ],
+    [
+      "https://github.com/QwenLM/qwen-code/releases/tag/v0.32.0-nightly.20261227.86ebe1c4",
+      "entity",
+      "entity:OpenAI API"
+    ],
+    [
+      "https://www.reuters.com/world/us/trump-says-he-will-let-export-control-bill-become-law-without-his-signature-2026-12-27/",
+      "source",
+      "source:Reuters"
+    ],
+    [
+      "https://www.reuters.com/world/us/trump-says-he-will-let-export-control-bill-become-law-without-his-signature-2026-12-27/",
+      "topic",
+      "topic:puces"
+    ],
+    [
+      "https://www.reuters.com/world/us/trump-says-he-will-let-export-control-bill-become-law-without-his-signature-2026-12-27/",
+      "topic",
+      "topic:infrastructure"
+    ],
+    [
+      "https://www.reuters.com/world/us/trump-says-he-will-let-export-control-bill-become-law-without-his-signature-2026-12-27/",
+      "topic",
+      "topic:décision publique"
+    ],
+    [
+      "https://www.reuters.com/world/us/trump-says-he-will-let-export-control-bill-become-law-without-his-signature-2026-12-27/",
+      "entity",
+      "entity:États-Unis"
+    ],
+    [
+      "https://www.reuters.com/world/us/trump-says-he-will-let-export-control-bill-become-law-without-his-signature-2026-12-27/",
+      "entity",
+      "entity:Chine"
+    ],
+    [
+      "https://www.reuters.com/world/us/trump-says-he-will-let-export-control-bill-become-law-without-his-signature-2026-12-27/",
+      "entity",
+      "entity:Congrès américain"
     ],
     [
       "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.7",

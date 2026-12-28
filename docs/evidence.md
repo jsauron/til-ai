@@ -12,8 +12,13 @@
 
 | Date | Publication | Evidence | Topics |
 |---|---|---|
+| 2026-12-28 | [llama.cpp propose un mode déterministe pour certains calculs sur GPU Intel](https://github.com/ggml-org/llama.cpp/releases/tag/b13740) | Official | inférence, reproductibilité, SYCL |
 | 2026-12-27 | [SK hynix lance la production de mémoire HBM4E à huit couches](https://www.reuters.com/world/asia-pacific/sk-hynix-starts-hbm4e-chip-production-samsung-rivalry-intensifies-2026-12-27/) | Reported | puces, énergie, infrastructure |
 | 2026-12-27 | [llama.cpp relance la recherche de place pour le cache MoE](https://github.com/ggml-org/llama.cpp/releases/tag/b13725) | Official | inférence, MoE, GPU |
+| 2026-12-27 | [Mistral confirme une intrusion dans des espaces de travail Vibe](https://www.cyberattaque.org/cyberattaque-mistral-ai-confirme-une-intrusion-dans-vibe/) | Reported | sécurité, agents de code, confidentialité |
+| 2026-12-27 | [Langfuse prépare l’évaluation de conversations entières](https://github.com/langfuse/langfuse/releases/tag/v4.106.0) | Official | évaluation, observabilité, MCP |
+| 2026-12-27 | [Qwen Code teste le renommage d’un modèle sans perdre ses références](https://github.com/QwenLM/qwen-code/releases/tag/v0.32.0-nightly.20261227.86ebe1c4) | Official | agents de code, routage, configuration |
+| 2026-12-27 | [Puces IA, Donald Trump dit vouloir laisser passer le texte sans le signer](https://www.reuters.com/world/us/trump-says-he-will-let-export-control-bill-become-law-without-his-signature-2026-12-27/) | Reported | puces, infrastructure, décision publique |
 | 2026-12-26 | [LangChain corrige la lecture des outils sans paramètres](https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.7) | Official | MCP, agents, interopérabilité |
 | 2026-12-26 | [Qwen Code 0.32.0 change le chargement des compétences](https://github.com/QwenLM/qwen-code/releases/tag/v0.32.0) | Official | agents de code, MCP, permissions |
 | 2026-12-26 | [OpenCode Native préserve les réponses arrivées en fin de tâche](https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.10) | Official | agents de code, ACP, CLI |
