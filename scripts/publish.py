@@ -11,6 +11,7 @@ from scripts.story_sources import valid_source, validate_sources
 
 ROOT = Path(__file__).resolve().parents[1]
 ORIGIN = "https://github.com/jsauron/til-ai.git"
+AUTHOR = "jsauron <36155932+jsauron@users.noreply.github.com>"
 BOT = "github-actions[bot]"
 MAIL = "41898283+github-actions[bot]@users.noreply.github.com"
 
@@ -58,7 +59,7 @@ def commit_daily(key: str, *, drive: bool = False) -> None:
     # commits skip the duplicate pull_request run that would need approval.
     extra = ["-m", "[skip ci]"] if drive else []
     git("-c", "user.name=" + BOT, "-c", "user.email=" + MAIL, "commit",
-        "--author", f"{BOT} <{MAIL}>", "-m", f"Daily AI briefing {key} (Codex)", *extra, "-m", CREDIT)
+        "--author", AUTHOR, "-m", f"Daily AI briefing {key} (Codex)", *extra, "-m", CREDIT)
 
 
 def main() -> None:
