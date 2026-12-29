@@ -1254,6 +1254,152 @@
         "Chine",
         "Congrès américain"
       ]
+    },
+    {
+      "title": "LangGraph peut purger les historiques PostgreSQL avec DeltaChannel",
+      "url": "https://github.com/langchain-ai/langgraph/releases/tag/checkpointpostgres%3D%3D3.3.1",
+      "published_at": "2026-12-29T05:17:00Z",
+      "date": "2026-12-29",
+      "tags": [
+        "PostgreSQL",
+        "agents",
+        "persistance"
+      ],
+      "score": 93,
+      "source": "LangGraph",
+      "evidence": "Official",
+      "entities": [
+        "LangGraph",
+        "PostgreSQL"
+      ]
+    },
+    {
+      "title": "LangChain conserve les compteurs de jetons après désérialisation",
+      "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.8",
+      "published_at": "2026-12-29T02:04:00Z",
+      "date": "2026-12-29",
+      "tags": [
+        "coûts",
+        "observabilité",
+        "outils"
+      ],
+      "score": 90,
+      "source": "LangChain",
+      "evidence": "Official",
+      "entities": [
+        "LangChain",
+        "langchain-core"
+      ]
+    },
+    {
+      "title": "Pydantic AI charge les compétences MCP à la demande",
+      "url": "https://github.com/pydantic/pydantic-ai/releases/tag/v2.85.0",
+      "published_at": "2026-12-28T17:07:00Z",
+      "date": "2026-12-28",
+      "tags": [
+        "MCP",
+        "agents",
+        "permissions"
+      ],
+      "score": 89,
+      "source": "Pydantic AI",
+      "evidence": "Official",
+      "entities": [
+        "Pydantic AI",
+        "FastMCP"
+      ]
+    },
+    {
+      "title": "Qwen Code sépare la planification de l’exécution",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.34.0",
+      "published_at": "2026-12-29T01:00:00Z",
+      "date": "2026-12-29",
+      "tags": [
+        "code",
+        "agents",
+        "contexte"
+      ],
+      "score": 86,
+      "source": "Qwen Code",
+      "evidence": "Official",
+      "entities": [
+        "Qwen Code",
+        "Web Shell"
+      ]
+    },
+    {
+      "title": "OpenClaw efface les conversations locales après un changement de compte confirmé",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.24-beta.3",
+      "published_at": "2026-12-28T20:38:00Z",
+      "date": "2026-12-28",
+      "tags": [
+        "sécurité",
+        "cache",
+        "bêta"
+      ],
+      "score": 85,
+      "source": "OpenClaw",
+      "evidence": "Official",
+      "entities": [
+        "OpenClaw",
+        "Gateway"
+      ]
+    },
+    {
+      "title": "États-Unis · Sept chercheurs mettent en cause les revues de sécurité",
+      "url": "https://www.reuters.com/legal/litigation/former-openai-anthropic-researchers-detail-effort-lower-safety-standards-court-2026-12-28/",
+      "published_at": "2026-12-28T17:07:20Z",
+      "date": "2026-12-28",
+      "tags": [
+        "sécurité",
+        "évaluation",
+        "justice"
+      ],
+      "score": 84,
+      "source": "Reuters",
+      "evidence": "Reported",
+      "entities": [
+        "OpenAI",
+        "Anthropic",
+        "Meta",
+        "Reuters"
+      ]
+    },
+    {
+      "title": "Claude Desktop · Les limites connues du test antifraude",
+      "url": "https://www.numerama.com/tech/2408639-cetait-un-test-un-ingenieur-danthropic-admet-que-claude-desktop-inspectait-en-douce-le-pc-de-certains-utilisateurs.html",
+      "published_at": "2026-12-28T08:56:00Z",
+      "date": "2026-12-28",
+      "tags": [
+        "confidentialité",
+        "poste de travail"
+      ],
+      "score": 77,
+      "source": "Numerama",
+      "evidence": "Reported",
+      "entities": [
+        "Claude Desktop",
+        "Anthropic",
+        "Numerama"
+      ]
+    },
+    {
+      "title": "Israël réexamine ses exportations de gaz face aux besoins des centres de données",
+      "url": "https://www.reuters.com/business/energy/israel-reassess-natural-gas-export-policy-local-ai-energy-needs-grow-2026-12-28/",
+      "published_at": "2026-12-28T12:23:02Z",
+      "date": "2026-12-28",
+      "tags": [
+        "énergie",
+        "infrastructure",
+        "décision publique"
+      ],
+      "score": 74,
+      "source": "Reuters",
+      "evidence": "Reported",
+      "entities": [
+        "Israël",
+        "Reuters"
+      ]
     }
   ],
   "urls": [
@@ -1337,7 +1483,15 @@
     "https://github.com/langfuse/langfuse/releases/tag/v4.106.0",
     "https://github.com/QwenLM/qwen-code/releases/tag/v0.32.0-nightly.20261227.86ebe1c4",
     "https://github.com/ggml-org/llama.cpp/releases/tag/b13740",
-    "https://www.reuters.com/world/us/trump-says-he-will-let-export-control-bill-become-law-without-his-signature-2026-12-27/"
+    "https://www.reuters.com/world/us/trump-says-he-will-let-export-control-bill-become-law-without-his-signature-2026-12-27/",
+    "https://github.com/langchain-ai/langgraph/releases/tag/checkpointpostgres%3D%3D3.3.1",
+    "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.8",
+    "https://github.com/pydantic/pydantic-ai/releases/tag/v2.85.0",
+    "https://github.com/QwenLM/qwen-code/releases/tag/v0.34.0",
+    "https://github.com/openclaw/openclaw/releases/tag/v2026.12.24-beta.3",
+    "https://www.reuters.com/legal/litigation/former-openai-anthropic-researchers-detail-effort-lower-safety-standards-court-2026-12-28/",
+    "https://www.numerama.com/tech/2408639-cetait-un-test-un-ingenieur-danthropic-admet-que-claude-desktop-inspectait-en-douce-le-pc-de-certains-utilisateurs.html",
+    "https://www.reuters.com/business/energy/israel-reassess-natural-gas-export-policy-local-ai-energy-needs-grow-2026-12-28/"
   ],
   "last_success": null
 }

@@ -12,7 +12,15 @@
 
 | Date | Publication | Evidence | Topics |
 |---|---|---|
+| 2026-12-29 | [LangGraph peut purger les historiques PostgreSQL avec DeltaChannel](https://github.com/langchain-ai/langgraph/releases/tag/checkpointpostgres%3D%3D3.3.1) | Official | PostgreSQL, agents, persistance |
+| 2026-12-29 | [LangChain conserve les compteurs de jetons après désérialisation](https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.8) | Official | coûts, observabilité, outils |
+| 2026-12-29 | [Qwen Code sépare la planification de l’exécution](https://github.com/QwenLM/qwen-code/releases/tag/v0.34.0) | Official | code, agents, contexte |
 | 2026-12-28 | [llama.cpp propose un mode déterministe pour certains calculs sur GPU Intel](https://github.com/ggml-org/llama.cpp/releases/tag/b13740) | Official | inférence, reproductibilité, SYCL |
+| 2026-12-28 | [Pydantic AI charge les compétences MCP à la demande](https://github.com/pydantic/pydantic-ai/releases/tag/v2.85.0) | Official | MCP, agents, permissions |
+| 2026-12-28 | [OpenClaw efface les conversations locales après un changement de compte confirmé](https://github.com/openclaw/openclaw/releases/tag/v2026.12.24-beta.3) | Official | sécurité, cache, bêta |
+| 2026-12-28 | [États-Unis · Sept chercheurs mettent en cause les revues de sécurité](https://www.reuters.com/legal/litigation/former-openai-anthropic-researchers-detail-effort-lower-safety-standards-court-2026-12-28/) | Reported | sécurité, évaluation, justice |
+| 2026-12-28 | [Claude Desktop · Les limites connues du test antifraude](https://www.numerama.com/tech/2408639-cetait-un-test-un-ingenieur-danthropic-admet-que-claude-desktop-inspectait-en-douce-le-pc-de-certains-utilisateurs.html) | Reported | confidentialité, poste de travail |
+| 2026-12-28 | [Israël réexamine ses exportations de gaz face aux besoins des centres de données](https://www.reuters.com/business/energy/israel-reassess-natural-gas-export-policy-local-ai-energy-needs-grow-2026-12-28/) | Reported | énergie, infrastructure, décision publique |
 | 2026-12-27 | [SK hynix lance la production de mémoire HBM4E à huit couches](https://www.reuters.com/world/asia-pacific/sk-hynix-starts-hbm4e-chip-production-samsung-rivalry-intensifies-2026-12-27/) | Reported | puces, énergie, infrastructure |
 | 2026-12-27 | [llama.cpp relance la recherche de place pour le cache MoE](https://github.com/ggml-org/llama.cpp/releases/tag/b13725) | Official | inférence, MoE, GPU |
 | 2026-12-27 | [Mistral confirme une intrusion dans des espaces de travail Vibe](https://www.cyberattaque.org/cyberattaque-mistral-ai-confirme-une-intrusion-dans-vibe/) | Reported | sécurité, agents de code, confidentialité |
