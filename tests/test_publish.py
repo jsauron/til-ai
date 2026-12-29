@@ -33,6 +33,8 @@ class PublicationTests(unittest.TestCase):
         with patch("scripts.publish.git") as git:
             commit_daily("2026-12-22")
             args = git.call_args.args
+            self.assertEqual(args[args.index("--author") + 1],
+                             "jsauron <36155932+jsauron@users.noreply.github.com>")
             self.assertEqual(args[-2:], ("-m", "Co-authored-by: Codex <codex@openai.com>"))
             self.assertEqual(args.count(args[-1]), 1)
 
