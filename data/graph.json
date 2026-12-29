@@ -1,5 +1,85 @@
 {
   "nodes": {
+    "https://github.com/langchain-ai/langgraph/releases/tag/checkpointpostgres%3D%3D3.3.1": {
+      "kind": "publication",
+      "label": "LangGraph peut purger les historiques PostgreSQL avec DeltaChannel"
+    },
+    "source:LangGraph": {
+      "kind": "source",
+      "label": "LangGraph"
+    },
+    "topic:PostgreSQL": {
+      "kind": "topic",
+      "label": "PostgreSQL"
+    },
+    "topic:agents": {
+      "kind": "topic",
+      "label": "agents"
+    },
+    "topic:persistance": {
+      "kind": "topic",
+      "label": "persistance"
+    },
+    "entity:LangGraph": {
+      "kind": "entity",
+      "label": "LangGraph"
+    },
+    "entity:PostgreSQL": {
+      "kind": "entity",
+      "label": "PostgreSQL"
+    },
+    "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.8": {
+      "kind": "publication",
+      "label": "LangChain conserve les compteurs de jetons après désérialisation"
+    },
+    "source:LangChain": {
+      "kind": "source",
+      "label": "LangChain"
+    },
+    "topic:coûts": {
+      "kind": "topic",
+      "label": "coûts"
+    },
+    "topic:observabilité": {
+      "kind": "topic",
+      "label": "observabilité"
+    },
+    "topic:outils": {
+      "kind": "topic",
+      "label": "outils"
+    },
+    "entity:LangChain": {
+      "kind": "entity",
+      "label": "LangChain"
+    },
+    "entity:langchain-core": {
+      "kind": "entity",
+      "label": "langchain-core"
+    },
+    "https://github.com/QwenLM/qwen-code/releases/tag/v0.34.0": {
+      "kind": "publication",
+      "label": "Qwen Code sépare la planification de l’exécution"
+    },
+    "source:Qwen Code": {
+      "kind": "source",
+      "label": "Qwen Code"
+    },
+    "topic:code": {
+      "kind": "topic",
+      "label": "code"
+    },
+    "topic:contexte": {
+      "kind": "topic",
+      "label": "contexte"
+    },
+    "entity:Qwen Code": {
+      "kind": "entity",
+      "label": "Qwen Code"
+    },
+    "entity:Web Shell": {
+      "kind": "entity",
+      "label": "Web Shell"
+    },
     "https://github.com/ggml-org/llama.cpp/releases/tag/b13740": {
       "kind": "publication",
       "label": "llama.cpp propose un mode déterministe pour certains calculs sur GPU Intel"
@@ -32,17 +112,117 @@
       "kind": "entity",
       "label": "oneDNN"
     },
-    "https://www.reuters.com/world/asia-pacific/sk-hynix-starts-hbm4e-chip-production-samsung-rivalry-intensifies-2026-12-27/": {
+    "https://github.com/pydantic/pydantic-ai/releases/tag/v2.85.0": {
       "kind": "publication",
-      "label": "SK hynix lance la production de mémoire HBM4E à huit couches"
+      "label": "Pydantic AI charge les compétences MCP à la demande"
+    },
+    "source:Pydantic AI": {
+      "kind": "source",
+      "label": "Pydantic AI"
+    },
+    "topic:MCP": {
+      "kind": "topic",
+      "label": "MCP"
+    },
+    "topic:permissions": {
+      "kind": "topic",
+      "label": "permissions"
+    },
+    "entity:Pydantic AI": {
+      "kind": "entity",
+      "label": "Pydantic AI"
+    },
+    "entity:FastMCP": {
+      "kind": "entity",
+      "label": "FastMCP"
+    },
+    "https://github.com/openclaw/openclaw/releases/tag/v2026.12.24-beta.3": {
+      "kind": "publication",
+      "label": "OpenClaw efface les conversations locales après un changement de compte confirmé"
+    },
+    "source:OpenClaw": {
+      "kind": "source",
+      "label": "OpenClaw"
+    },
+    "topic:sécurité": {
+      "kind": "topic",
+      "label": "sécurité"
+    },
+    "topic:cache": {
+      "kind": "topic",
+      "label": "cache"
+    },
+    "topic:bêta": {
+      "kind": "topic",
+      "label": "bêta"
+    },
+    "entity:OpenClaw": {
+      "kind": "entity",
+      "label": "OpenClaw"
+    },
+    "entity:Gateway": {
+      "kind": "entity",
+      "label": "Gateway"
+    },
+    "https://www.reuters.com/legal/litigation/former-openai-anthropic-researchers-detail-effort-lower-safety-standards-court-2026-12-28/": {
+      "kind": "publication",
+      "label": "États-Unis · Sept chercheurs mettent en cause les revues de sécurité"
     },
     "source:Reuters": {
       "kind": "source",
       "label": "Reuters"
     },
-    "topic:puces": {
+    "topic:évaluation": {
       "kind": "topic",
-      "label": "puces"
+      "label": "évaluation"
+    },
+    "topic:justice": {
+      "kind": "topic",
+      "label": "justice"
+    },
+    "entity:OpenAI": {
+      "kind": "entity",
+      "label": "OpenAI"
+    },
+    "entity:Anthropic": {
+      "kind": "entity",
+      "label": "Anthropic"
+    },
+    "entity:Meta": {
+      "kind": "entity",
+      "label": "Meta"
+    },
+    "entity:Reuters": {
+      "kind": "entity",
+      "label": "Reuters"
+    },
+    "https://www.numerama.com/tech/2408639-cetait-un-test-un-ingenieur-danthropic-admet-que-claude-desktop-inspectait-en-douce-le-pc-de-certains-utilisateurs.html": {
+      "kind": "publication",
+      "label": "Claude Desktop · Les limites connues du test antifraude"
+    },
+    "source:Numerama": {
+      "kind": "source",
+      "label": "Numerama"
+    },
+    "topic:confidentialité": {
+      "kind": "topic",
+      "label": "confidentialité"
+    },
+    "topic:poste de travail": {
+      "kind": "topic",
+      "label": "poste de travail"
+    },
+    "entity:Claude Desktop": {
+      "kind": "entity",
+      "label": "Claude Desktop"
+    },
+    "entity:Numerama": {
+      "kind": "entity",
+      "label": "Numerama"
+    },
+    "https://www.reuters.com/business/energy/israel-reassess-natural-gas-export-policy-local-ai-energy-needs-grow-2026-12-28/": {
+      "kind": "publication",
+      "label": "Israël réexamine ses exportations de gaz face aux besoins des centres de données"
     },
     "topic:énergie": {
       "kind": "topic",
@@ -51,6 +231,22 @@
     "topic:infrastructure": {
       "kind": "topic",
       "label": "infrastructure"
+    },
+    "topic:décision publique": {
+      "kind": "topic",
+      "label": "décision publique"
+    },
+    "entity:Israël": {
+      "kind": "entity",
+      "label": "Israël"
+    },
+    "https://www.reuters.com/world/asia-pacific/sk-hynix-starts-hbm4e-chip-production-samsung-rivalry-intensifies-2026-12-27/": {
+      "kind": "publication",
+      "label": "SK hynix lance la production de mémoire HBM4E à huit couches"
+    },
+    "topic:puces": {
+      "kind": "topic",
+      "label": "puces"
     },
     "entity:SK hynix": {
       "kind": "entity",
@@ -84,17 +280,9 @@
       "kind": "source",
       "label": "Cyberattaque.org"
     },
-    "topic:sécurité": {
-      "kind": "topic",
-      "label": "sécurité"
-    },
     "topic:agents de code": {
       "kind": "topic",
       "label": "agents de code"
-    },
-    "topic:confidentialité": {
-      "kind": "topic",
-      "label": "confidentialité"
     },
     "entity:Mistral AI": {
       "kind": "entity",
@@ -111,18 +299,6 @@
     "source:Langfuse": {
       "kind": "source",
       "label": "Langfuse"
-    },
-    "topic:évaluation": {
-      "kind": "topic",
-      "label": "évaluation"
-    },
-    "topic:observabilité": {
-      "kind": "topic",
-      "label": "observabilité"
-    },
-    "topic:MCP": {
-      "kind": "topic",
-      "label": "MCP"
     },
     "entity:Langfuse": {
       "kind": "entity",
@@ -156,10 +332,6 @@
       "kind": "topic",
       "label": "configuration"
     },
-    "entity:Qwen Code": {
-      "kind": "entity",
-      "label": "Qwen Code"
-    },
     "entity:OpenAI API": {
       "kind": "entity",
       "label": "OpenAI API"
@@ -167,10 +339,6 @@
     "https://www.reuters.com/world/us/trump-says-he-will-let-export-control-bill-become-law-without-his-signature-2026-12-27/": {
       "kind": "publication",
       "label": "Puces IA, Donald Trump dit vouloir laisser passer le texte sans le signer"
-    },
-    "topic:décision publique": {
-      "kind": "topic",
-      "label": "décision publique"
     },
     "entity:États-Unis": {
       "kind": "entity",
@@ -188,33 +356,13 @@
       "kind": "publication",
       "label": "LangChain corrige la lecture des outils sans paramètres"
     },
-    "source:LangChain": {
-      "kind": "source",
-      "label": "LangChain"
-    },
-    "topic:agents": {
-      "kind": "topic",
-      "label": "agents"
-    },
     "topic:interopérabilité": {
       "kind": "topic",
       "label": "interopérabilité"
     },
-    "entity:LangChain": {
-      "kind": "entity",
-      "label": "LangChain"
-    },
-    "entity:langchain-core": {
-      "kind": "entity",
-      "label": "langchain-core"
-    },
     "https://github.com/QwenLM/qwen-code/releases/tag/v0.32.0": {
       "kind": "publication",
       "label": "Qwen Code 0.32.0 change le chargement des compétences"
-    },
-    "topic:permissions": {
-      "kind": "topic",
-      "label": "permissions"
     },
     "https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.10": {
       "kind": "publication",
@@ -247,14 +395,6 @@
     "https://www.numerama.com/tech/2408415-jespere-que-ce-sera-utile-le-createur-de-claude-code-affirme-avoir-transforme-sa-facon-dutiliser-son-propre-outil-et-partage-ses-conseils-pour-lui-deleguer-presque-tout.html": {
       "kind": "publication",
       "label": "Claude Code, comment vérifier le travail délégué"
-    },
-    "source:Numerama": {
-      "kind": "source",
-      "label": "Numerama"
-    },
-    "entity:Anthropic": {
-      "kind": "entity",
-      "label": "Anthropic"
     },
     "entity:Claude Code": {
       "kind": "entity",
@@ -295,10 +435,6 @@
     "source:BerriAI": {
       "kind": "source",
       "label": "BerriAI"
-    },
-    "topic:outils": {
-      "kind": "topic",
-      "label": "outils"
     },
     "entity:LiteLLM": {
       "kind": "entity",
@@ -376,21 +512,9 @@
       "kind": "publication",
       "label": "OpenClaw teste la restauration des conversations après un échec"
     },
-    "source:OpenClaw": {
-      "kind": "source",
-      "label": "OpenClaw"
-    },
     "topic:fiabilité": {
       "kind": "topic",
       "label": "fiabilité"
-    },
-    "topic:bêta": {
-      "kind": "topic",
-      "label": "bêta"
-    },
-    "entity:OpenClaw": {
-      "kind": "entity",
-      "label": "OpenClaw"
     },
     "https://www.theguardian.com/us-news/2026/dec/25/new-york-kathy-hochul-datacenters": {
       "kind": "publication",
@@ -439,10 +563,6 @@
     "topic:sdk": {
       "kind": "topic",
       "label": "sdk"
-    },
-    "entity:OpenAI": {
-      "kind": "entity",
-      "label": "OpenAI"
     },
     "entity:Agents SDK": {
       "kind": "entity",
@@ -1047,6 +1167,96 @@
   },
   "edges": [
     [
+      "https://github.com/langchain-ai/langgraph/releases/tag/checkpointpostgres%3D%3D3.3.1",
+      "source",
+      "source:LangGraph"
+    ],
+    [
+      "https://github.com/langchain-ai/langgraph/releases/tag/checkpointpostgres%3D%3D3.3.1",
+      "topic",
+      "topic:PostgreSQL"
+    ],
+    [
+      "https://github.com/langchain-ai/langgraph/releases/tag/checkpointpostgres%3D%3D3.3.1",
+      "topic",
+      "topic:agents"
+    ],
+    [
+      "https://github.com/langchain-ai/langgraph/releases/tag/checkpointpostgres%3D%3D3.3.1",
+      "topic",
+      "topic:persistance"
+    ],
+    [
+      "https://github.com/langchain-ai/langgraph/releases/tag/checkpointpostgres%3D%3D3.3.1",
+      "entity",
+      "entity:LangGraph"
+    ],
+    [
+      "https://github.com/langchain-ai/langgraph/releases/tag/checkpointpostgres%3D%3D3.3.1",
+      "entity",
+      "entity:PostgreSQL"
+    ],
+    [
+      "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.8",
+      "source",
+      "source:LangChain"
+    ],
+    [
+      "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.8",
+      "topic",
+      "topic:coûts"
+    ],
+    [
+      "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.8",
+      "topic",
+      "topic:observabilité"
+    ],
+    [
+      "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.8",
+      "topic",
+      "topic:outils"
+    ],
+    [
+      "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.8",
+      "entity",
+      "entity:LangChain"
+    ],
+    [
+      "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.8",
+      "entity",
+      "entity:langchain-core"
+    ],
+    [
+      "https://github.com/QwenLM/qwen-code/releases/tag/v0.34.0",
+      "source",
+      "source:Qwen Code"
+    ],
+    [
+      "https://github.com/QwenLM/qwen-code/releases/tag/v0.34.0",
+      "topic",
+      "topic:code"
+    ],
+    [
+      "https://github.com/QwenLM/qwen-code/releases/tag/v0.34.0",
+      "topic",
+      "topic:agents"
+    ],
+    [
+      "https://github.com/QwenLM/qwen-code/releases/tag/v0.34.0",
+      "topic",
+      "topic:contexte"
+    ],
+    [
+      "https://github.com/QwenLM/qwen-code/releases/tag/v0.34.0",
+      "entity",
+      "entity:Qwen Code"
+    ],
+    [
+      "https://github.com/QwenLM/qwen-code/releases/tag/v0.34.0",
+      "entity",
+      "entity:Web Shell"
+    ],
+    [
       "https://github.com/ggml-org/llama.cpp/releases/tag/b13740",
       "source",
       "source:ggml-org"
@@ -1080,6 +1290,166 @@
       "https://github.com/ggml-org/llama.cpp/releases/tag/b13740",
       "entity",
       "entity:oneDNN"
+    ],
+    [
+      "https://github.com/pydantic/pydantic-ai/releases/tag/v2.85.0",
+      "source",
+      "source:Pydantic AI"
+    ],
+    [
+      "https://github.com/pydantic/pydantic-ai/releases/tag/v2.85.0",
+      "topic",
+      "topic:MCP"
+    ],
+    [
+      "https://github.com/pydantic/pydantic-ai/releases/tag/v2.85.0",
+      "topic",
+      "topic:agents"
+    ],
+    [
+      "https://github.com/pydantic/pydantic-ai/releases/tag/v2.85.0",
+      "topic",
+      "topic:permissions"
+    ],
+    [
+      "https://github.com/pydantic/pydantic-ai/releases/tag/v2.85.0",
+      "entity",
+      "entity:Pydantic AI"
+    ],
+    [
+      "https://github.com/pydantic/pydantic-ai/releases/tag/v2.85.0",
+      "entity",
+      "entity:FastMCP"
+    ],
+    [
+      "https://github.com/openclaw/openclaw/releases/tag/v2026.12.24-beta.3",
+      "source",
+      "source:OpenClaw"
+    ],
+    [
+      "https://github.com/openclaw/openclaw/releases/tag/v2026.12.24-beta.3",
+      "topic",
+      "topic:sécurité"
+    ],
+    [
+      "https://github.com/openclaw/openclaw/releases/tag/v2026.12.24-beta.3",
+      "topic",
+      "topic:cache"
+    ],
+    [
+      "https://github.com/openclaw/openclaw/releases/tag/v2026.12.24-beta.3",
+      "topic",
+      "topic:bêta"
+    ],
+    [
+      "https://github.com/openclaw/openclaw/releases/tag/v2026.12.24-beta.3",
+      "entity",
+      "entity:OpenClaw"
+    ],
+    [
+      "https://github.com/openclaw/openclaw/releases/tag/v2026.12.24-beta.3",
+      "entity",
+      "entity:Gateway"
+    ],
+    [
+      "https://www.reuters.com/legal/litigation/former-openai-anthropic-researchers-detail-effort-lower-safety-standards-court-2026-12-28/",
+      "source",
+      "source:Reuters"
+    ],
+    [
+      "https://www.reuters.com/legal/litigation/former-openai-anthropic-researchers-detail-effort-lower-safety-standards-court-2026-12-28/",
+      "topic",
+      "topic:sécurité"
+    ],
+    [
+      "https://www.reuters.com/legal/litigation/former-openai-anthropic-researchers-detail-effort-lower-safety-standards-court-2026-12-28/",
+      "topic",
+      "topic:évaluation"
+    ],
+    [
+      "https://www.reuters.com/legal/litigation/former-openai-anthropic-researchers-detail-effort-lower-safety-standards-court-2026-12-28/",
+      "topic",
+      "topic:justice"
+    ],
+    [
+      "https://www.reuters.com/legal/litigation/former-openai-anthropic-researchers-detail-effort-lower-safety-standards-court-2026-12-28/",
+      "entity",
+      "entity:OpenAI"
+    ],
+    [
+      "https://www.reuters.com/legal/litigation/former-openai-anthropic-researchers-detail-effort-lower-safety-standards-court-2026-12-28/",
+      "entity",
+      "entity:Anthropic"
+    ],
+    [
+      "https://www.reuters.com/legal/litigation/former-openai-anthropic-researchers-detail-effort-lower-safety-standards-court-2026-12-28/",
+      "entity",
+      "entity:Meta"
+    ],
+    [
+      "https://www.reuters.com/legal/litigation/former-openai-anthropic-researchers-detail-effort-lower-safety-standards-court-2026-12-28/",
+      "entity",
+      "entity:Reuters"
+    ],
+    [
+      "https://www.numerama.com/tech/2408639-cetait-un-test-un-ingenieur-danthropic-admet-que-claude-desktop-inspectait-en-douce-le-pc-de-certains-utilisateurs.html",
+      "source",
+      "source:Numerama"
+    ],
+    [
+      "https://www.numerama.com/tech/2408639-cetait-un-test-un-ingenieur-danthropic-admet-que-claude-desktop-inspectait-en-douce-le-pc-de-certains-utilisateurs.html",
+      "topic",
+      "topic:confidentialité"
+    ],
+    [
+      "https://www.numerama.com/tech/2408639-cetait-un-test-un-ingenieur-danthropic-admet-que-claude-desktop-inspectait-en-douce-le-pc-de-certains-utilisateurs.html",
+      "topic",
+      "topic:poste de travail"
+    ],
+    [
+      "https://www.numerama.com/tech/2408639-cetait-un-test-un-ingenieur-danthropic-admet-que-claude-desktop-inspectait-en-douce-le-pc-de-certains-utilisateurs.html",
+      "entity",
+      "entity:Claude Desktop"
+    ],
+    [
+      "https://www.numerama.com/tech/2408639-cetait-un-test-un-ingenieur-danthropic-admet-que-claude-desktop-inspectait-en-douce-le-pc-de-certains-utilisateurs.html",
+      "entity",
+      "entity:Anthropic"
+    ],
+    [
+      "https://www.numerama.com/tech/2408639-cetait-un-test-un-ingenieur-danthropic-admet-que-claude-desktop-inspectait-en-douce-le-pc-de-certains-utilisateurs.html",
+      "entity",
+      "entity:Numerama"
+    ],
+    [
+      "https://www.reuters.com/business/energy/israel-reassess-natural-gas-export-policy-local-ai-energy-needs-grow-2026-12-28/",
+      "source",
+      "source:Reuters"
+    ],
+    [
+      "https://www.reuters.com/business/energy/israel-reassess-natural-gas-export-policy-local-ai-energy-needs-grow-2026-12-28/",
+      "topic",
+      "topic:énergie"
+    ],
+    [
+      "https://www.reuters.com/business/energy/israel-reassess-natural-gas-export-policy-local-ai-energy-needs-grow-2026-12-28/",
+      "topic",
+      "topic:infrastructure"
+    ],
+    [
+      "https://www.reuters.com/business/energy/israel-reassess-natural-gas-export-policy-local-ai-energy-needs-grow-2026-12-28/",
+      "topic",
+      "topic:décision publique"
+    ],
+    [
+      "https://www.reuters.com/business/energy/israel-reassess-natural-gas-export-policy-local-ai-energy-needs-grow-2026-12-28/",
+      "entity",
+      "entity:Israël"
+    ],
+    [
+      "https://www.reuters.com/business/energy/israel-reassess-natural-gas-export-policy-local-ai-energy-needs-grow-2026-12-28/",
+      "entity",
+      "entity:Reuters"
     ],
     [
       "https://www.reuters.com/world/asia-pacific/sk-hynix-starts-hbm4e-chip-production-samsung-rivalry-intensifies-2026-12-27/",
