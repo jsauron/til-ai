@@ -1400,6 +1400,147 @@
         "Israël",
         "Reuters"
       ]
+    },
+    {
+      "title": "Conductor 0.1.58 applique enfin les délais MCP sur stdio",
+      "url": "https://github.com/microsoft/conductor/releases/tag/v0.1.58",
+      "published_at": "2026-12-29T11:44:51Z",
+      "date": "2026-12-29",
+      "tags": [
+        "MCP",
+        "orchestration"
+      ],
+      "score": 96,
+      "source": "Microsoft",
+      "evidence": "Official",
+      "entities": [
+        "Conductor",
+        "Microsoft"
+      ]
+    },
+    {
+      "title": "Google signale une copie de code de deux modèles Gemini",
+      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+      "published_at": "2026-12-29T14:00:00Z",
+      "date": "2026-12-29",
+      "tags": [
+        "sécurité",
+        "LLM"
+      ],
+      "score": 95,
+      "source": "Google",
+      "evidence": "Official",
+      "entities": [
+        "Google",
+        "Gemini 4 Hydrogen",
+        "Gemini 4 Carbon"
+      ]
+    },
+    {
+      "title": "RAG-Anything 1.4.5 protège les passages partagés lors d’une suppression",
+      "url": "https://github.com/HKUDS/RAG-Anything/releases/tag/v1.4.5",
+      "published_at": "2026-12-29T08:17:49Z",
+      "date": "2026-12-29",
+      "tags": [
+        "RAG",
+        "graphe de connaissances",
+        "indexation"
+      ],
+      "score": 94,
+      "source": "HKUDS",
+      "evidence": "Official",
+      "entities": [
+        "RAG-Anything"
+      ]
+    },
+    {
+      "title": "TRL 1.21.0 réduit le coût de l’attention sur les trajectoires ramifiées",
+      "url": "https://github.com/huggingface/trl/releases/tag/v1.21.0",
+      "published_at": "2026-12-29T07:03:57Z",
+      "date": "2026-12-29",
+      "tags": [
+        "fine-tuning",
+        "GRPO",
+        "GPU"
+      ],
+      "score": 93,
+      "source": "Hugging Face",
+      "evidence": "Official",
+      "entities": [
+        "TRL",
+        "AsyncGRPO",
+        "NVIDIA B300"
+      ]
+    },
+    {
+      "title": "OpenCode 2.7.0 déplace les requêtes web dans Code Mode",
+      "url": "https://github.com/anomalyco/opencode/releases/tag/v2.7.0",
+      "published_at": "2026-12-29T08:51:22Z",
+      "date": "2026-12-29",
+      "tags": [
+        "agents de code",
+        "permissions"
+      ],
+      "score": 91,
+      "source": "OpenCode",
+      "evidence": "Official",
+      "entities": [
+        "OpenCode",
+        "Code Mode"
+      ]
+    },
+    {
+      "title": "n8n 2.50.21 autorise la purge des versions MCP redondantes",
+      "url": "https://github.com/n8n-io/n8n/releases/tag/n8n@2.50.21",
+      "published_at": "2026-12-29T08:19:18Z",
+      "date": "2026-12-29",
+      "tags": [
+        "MCP",
+        "rétention"
+      ],
+      "score": 89,
+      "source": "n8n",
+      "evidence": "Official",
+      "entities": [
+        "n8n"
+      ]
+    },
+    {
+      "title": "Après 64 relais, les arguments d’un outil peuvent dériver",
+      "url": "https://huggingface.co/blog/prabhatkr/agent-handoff-bfcl-live",
+      "published_at": "2026-12-29T09:45:26.745Z",
+      "date": "2026-12-29",
+      "tags": [
+        "agents",
+        "évaluation",
+        "modèles ouverts"
+      ],
+      "score": 84,
+      "source": "Prabhat sur Hugging Face",
+      "evidence": "Research note",
+      "entities": [
+        "BFCL",
+        "Qwen2.5-7B-Instruct",
+        "Agent Bridge"
+      ]
+    },
+    {
+      "title": "Pékin réagit au projet américain sur les puces IA",
+      "url": "https://www.reuters.com/world/china/china-blames-taiwan-betraying-its-own-interests-over-us-chip-bill-2026-12-30/",
+      "published_at": "2026-12-30T04:29:48Z",
+      "date": "2026-12-30",
+      "tags": [
+        "puces",
+        "politique publique"
+      ],
+      "score": 72,
+      "source": "Reuters",
+      "evidence": "Reported",
+      "entities": [
+        "Chine",
+        "Taïwan",
+        "États-Unis"
+      ]
     }
   ],
   "urls": [
@@ -1491,7 +1632,15 @@
     "https://github.com/openclaw/openclaw/releases/tag/v2026.12.24-beta.3",
     "https://www.reuters.com/legal/litigation/former-openai-anthropic-researchers-detail-effort-lower-safety-standards-court-2026-12-28/",
     "https://www.numerama.com/tech/2408639-cetait-un-test-un-ingenieur-danthropic-admet-que-claude-desktop-inspectait-en-douce-le-pc-de-certains-utilisateurs.html",
-    "https://www.reuters.com/business/energy/israel-reassess-natural-gas-export-policy-local-ai-energy-needs-grow-2026-12-28/"
+    "https://www.reuters.com/business/energy/israel-reassess-natural-gas-export-policy-local-ai-energy-needs-grow-2026-12-28/",
+    "https://github.com/microsoft/conductor/releases/tag/v0.1.58",
+    "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+    "https://github.com/HKUDS/RAG-Anything/releases/tag/v1.4.5",
+    "https://github.com/huggingface/trl/releases/tag/v1.21.0",
+    "https://github.com/anomalyco/opencode/releases/tag/v2.7.0",
+    "https://github.com/n8n-io/n8n/releases/tag/n8n@2.50.21",
+    "https://huggingface.co/blog/prabhatkr/agent-handoff-bfcl-live",
+    "https://www.reuters.com/world/china/china-blames-taiwan-betraying-its-own-interests-over-us-chip-bill-2026-12-30/"
   ],
   "last_success": null
 }
