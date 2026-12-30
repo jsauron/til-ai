@@ -1,5 +1,33 @@
 {
   "nodes": {
+    "https://www.reuters.com/world/china/china-blames-taiwan-betraying-its-own-interests-over-us-chip-bill-2026-12-30/": {
+      "kind": "publication",
+      "label": "Pékin réagit au projet américain sur les puces IA"
+    },
+    "source:Reuters": {
+      "kind": "source",
+      "label": "Reuters"
+    },
+    "topic:puces": {
+      "kind": "topic",
+      "label": "puces"
+    },
+    "topic:politique publique": {
+      "kind": "topic",
+      "label": "politique publique"
+    },
+    "entity:Chine": {
+      "kind": "entity",
+      "label": "Chine"
+    },
+    "entity:Taïwan": {
+      "kind": "entity",
+      "label": "Taïwan"
+    },
+    "entity:États-Unis": {
+      "kind": "entity",
+      "label": "États-Unis"
+    },
     "https://github.com/langchain-ai/langgraph/releases/tag/checkpointpostgres%3D%3D3.3.1": {
       "kind": "publication",
       "label": "LangGraph peut purger les historiques PostgreSQL avec DeltaChannel"
@@ -80,6 +108,182 @@
       "kind": "entity",
       "label": "Web Shell"
     },
+    "https://github.com/microsoft/conductor/releases/tag/v0.1.58": {
+      "kind": "publication",
+      "label": "Conductor 0.1.58 applique enfin les délais MCP sur stdio"
+    },
+    "source:Microsoft": {
+      "kind": "source",
+      "label": "Microsoft"
+    },
+    "topic:MCP": {
+      "kind": "topic",
+      "label": "MCP"
+    },
+    "topic:orchestration": {
+      "kind": "topic",
+      "label": "orchestration"
+    },
+    "entity:Conductor": {
+      "kind": "entity",
+      "label": "Conductor"
+    },
+    "entity:Microsoft": {
+      "kind": "entity",
+      "label": "Microsoft"
+    },
+    "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/": {
+      "kind": "publication",
+      "label": "Google signale une copie de code de deux modèles Gemini"
+    },
+    "source:Google": {
+      "kind": "source",
+      "label": "Google"
+    },
+    "topic:sécurité": {
+      "kind": "topic",
+      "label": "sécurité"
+    },
+    "topic:LLM": {
+      "kind": "topic",
+      "label": "LLM"
+    },
+    "entity:Google": {
+      "kind": "entity",
+      "label": "Google"
+    },
+    "entity:Gemini 4 Hydrogen": {
+      "kind": "entity",
+      "label": "Gemini 4 Hydrogen"
+    },
+    "entity:Gemini 4 Carbon": {
+      "kind": "entity",
+      "label": "Gemini 4 Carbon"
+    },
+    "https://github.com/HKUDS/RAG-Anything/releases/tag/v1.4.5": {
+      "kind": "publication",
+      "label": "RAG-Anything 1.4.5 protège les passages partagés lors d’une suppression"
+    },
+    "source:HKUDS": {
+      "kind": "source",
+      "label": "HKUDS"
+    },
+    "topic:RAG": {
+      "kind": "topic",
+      "label": "RAG"
+    },
+    "topic:graphe de connaissances": {
+      "kind": "topic",
+      "label": "graphe de connaissances"
+    },
+    "topic:indexation": {
+      "kind": "topic",
+      "label": "indexation"
+    },
+    "entity:RAG-Anything": {
+      "kind": "entity",
+      "label": "RAG-Anything"
+    },
+    "https://github.com/huggingface/trl/releases/tag/v1.21.0": {
+      "kind": "publication",
+      "label": "TRL 1.21.0 réduit le coût de l’attention sur les trajectoires ramifiées"
+    },
+    "source:Hugging Face": {
+      "kind": "source",
+      "label": "Hugging Face"
+    },
+    "topic:fine-tuning": {
+      "kind": "topic",
+      "label": "fine-tuning"
+    },
+    "topic:GRPO": {
+      "kind": "topic",
+      "label": "GRPO"
+    },
+    "topic:GPU": {
+      "kind": "topic",
+      "label": "GPU"
+    },
+    "entity:TRL": {
+      "kind": "entity",
+      "label": "TRL"
+    },
+    "entity:AsyncGRPO": {
+      "kind": "entity",
+      "label": "AsyncGRPO"
+    },
+    "entity:NVIDIA B300": {
+      "kind": "entity",
+      "label": "NVIDIA B300"
+    },
+    "https://github.com/anomalyco/opencode/releases/tag/v2.7.0": {
+      "kind": "publication",
+      "label": "OpenCode 2.7.0 déplace les requêtes web dans Code Mode"
+    },
+    "source:OpenCode": {
+      "kind": "source",
+      "label": "OpenCode"
+    },
+    "topic:agents de code": {
+      "kind": "topic",
+      "label": "agents de code"
+    },
+    "topic:permissions": {
+      "kind": "topic",
+      "label": "permissions"
+    },
+    "entity:OpenCode": {
+      "kind": "entity",
+      "label": "OpenCode"
+    },
+    "entity:Code Mode": {
+      "kind": "entity",
+      "label": "Code Mode"
+    },
+    "https://github.com/n8n-io/n8n/releases/tag/n8n@2.50.21": {
+      "kind": "publication",
+      "label": "n8n 2.50.21 autorise la purge des versions MCP redondantes"
+    },
+    "source:n8n": {
+      "kind": "source",
+      "label": "n8n"
+    },
+    "topic:rétention": {
+      "kind": "topic",
+      "label": "rétention"
+    },
+    "entity:n8n": {
+      "kind": "entity",
+      "label": "n8n"
+    },
+    "https://huggingface.co/blog/prabhatkr/agent-handoff-bfcl-live": {
+      "kind": "publication",
+      "label": "Après 64 relais, les arguments d’un outil peuvent dériver"
+    },
+    "source:Prabhat sur Hugging Face": {
+      "kind": "source",
+      "label": "Prabhat sur Hugging Face"
+    },
+    "topic:évaluation": {
+      "kind": "topic",
+      "label": "évaluation"
+    },
+    "topic:modèles ouverts": {
+      "kind": "topic",
+      "label": "modèles ouverts"
+    },
+    "entity:BFCL": {
+      "kind": "entity",
+      "label": "BFCL"
+    },
+    "entity:Qwen2.5-7B-Instruct": {
+      "kind": "entity",
+      "label": "Qwen2.5-7B-Instruct"
+    },
+    "entity:Agent Bridge": {
+      "kind": "entity",
+      "label": "Agent Bridge"
+    },
     "https://github.com/ggml-org/llama.cpp/releases/tag/b13740": {
       "kind": "publication",
       "label": "llama.cpp propose un mode déterministe pour certains calculs sur GPU Intel"
@@ -120,14 +324,6 @@
       "kind": "source",
       "label": "Pydantic AI"
     },
-    "topic:MCP": {
-      "kind": "topic",
-      "label": "MCP"
-    },
-    "topic:permissions": {
-      "kind": "topic",
-      "label": "permissions"
-    },
     "entity:Pydantic AI": {
       "kind": "entity",
       "label": "Pydantic AI"
@@ -143,10 +339,6 @@
     "source:OpenClaw": {
       "kind": "source",
       "label": "OpenClaw"
-    },
-    "topic:sécurité": {
-      "kind": "topic",
-      "label": "sécurité"
     },
     "topic:cache": {
       "kind": "topic",
@@ -167,14 +359,6 @@
     "https://www.reuters.com/legal/litigation/former-openai-anthropic-researchers-detail-effort-lower-safety-standards-court-2026-12-28/": {
       "kind": "publication",
       "label": "États-Unis · Sept chercheurs mettent en cause les revues de sécurité"
-    },
-    "source:Reuters": {
-      "kind": "source",
-      "label": "Reuters"
-    },
-    "topic:évaluation": {
-      "kind": "topic",
-      "label": "évaluation"
     },
     "topic:justice": {
       "kind": "topic",
@@ -244,10 +428,6 @@
       "kind": "publication",
       "label": "SK hynix lance la production de mémoire HBM4E à huit couches"
     },
-    "topic:puces": {
-      "kind": "topic",
-      "label": "puces"
-    },
     "entity:SK hynix": {
       "kind": "entity",
       "label": "SK hynix"
@@ -264,10 +444,6 @@
       "kind": "topic",
       "label": "MoE"
     },
-    "topic:GPU": {
-      "kind": "topic",
-      "label": "GPU"
-    },
     "entity:Vulkan": {
       "kind": "entity",
       "label": "Vulkan"
@@ -279,10 +455,6 @@
     "source:Cyberattaque.org": {
       "kind": "source",
       "label": "Cyberattaque.org"
-    },
-    "topic:agents de code": {
-      "kind": "topic",
-      "label": "agents de code"
     },
     "entity:Mistral AI": {
       "kind": "entity",
@@ -340,14 +512,6 @@
       "kind": "publication",
       "label": "Puces IA, Donald Trump dit vouloir laisser passer le texte sans le signer"
     },
-    "entity:États-Unis": {
-      "kind": "entity",
-      "label": "États-Unis"
-    },
-    "entity:Chine": {
-      "kind": "entity",
-      "label": "Chine"
-    },
     "entity:Congrès américain": {
       "kind": "entity",
       "label": "Congrès américain"
@@ -368,10 +532,6 @@
       "kind": "publication",
       "label": "OpenCode Native préserve les réponses arrivées en fin de tâche"
     },
-    "source:OpenCode": {
-      "kind": "source",
-      "label": "OpenCode"
-    },
     "topic:ACP": {
       "kind": "topic",
       "label": "ACP"
@@ -379,10 +539,6 @@
     "topic:CLI": {
       "kind": "topic",
       "label": "CLI"
-    },
-    "entity:OpenCode": {
-      "kind": "entity",
-      "label": "OpenCode"
     },
     "entity:ACP": {
       "kind": "entity",
@@ -455,10 +611,6 @@
     "source:vLLM": {
       "kind": "source",
       "label": "vLLM"
-    },
-    "topic:modèles ouverts": {
-      "kind": "topic",
-      "label": "modèles ouverts"
     },
     "entity:vLLM": {
       "kind": "entity",
@@ -535,10 +687,6 @@
     "https://github.com/huggingface/smolagents/releases/tag/v1.26.2": {
       "kind": "publication",
       "label": "smolagents 1.26.2 isole les sessions GradioUI"
-    },
-    "source:Hugging Face": {
-      "kind": "source",
-      "label": "Hugging Face"
     },
     "entity:Hugging Face": {
       "kind": "entity",
@@ -868,10 +1016,6 @@
       "kind": "publication",
       "label": "Gemini Helium vise les traitements à fort volume"
     },
-    "source:Google": {
-      "kind": "source",
-      "label": "Google"
-    },
     "entity:Gemini Helium": {
       "kind": "entity",
       "label": "Gemini Helium"
@@ -883,10 +1027,6 @@
     "source:arXiv": {
       "kind": "source",
       "label": "arXiv"
-    },
-    "topic:fine-tuning": {
-      "kind": "topic",
-      "label": "fine-tuning"
     },
     "entity:Fair-LoRA": {
       "kind": "entity",
@@ -1167,6 +1307,36 @@
   },
   "edges": [
     [
+      "https://www.reuters.com/world/china/china-blames-taiwan-betraying-its-own-interests-over-us-chip-bill-2026-12-30/",
+      "source",
+      "source:Reuters"
+    ],
+    [
+      "https://www.reuters.com/world/china/china-blames-taiwan-betraying-its-own-interests-over-us-chip-bill-2026-12-30/",
+      "topic",
+      "topic:puces"
+    ],
+    [
+      "https://www.reuters.com/world/china/china-blames-taiwan-betraying-its-own-interests-over-us-chip-bill-2026-12-30/",
+      "topic",
+      "topic:politique publique"
+    ],
+    [
+      "https://www.reuters.com/world/china/china-blames-taiwan-betraying-its-own-interests-over-us-chip-bill-2026-12-30/",
+      "entity",
+      "entity:Chine"
+    ],
+    [
+      "https://www.reuters.com/world/china/china-blames-taiwan-betraying-its-own-interests-over-us-chip-bill-2026-12-30/",
+      "entity",
+      "entity:Taïwan"
+    ],
+    [
+      "https://www.reuters.com/world/china/china-blames-taiwan-betraying-its-own-interests-over-us-chip-bill-2026-12-30/",
+      "entity",
+      "entity:États-Unis"
+    ],
+    [
       "https://github.com/langchain-ai/langgraph/releases/tag/checkpointpostgres%3D%3D3.3.1",
       "source",
       "source:LangGraph"
@@ -1255,6 +1425,201 @@
       "https://github.com/QwenLM/qwen-code/releases/tag/v0.34.0",
       "entity",
       "entity:Web Shell"
+    ],
+    [
+      "https://github.com/microsoft/conductor/releases/tag/v0.1.58",
+      "source",
+      "source:Microsoft"
+    ],
+    [
+      "https://github.com/microsoft/conductor/releases/tag/v0.1.58",
+      "topic",
+      "topic:MCP"
+    ],
+    [
+      "https://github.com/microsoft/conductor/releases/tag/v0.1.58",
+      "topic",
+      "topic:orchestration"
+    ],
+    [
+      "https://github.com/microsoft/conductor/releases/tag/v0.1.58",
+      "entity",
+      "entity:Conductor"
+    ],
+    [
+      "https://github.com/microsoft/conductor/releases/tag/v0.1.58",
+      "entity",
+      "entity:Microsoft"
+    ],
+    [
+      "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+      "source",
+      "source:Google"
+    ],
+    [
+      "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+      "topic",
+      "topic:sécurité"
+    ],
+    [
+      "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+      "topic",
+      "topic:LLM"
+    ],
+    [
+      "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+      "entity",
+      "entity:Google"
+    ],
+    [
+      "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+      "entity",
+      "entity:Gemini 4 Hydrogen"
+    ],
+    [
+      "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+      "entity",
+      "entity:Gemini 4 Carbon"
+    ],
+    [
+      "https://github.com/HKUDS/RAG-Anything/releases/tag/v1.4.5",
+      "source",
+      "source:HKUDS"
+    ],
+    [
+      "https://github.com/HKUDS/RAG-Anything/releases/tag/v1.4.5",
+      "topic",
+      "topic:RAG"
+    ],
+    [
+      "https://github.com/HKUDS/RAG-Anything/releases/tag/v1.4.5",
+      "topic",
+      "topic:graphe de connaissances"
+    ],
+    [
+      "https://github.com/HKUDS/RAG-Anything/releases/tag/v1.4.5",
+      "topic",
+      "topic:indexation"
+    ],
+    [
+      "https://github.com/HKUDS/RAG-Anything/releases/tag/v1.4.5",
+      "entity",
+      "entity:RAG-Anything"
+    ],
+    [
+      "https://github.com/huggingface/trl/releases/tag/v1.21.0",
+      "source",
+      "source:Hugging Face"
+    ],
+    [
+      "https://github.com/huggingface/trl/releases/tag/v1.21.0",
+      "topic",
+      "topic:fine-tuning"
+    ],
+    [
+      "https://github.com/huggingface/trl/releases/tag/v1.21.0",
+      "topic",
+      "topic:GRPO"
+    ],
+    [
+      "https://github.com/huggingface/trl/releases/tag/v1.21.0",
+      "topic",
+      "topic:GPU"
+    ],
+    [
+      "https://github.com/huggingface/trl/releases/tag/v1.21.0",
+      "entity",
+      "entity:TRL"
+    ],
+    [
+      "https://github.com/huggingface/trl/releases/tag/v1.21.0",
+      "entity",
+      "entity:AsyncGRPO"
+    ],
+    [
+      "https://github.com/huggingface/trl/releases/tag/v1.21.0",
+      "entity",
+      "entity:NVIDIA B300"
+    ],
+    [
+      "https://github.com/anomalyco/opencode/releases/tag/v2.7.0",
+      "source",
+      "source:OpenCode"
+    ],
+    [
+      "https://github.com/anomalyco/opencode/releases/tag/v2.7.0",
+      "topic",
+      "topic:agents de code"
+    ],
+    [
+      "https://github.com/anomalyco/opencode/releases/tag/v2.7.0",
+      "topic",
+      "topic:permissions"
+    ],
+    [
+      "https://github.com/anomalyco/opencode/releases/tag/v2.7.0",
+      "entity",
+      "entity:OpenCode"
+    ],
+    [
+      "https://github.com/anomalyco/opencode/releases/tag/v2.7.0",
+      "entity",
+      "entity:Code Mode"
+    ],
+    [
+      "https://github.com/n8n-io/n8n/releases/tag/n8n@2.50.21",
+      "source",
+      "source:n8n"
+    ],
+    [
+      "https://github.com/n8n-io/n8n/releases/tag/n8n@2.50.21",
+      "topic",
+      "topic:MCP"
+    ],
+    [
+      "https://github.com/n8n-io/n8n/releases/tag/n8n@2.50.21",
+      "topic",
+      "topic:rétention"
+    ],
+    [
+      "https://github.com/n8n-io/n8n/releases/tag/n8n@2.50.21",
+      "entity",
+      "entity:n8n"
+    ],
+    [
+      "https://huggingface.co/blog/prabhatkr/agent-handoff-bfcl-live",
+      "source",
+      "source:Prabhat sur Hugging Face"
+    ],
+    [
+      "https://huggingface.co/blog/prabhatkr/agent-handoff-bfcl-live",
+      "topic",
+      "topic:agents"
+    ],
+    [
+      "https://huggingface.co/blog/prabhatkr/agent-handoff-bfcl-live",
+      "topic",
+      "topic:évaluation"
+    ],
+    [
+      "https://huggingface.co/blog/prabhatkr/agent-handoff-bfcl-live",
+      "topic",
+      "topic:modèles ouverts"
+    ],
+    [
+      "https://huggingface.co/blog/prabhatkr/agent-handoff-bfcl-live",
+      "entity",
+      "entity:BFCL"
+    ],
+    [
+      "https://huggingface.co/blog/prabhatkr/agent-handoff-bfcl-live",
+      "entity",
+      "entity:Qwen2.5-7B-Instruct"
+    ],
+    [
+      "https://huggingface.co/blog/prabhatkr/agent-handoff-bfcl-live",
+      "entity",
+      "entity:Agent Bridge"
     ],
     [
       "https://github.com/ggml-org/llama.cpp/releases/tag/b13740",

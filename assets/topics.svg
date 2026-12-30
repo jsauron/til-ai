@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="780" height="2116" viewBox="0 0 780 2116" role="img" aria-label="Thèmes abordés · 30 jours">
-<rect width="780" height="2116" rx="14" fill="#090909"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="2308" viewBox="0 0 780 2308" role="img" aria-label="Thèmes abordés · 30 jours">
+<rect width="780" height="2308" rx="14" fill="#090909"/>
 <text x="24" y="34" fill="#fafafa" font-size="18" font-family="sans-serif">Thèmes abordés · 30 jours</text>
 <text x="24" y="69" fill="#dddddd" font-size="16" font-family="sans-serif">1. Agents</text>
 <rect x="295" y="56" width="410.0" height="15" rx="4" fill="#e0e0e0"/>
@@ -10,187 +10,205 @@
 <text x="24" y="133" fill="#dddddd" font-size="16" font-family="sans-serif">3. Sécurité</text>
 <rect x="295" y="120" width="173.5" height="15" rx="4" fill="#e0e0e0"/>
 <text x="478.5" y="132" fill="#fafafa" font-size="16">11</text>
-<text x="24" y="165" fill="#dddddd" font-size="16" font-family="sans-serif">4. Gouvernance</text>
+<text x="24" y="165" fill="#dddddd" font-size="16" font-family="sans-serif">4. LLM</text>
 <rect x="295" y="152" width="157.7" height="15" rx="4" fill="#e0e0e0"/>
 <text x="462.7" y="164" fill="#fafafa" font-size="16">10</text>
-<text x="24" y="197" fill="#dddddd" font-size="16" font-family="sans-serif">4. Infrastructure</text>
+<text x="24" y="197" fill="#dddddd" font-size="16" font-family="sans-serif">4. Gouvernance</text>
 <rect x="295" y="184" width="157.7" height="15" rx="4" fill="#e0e0e0"/>
 <text x="462.7" y="196" fill="#fafafa" font-size="16">10</text>
-<text x="24" y="229" fill="#dddddd" font-size="16" font-family="sans-serif">6. LLM</text>
-<rect x="295" y="216" width="141.9" height="15" rx="4" fill="#e0e0e0"/>
-<text x="446.9" y="228" fill="#fafafa" font-size="16">9</text>
+<text x="24" y="229" fill="#dddddd" font-size="16" font-family="sans-serif">4. Infrastructure</text>
+<rect x="295" y="216" width="157.7" height="15" rx="4" fill="#e0e0e0"/>
+<text x="462.7" y="228" fill="#fafafa" font-size="16">10</text>
 <text x="24" y="261" fill="#dddddd" font-size="16" font-family="sans-serif">7. Inférence</text>
 <rect x="295" y="248" width="126.2" height="15" rx="4" fill="#e0e0e0"/>
 <text x="431.2" y="260" fill="#fafafa" font-size="16">8</text>
 <text x="24" y="293" fill="#dddddd" font-size="16" font-family="sans-serif">8. Multimodalité</text>
 <rect x="295" y="280" width="110.4" height="15" rx="4" fill="#e0e0e0"/>
 <text x="415.4" y="292" fill="#fafafa" font-size="16">7</text>
-<text x="24" y="325" fill="#dddddd" font-size="16" font-family="sans-serif">9. inférence</text>
-<rect x="295" y="312" width="94.6" height="15" rx="4" fill="#e0e0e0"/>
-<text x="399.6" y="324" fill="#fafafa" font-size="16">6</text>
-<text x="24" y="357" fill="#dddddd" font-size="16" font-family="sans-serif">9. agents de code</text>
-<rect x="295" y="344" width="94.6" height="15" rx="4" fill="#e0e0e0"/>
-<text x="399.6" y="356" fill="#fafafa" font-size="16">6</text>
-<text x="24" y="389" fill="#dddddd" font-size="16" font-family="sans-serif">11. Recherche</text>
-<rect x="295" y="376" width="78.8" height="15" rx="4" fill="#e0e0e0"/>
-<text x="383.8" y="388" fill="#fafafa" font-size="16">5</text>
-<text x="24" y="421" fill="#dddddd" font-size="16" font-family="sans-serif">11. AGI</text>
-<rect x="295" y="408" width="78.8" height="15" rx="4" fill="#e0e0e0"/>
-<text x="383.8" y="420" fill="#fafafa" font-size="16">5</text>
-<text x="24" y="453" fill="#dddddd" font-size="16" font-family="sans-serif">11. sécurité</text>
+<text x="24" y="325" fill="#dddddd" font-size="16" font-family="sans-serif">8. agents de code</text>
+<rect x="295" y="312" width="110.4" height="15" rx="4" fill="#e0e0e0"/>
+<text x="415.4" y="324" fill="#fafafa" font-size="16">7</text>
+<text x="24" y="357" fill="#dddddd" font-size="16" font-family="sans-serif">8. MCP</text>
+<rect x="295" y="344" width="110.4" height="15" rx="4" fill="#e0e0e0"/>
+<text x="415.4" y="356" fill="#fafafa" font-size="16">7</text>
+<text x="24" y="389" fill="#dddddd" font-size="16" font-family="sans-serif">11. sécurité</text>
+<rect x="295" y="376" width="94.6" height="15" rx="4" fill="#e0e0e0"/>
+<text x="399.6" y="388" fill="#fafafa" font-size="16">6</text>
+<text x="24" y="421" fill="#dddddd" font-size="16" font-family="sans-serif">11. inférence</text>
+<rect x="295" y="408" width="94.6" height="15" rx="4" fill="#e0e0e0"/>
+<text x="399.6" y="420" fill="#fafafa" font-size="16">6</text>
+<text x="24" y="453" fill="#dddddd" font-size="16" font-family="sans-serif">13. Recherche</text>
 <rect x="295" y="440" width="78.8" height="15" rx="4" fill="#e0e0e0"/>
 <text x="383.8" y="452" fill="#fafafa" font-size="16">5</text>
-<text x="24" y="485" fill="#dddddd" font-size="16" font-family="sans-serif">11. MCP</text>
+<text x="24" y="485" fill="#dddddd" font-size="16" font-family="sans-serif">13. AGI</text>
 <rect x="295" y="472" width="78.8" height="15" rx="4" fill="#e0e0e0"/>
 <text x="383.8" y="484" fill="#fafafa" font-size="16">5</text>
-<text x="24" y="517" fill="#dddddd" font-size="16" font-family="sans-serif">15. Outils de programmation</text>
+<text x="24" y="517" fill="#dddddd" font-size="16" font-family="sans-serif">15. RAG</text>
 <rect x="295" y="504" width="63.1" height="15" rx="4" fill="#e0e0e0"/>
 <text x="368.1" y="516" fill="#fafafa" font-size="16">4</text>
 <text x="24" y="549" fill="#dddddd" font-size="16" font-family="sans-serif">15. Économie</text>
 <rect x="295" y="536" width="63.1" height="15" rx="4" fill="#e0e0e0"/>
 <text x="368.1" y="548" fill="#fafafa" font-size="16">4</text>
-<text x="24" y="581" fill="#dddddd" font-size="16" font-family="sans-serif">17. RAG</text>
-<rect x="295" y="568" width="47.3" height="15" rx="4" fill="#e0e0e0"/>
-<text x="352.3" y="580" fill="#fafafa" font-size="16">3</text>
-<text x="24" y="613" fill="#dddddd" font-size="16" font-family="sans-serif">17. Produits IA</text>
-<rect x="295" y="600" width="47.3" height="15" rx="4" fill="#e0e0e0"/>
-<text x="352.3" y="612" fill="#fafafa" font-size="16">3</text>
-<text x="24" y="645" fill="#dddddd" font-size="16" font-family="sans-serif">17. puces</text>
+<text x="24" y="581" fill="#dddddd" font-size="16" font-family="sans-serif">15. puces</text>
+<rect x="295" y="568" width="63.1" height="15" rx="4" fill="#e0e0e0"/>
+<text x="368.1" y="580" fill="#fafafa" font-size="16">4</text>
+<text x="24" y="613" fill="#dddddd" font-size="16" font-family="sans-serif">15. évaluation</text>
+<rect x="295" y="600" width="63.1" height="15" rx="4" fill="#e0e0e0"/>
+<text x="368.1" y="612" fill="#fafafa" font-size="16">4</text>
+<text x="24" y="645" fill="#dddddd" font-size="16" font-family="sans-serif">19. Produits IA</text>
 <rect x="295" y="632" width="47.3" height="15" rx="4" fill="#e0e0e0"/>
 <text x="352.3" y="644" fill="#fafafa" font-size="16">3</text>
-<text x="24" y="677" fill="#dddddd" font-size="16" font-family="sans-serif">17. énergie</text>
+<text x="24" y="677" fill="#dddddd" font-size="16" font-family="sans-serif">19. Outils de programmation</text>
 <rect x="295" y="664" width="47.3" height="15" rx="4" fill="#e0e0e0"/>
 <text x="352.3" y="676" fill="#fafafa" font-size="16">3</text>
-<text x="24" y="709" fill="#dddddd" font-size="16" font-family="sans-serif">17. décision publique</text>
+<text x="24" y="709" fill="#dddddd" font-size="16" font-family="sans-serif">19. GPU</text>
 <rect x="295" y="696" width="47.3" height="15" rx="4" fill="#e0e0e0"/>
 <text x="352.3" y="708" fill="#fafafa" font-size="16">3</text>
-<text x="24" y="741" fill="#dddddd" font-size="16" font-family="sans-serif">17. évaluation</text>
+<text x="24" y="741" fill="#dddddd" font-size="16" font-family="sans-serif">19. énergie</text>
 <rect x="295" y="728" width="47.3" height="15" rx="4" fill="#e0e0e0"/>
 <text x="352.3" y="740" fill="#fafafa" font-size="16">3</text>
-<text x="24" y="773" fill="#dddddd" font-size="16" font-family="sans-serif">23. Énergie</text>
-<rect x="295" y="760" width="31.5" height="15" rx="4" fill="#e0e0e0"/>
-<text x="336.5" y="772" fill="#fafafa" font-size="16">2</text>
-<text x="24" y="805" fill="#dddddd" font-size="16" font-family="sans-serif">23. mcp</text>
-<rect x="295" y="792" width="31.5" height="15" rx="4" fill="#e0e0e0"/>
-<text x="336.5" y="804" fill="#fafafa" font-size="16">2</text>
-<text x="24" y="837" fill="#dddddd" font-size="16" font-family="sans-serif">23. outils</text>
+<text x="24" y="773" fill="#dddddd" font-size="16" font-family="sans-serif">19. décision publique</text>
+<rect x="295" y="760" width="47.3" height="15" rx="4" fill="#e0e0e0"/>
+<text x="352.3" y="772" fill="#fafafa" font-size="16">3</text>
+<text x="24" y="805" fill="#dddddd" font-size="16" font-family="sans-serif">19. permissions</text>
+<rect x="295" y="792" width="47.3" height="15" rx="4" fill="#e0e0e0"/>
+<text x="352.3" y="804" fill="#fafafa" font-size="16">3</text>
+<text x="24" y="837" fill="#dddddd" font-size="16" font-family="sans-serif">25. Finetuning</text>
 <rect x="295" y="824" width="31.5" height="15" rx="4" fill="#e0e0e0"/>
 <text x="336.5" y="836" fill="#fafafa" font-size="16">2</text>
-<text x="24" y="869" fill="#dddddd" font-size="16" font-family="sans-serif">23. GPU</text>
+<text x="24" y="869" fill="#dddddd" font-size="16" font-family="sans-serif">25. Énergie</text>
 <rect x="295" y="856" width="31.5" height="15" rx="4" fill="#e0e0e0"/>
 <text x="336.5" y="868" fill="#fafafa" font-size="16">2</text>
-<text x="24" y="901" fill="#dddddd" font-size="16" font-family="sans-serif">23. CLI</text>
+<text x="24" y="901" fill="#dddddd" font-size="16" font-family="sans-serif">25. mcp</text>
 <rect x="295" y="888" width="31.5" height="15" rx="4" fill="#e0e0e0"/>
 <text x="336.5" y="900" fill="#fafafa" font-size="16">2</text>
-<text x="24" y="933" fill="#dddddd" font-size="16" font-family="sans-serif">23. bêta</text>
+<text x="24" y="933" fill="#dddddd" font-size="16" font-family="sans-serif">25. outils</text>
 <rect x="295" y="920" width="31.5" height="15" rx="4" fill="#e0e0e0"/>
 <text x="336.5" y="932" fill="#fafafa" font-size="16">2</text>
-<text x="24" y="965" fill="#dddddd" font-size="16" font-family="sans-serif">23. permissions</text>
+<text x="24" y="965" fill="#dddddd" font-size="16" font-family="sans-serif">25. modèles ouverts</text>
 <rect x="295" y="952" width="31.5" height="15" rx="4" fill="#e0e0e0"/>
 <text x="336.5" y="964" fill="#fafafa" font-size="16">2</text>
-<text x="24" y="997" fill="#dddddd" font-size="16" font-family="sans-serif">23. confidentialité</text>
+<text x="24" y="997" fill="#dddddd" font-size="16" font-family="sans-serif">25. CLI</text>
 <rect x="295" y="984" width="31.5" height="15" rx="4" fill="#e0e0e0"/>
 <text x="336.5" y="996" fill="#fafafa" font-size="16">2</text>
-<text x="24" y="1029" fill="#dddddd" font-size="16" font-family="sans-serif">23. observabilité</text>
+<text x="24" y="1029" fill="#dddddd" font-size="16" font-family="sans-serif">25. bêta</text>
 <rect x="295" y="1016" width="31.5" height="15" rx="4" fill="#e0e0e0"/>
 <text x="336.5" y="1028" fill="#fafafa" font-size="16">2</text>
-<text x="24" y="1061" fill="#dddddd" font-size="16" font-family="sans-serif">32. Poids ouverts</text>
-<rect x="295" y="1048" width="15.8" height="15" rx="4" fill="#e0e0e0"/>
-<text x="320.8" y="1060" fill="#fafafa" font-size="16">1</text>
-<text x="24" y="1093" fill="#dddddd" font-size="16" font-family="sans-serif">32. Données ouvertes</text>
-<rect x="295" y="1080" width="15.8" height="15" rx="4" fill="#e0e0e0"/>
-<text x="320.8" y="1092" fill="#fafafa" font-size="16">1</text>
-<text x="24" y="1125" fill="#dddddd" font-size="16" font-family="sans-serif">32. Finetuning</text>
+<text x="24" y="1061" fill="#dddddd" font-size="16" font-family="sans-serif">25. confidentialité</text>
+<rect x="295" y="1048" width="31.5" height="15" rx="4" fill="#e0e0e0"/>
+<text x="336.5" y="1060" fill="#fafafa" font-size="16">2</text>
+<text x="24" y="1093" fill="#dddddd" font-size="16" font-family="sans-serif">25. observabilité</text>
+<rect x="295" y="1080" width="31.5" height="15" rx="4" fill="#e0e0e0"/>
+<text x="336.5" y="1092" fill="#fafafa" font-size="16">2</text>
+<text x="24" y="1125" fill="#dddddd" font-size="16" font-family="sans-serif">34. Poids ouverts</text>
 <rect x="295" y="1112" width="15.8" height="15" rx="4" fill="#e0e0e0"/>
 <text x="320.8" y="1124" fill="#fafafa" font-size="16">1</text>
-<text x="24" y="1157" fill="#dddddd" font-size="16" font-family="sans-serif">32. Exploitation des LLM</text>
+<text x="24" y="1157" fill="#dddddd" font-size="16" font-family="sans-serif">34. Données ouvertes</text>
 <rect x="295" y="1144" width="15.8" height="15" rx="4" fill="#e0e0e0"/>
 <text x="320.8" y="1156" fill="#fafafa" font-size="16">1</text>
-<text x="24" y="1189" fill="#dddddd" font-size="16" font-family="sans-serif">32. Robotique</text>
+<text x="24" y="1189" fill="#dddddd" font-size="16" font-family="sans-serif">34. Exploitation des LLM</text>
 <rect x="295" y="1176" width="15.8" height="15" rx="4" fill="#e0e0e0"/>
 <text x="320.8" y="1188" fill="#fafafa" font-size="16">1</text>
-<text x="24" y="1221" fill="#dddddd" font-size="16" font-family="sans-serif">32. Modèles du monde</text>
+<text x="24" y="1221" fill="#dddddd" font-size="16" font-family="sans-serif">34. Robotique</text>
 <rect x="295" y="1208" width="15.8" height="15" rx="4" fill="#e0e0e0"/>
 <text x="320.8" y="1220" fill="#fafafa" font-size="16">1</text>
-<text x="24" y="1253" fill="#dddddd" font-size="16" font-family="sans-serif">32. Société</text>
+<text x="24" y="1253" fill="#dddddd" font-size="16" font-family="sans-serif">34. Modèles du monde</text>
 <rect x="295" y="1240" width="15.8" height="15" rx="4" fill="#e0e0e0"/>
 <text x="320.8" y="1252" fill="#fafafa" font-size="16">1</text>
-<text x="24" y="1285" fill="#dddddd" font-size="16" font-family="sans-serif">32. llm</text>
+<text x="24" y="1285" fill="#dddddd" font-size="16" font-family="sans-serif">34. Société</text>
 <rect x="295" y="1272" width="15.8" height="15" rx="4" fill="#e0e0e0"/>
 <text x="320.8" y="1284" fill="#fafafa" font-size="16">1</text>
-<text x="24" y="1317" fill="#dddddd" font-size="16" font-family="sans-serif">32. déploiement</text>
+<text x="24" y="1317" fill="#dddddd" font-size="16" font-family="sans-serif">34. llm</text>
 <rect x="295" y="1304" width="15.8" height="15" rx="4" fill="#e0e0e0"/>
 <text x="320.8" y="1316" fill="#fafafa" font-size="16">1</text>
-<text x="24" y="1349" fill="#dddddd" font-size="16" font-family="sans-serif">32. sdk</text>
+<text x="24" y="1349" fill="#dddddd" font-size="16" font-family="sans-serif">34. déploiement</text>
 <rect x="295" y="1336" width="15.8" height="15" rx="4" fill="#e0e0e0"/>
 <text x="320.8" y="1348" fill="#fafafa" font-size="16">1</text>
-<text x="24" y="1381" fill="#dddddd" font-size="16" font-family="sans-serif">32. vision</text>
+<text x="24" y="1381" fill="#dddddd" font-size="16" font-family="sans-serif">34. sdk</text>
 <rect x="295" y="1368" width="15.8" height="15" rx="4" fill="#e0e0e0"/>
 <text x="320.8" y="1380" fill="#fafafa" font-size="16">1</text>
-<text x="24" y="1413" fill="#dddddd" font-size="16" font-family="sans-serif">32. open-source</text>
+<text x="24" y="1413" fill="#dddddd" font-size="16" font-family="sans-serif">34. vision</text>
 <rect x="295" y="1400" width="15.8" height="15" rx="4" fill="#e0e0e0"/>
 <text x="320.8" y="1412" fill="#fafafa" font-size="16">1</text>
-<text x="24" y="1445" fill="#dddddd" font-size="16" font-family="sans-serif">32. régulation</text>
+<text x="24" y="1445" fill="#dddddd" font-size="16" font-family="sans-serif">34. open-source</text>
 <rect x="295" y="1432" width="15.8" height="15" rx="4" fill="#e0e0e0"/>
 <text x="320.8" y="1444" fill="#fafafa" font-size="16">1</text>
-<text x="24" y="1477" fill="#dddddd" font-size="16" font-family="sans-serif">32. modèles ouverts</text>
+<text x="24" y="1477" fill="#dddddd" font-size="16" font-family="sans-serif">34. régulation</text>
 <rect x="295" y="1464" width="15.8" height="15" rx="4" fill="#e0e0e0"/>
 <text x="320.8" y="1476" fill="#fafafa" font-size="16">1</text>
-<text x="24" y="1509" fill="#dddddd" font-size="16" font-family="sans-serif">32. OpenCL</text>
+<text x="24" y="1509" fill="#dddddd" font-size="16" font-family="sans-serif">34. OpenCL</text>
 <rect x="295" y="1496" width="15.8" height="15" rx="4" fill="#e0e0e0"/>
 <text x="320.8" y="1508" fill="#fafafa" font-size="16">1</text>
-<text x="24" y="1541" fill="#dddddd" font-size="16" font-family="sans-serif">32. embarqué</text>
+<text x="24" y="1541" fill="#dddddd" font-size="16" font-family="sans-serif">34. embarqué</text>
 <rect x="295" y="1528" width="15.8" height="15" rx="4" fill="#e0e0e0"/>
 <text x="320.8" y="1540" fill="#fafafa" font-size="16">1</text>
-<text x="24" y="1573" fill="#dddddd" font-size="16" font-family="sans-serif">32. ARM64</text>
+<text x="24" y="1573" fill="#dddddd" font-size="16" font-family="sans-serif">34. ARM64</text>
 <rect x="295" y="1560" width="15.8" height="15" rx="4" fill="#e0e0e0"/>
 <text x="320.8" y="1572" fill="#fafafa" font-size="16">1</text>
-<text x="24" y="1605" fill="#dddddd" font-size="16" font-family="sans-serif">32. fiabilité</text>
+<text x="24" y="1605" fill="#dddddd" font-size="16" font-family="sans-serif">34. fiabilité</text>
 <rect x="295" y="1592" width="15.8" height="15" rx="4" fill="#e0e0e0"/>
 <text x="320.8" y="1604" fill="#fafafa" font-size="16">1</text>
-<text x="24" y="1637" fill="#dddddd" font-size="16" font-family="sans-serif">32. interopérabilité</text>
+<text x="24" y="1637" fill="#dddddd" font-size="16" font-family="sans-serif">34. interopérabilité</text>
 <rect x="295" y="1624" width="15.8" height="15" rx="4" fill="#e0e0e0"/>
 <text x="320.8" y="1636" fill="#fafafa" font-size="16">1</text>
-<text x="24" y="1669" fill="#dddddd" font-size="16" font-family="sans-serif">32. MoE</text>
+<text x="24" y="1669" fill="#dddddd" font-size="16" font-family="sans-serif">34. MoE</text>
 <rect x="295" y="1656" width="15.8" height="15" rx="4" fill="#e0e0e0"/>
 <text x="320.8" y="1668" fill="#fafafa" font-size="16">1</text>
-<text x="24" y="1701" fill="#dddddd" font-size="16" font-family="sans-serif">32. ACP</text>
+<text x="24" y="1701" fill="#dddddd" font-size="16" font-family="sans-serif">34. ACP</text>
 <rect x="295" y="1688" width="15.8" height="15" rx="4" fill="#e0e0e0"/>
 <text x="320.8" y="1700" fill="#fafafa" font-size="16">1</text>
-<text x="24" y="1733" fill="#dddddd" font-size="16" font-family="sans-serif">32. routage</text>
+<text x="24" y="1733" fill="#dddddd" font-size="16" font-family="sans-serif">34. routage</text>
 <rect x="295" y="1720" width="15.8" height="15" rx="4" fill="#e0e0e0"/>
 <text x="320.8" y="1732" fill="#fafafa" font-size="16">1</text>
-<text x="24" y="1765" fill="#dddddd" font-size="16" font-family="sans-serif">32. configuration</text>
+<text x="24" y="1765" fill="#dddddd" font-size="16" font-family="sans-serif">34. configuration</text>
 <rect x="295" y="1752" width="15.8" height="15" rx="4" fill="#e0e0e0"/>
 <text x="320.8" y="1764" fill="#fafafa" font-size="16">1</text>
-<text x="24" y="1797" fill="#dddddd" font-size="16" font-family="sans-serif">32. reproductibilité</text>
+<text x="24" y="1797" fill="#dddddd" font-size="16" font-family="sans-serif">34. reproductibilité</text>
 <rect x="295" y="1784" width="15.8" height="15" rx="4" fill="#e0e0e0"/>
 <text x="320.8" y="1796" fill="#fafafa" font-size="16">1</text>
-<text x="24" y="1829" fill="#dddddd" font-size="16" font-family="sans-serif">32. SYCL</text>
+<text x="24" y="1829" fill="#dddddd" font-size="16" font-family="sans-serif">34. SYCL</text>
 <rect x="295" y="1816" width="15.8" height="15" rx="4" fill="#e0e0e0"/>
 <text x="320.8" y="1828" fill="#fafafa" font-size="16">1</text>
-<text x="24" y="1861" fill="#dddddd" font-size="16" font-family="sans-serif">32. PostgreSQL</text>
+<text x="24" y="1861" fill="#dddddd" font-size="16" font-family="sans-serif">34. PostgreSQL</text>
 <rect x="295" y="1848" width="15.8" height="15" rx="4" fill="#e0e0e0"/>
 <text x="320.8" y="1860" fill="#fafafa" font-size="16">1</text>
-<text x="24" y="1893" fill="#dddddd" font-size="16" font-family="sans-serif">32. persistance</text>
+<text x="24" y="1893" fill="#dddddd" font-size="16" font-family="sans-serif">34. persistance</text>
 <rect x="295" y="1880" width="15.8" height="15" rx="4" fill="#e0e0e0"/>
 <text x="320.8" y="1892" fill="#fafafa" font-size="16">1</text>
-<text x="24" y="1925" fill="#dddddd" font-size="16" font-family="sans-serif">32. coûts</text>
+<text x="24" y="1925" fill="#dddddd" font-size="16" font-family="sans-serif">34. coûts</text>
 <rect x="295" y="1912" width="15.8" height="15" rx="4" fill="#e0e0e0"/>
 <text x="320.8" y="1924" fill="#fafafa" font-size="16">1</text>
-<text x="24" y="1957" fill="#dddddd" font-size="16" font-family="sans-serif">32. code</text>
+<text x="24" y="1957" fill="#dddddd" font-size="16" font-family="sans-serif">34. code</text>
 <rect x="295" y="1944" width="15.8" height="15" rx="4" fill="#e0e0e0"/>
 <text x="320.8" y="1956" fill="#fafafa" font-size="16">1</text>
-<text x="24" y="1989" fill="#dddddd" font-size="16" font-family="sans-serif">32. contexte</text>
+<text x="24" y="1989" fill="#dddddd" font-size="16" font-family="sans-serif">34. contexte</text>
 <rect x="295" y="1976" width="15.8" height="15" rx="4" fill="#e0e0e0"/>
 <text x="320.8" y="1988" fill="#fafafa" font-size="16">1</text>
-<text x="24" y="2021" fill="#dddddd" font-size="16" font-family="sans-serif">32. cache</text>
+<text x="24" y="2021" fill="#dddddd" font-size="16" font-family="sans-serif">34. cache</text>
 <rect x="295" y="2008" width="15.8" height="15" rx="4" fill="#e0e0e0"/>
 <text x="320.8" y="2020" fill="#fafafa" font-size="16">1</text>
-<text x="24" y="2053" fill="#dddddd" font-size="16" font-family="sans-serif">32. justice</text>
+<text x="24" y="2053" fill="#dddddd" font-size="16" font-family="sans-serif">34. justice</text>
 <rect x="295" y="2040" width="15.8" height="15" rx="4" fill="#e0e0e0"/>
 <text x="320.8" y="2052" fill="#fafafa" font-size="16">1</text>
-<text x="24" y="2085" fill="#dddddd" font-size="16" font-family="sans-serif">32. poste de travail</text>
+<text x="24" y="2085" fill="#dddddd" font-size="16" font-family="sans-serif">34. poste de travail</text>
 <rect x="295" y="2072" width="15.8" height="15" rx="4" fill="#e0e0e0"/>
 <text x="320.8" y="2084" fill="#fafafa" font-size="16">1</text>
+<text x="24" y="2117" fill="#dddddd" font-size="16" font-family="sans-serif">34. orchestration</text>
+<rect x="295" y="2104" width="15.8" height="15" rx="4" fill="#e0e0e0"/>
+<text x="320.8" y="2116" fill="#fafafa" font-size="16">1</text>
+<text x="24" y="2149" fill="#dddddd" font-size="16" font-family="sans-serif">34. graphe de connaissances</text>
+<rect x="295" y="2136" width="15.8" height="15" rx="4" fill="#e0e0e0"/>
+<text x="320.8" y="2148" fill="#fafafa" font-size="16">1</text>
+<text x="24" y="2181" fill="#dddddd" font-size="16" font-family="sans-serif">34. indexation</text>
+<rect x="295" y="2168" width="15.8" height="15" rx="4" fill="#e0e0e0"/>
+<text x="320.8" y="2180" fill="#fafafa" font-size="16">1</text>
+<text x="24" y="2213" fill="#dddddd" font-size="16" font-family="sans-serif">34. GRPO</text>
+<rect x="295" y="2200" width="15.8" height="15" rx="4" fill="#e0e0e0"/>
+<text x="320.8" y="2212" fill="#fafafa" font-size="16">1</text>
+<text x="24" y="2245" fill="#dddddd" font-size="16" font-family="sans-serif">34. rétention</text>
+<rect x="295" y="2232" width="15.8" height="15" rx="4" fill="#e0e0e0"/>
+<text x="320.8" y="2244" fill="#fafafa" font-size="16">1</text>
+<text x="24" y="2277" fill="#dddddd" font-size="16" font-family="sans-serif">34. politique publique</text>
+<rect x="295" y="2264" width="15.8" height="15" rx="4" fill="#e0e0e0"/>
+<text x="320.8" y="2276" fill="#fafafa" font-size="16">1</text>
 </svg>

@@ -12,9 +12,17 @@
 
 | Date | Publication | Evidence | Topics |
 |---|---|---|
+| 2026-12-30 | [Pékin réagit au projet américain sur les puces IA](https://www.reuters.com/world/china/china-blames-taiwan-betraying-its-own-interests-over-us-chip-bill-2026-12-30/) | Reported | puces, politique publique |
 | 2026-12-29 | [LangGraph peut purger les historiques PostgreSQL avec DeltaChannel](https://github.com/langchain-ai/langgraph/releases/tag/checkpointpostgres%3D%3D3.3.1) | Official | PostgreSQL, agents, persistance |
 | 2026-12-29 | [LangChain conserve les compteurs de jetons après désérialisation](https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.8) | Official | coûts, observabilité, outils |
 | 2026-12-29 | [Qwen Code sépare la planification de l’exécution](https://github.com/QwenLM/qwen-code/releases/tag/v0.34.0) | Official | code, agents, contexte |
+| 2026-12-29 | [Conductor 0.1.58 applique enfin les délais MCP sur stdio](https://github.com/microsoft/conductor/releases/tag/v0.1.58) | Official | MCP, orchestration |
+| 2026-12-29 | [Google signale une copie de code de deux modèles Gemini](https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/) | Official | sécurité, LLM |
+| 2026-12-29 | [RAG-Anything 1.4.5 protège les passages partagés lors d’une suppression](https://github.com/HKUDS/RAG-Anything/releases/tag/v1.4.5) | Official | RAG, graphe de connaissances, indexation |
+| 2026-12-29 | [TRL 1.21.0 réduit le coût de l’attention sur les trajectoires ramifiées](https://github.com/huggingface/trl/releases/tag/v1.21.0) | Official | fine-tuning, GRPO, GPU |
+| 2026-12-29 | [OpenCode 2.7.0 déplace les requêtes web dans Code Mode](https://github.com/anomalyco/opencode/releases/tag/v2.7.0) | Official | agents de code, permissions |
+| 2026-12-29 | [n8n 2.50.21 autorise la purge des versions MCP redondantes](https://github.com/n8n-io/n8n/releases/tag/n8n@2.50.21) | Official | MCP, rétention |
+| 2026-12-29 | [Après 64 relais, les arguments d’un outil peuvent dériver](https://huggingface.co/blog/prabhatkr/agent-handoff-bfcl-live) | Research note | agents, évaluation, modèles ouverts |
 | 2026-12-28 | [llama.cpp propose un mode déterministe pour certains calculs sur GPU Intel](https://github.com/ggml-org/llama.cpp/releases/tag/b13740) | Official | inférence, reproductibilité, SYCL |
 | 2026-12-28 | [Pydantic AI charge les compétences MCP à la demande](https://github.com/pydantic/pydantic-ai/releases/tag/v2.85.0) | Official | MCP, agents, permissions |
 | 2026-12-28 | [OpenClaw efface les conversations locales après un changement de compte confirmé](https://github.com/openclaw/openclaw/releases/tag/v2026.12.24-beta.3) | Official | sécurité, cache, bêta |
