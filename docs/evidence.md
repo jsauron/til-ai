@@ -12,7 +12,15 @@
 
 | Date | Publication | Evidence | Topics |
 |---|---|---|
+| 2026-12-31 | [Qwen Code 0.35.1 change les permissions par défaut des SDK](https://github.com/QwenLM/qwen-code/releases/tag/v0.35.1) | Official | agents de code, permissions, SDK |
 | 2026-12-30 | [Pékin réagit au projet américain sur les puces IA](https://www.reuters.com/world/china/china-blames-taiwan-betraying-its-own-interests-over-us-chip-bill-2026-12-30/) | Reported | puces, politique publique |
+| 2026-12-30 | [Les tests de l’Assistant n8n peuvent appeler les vrais outils](https://github.com/n8n-io/n8n/releases/tag/n8n%403.8.4) | Official | agents, sécurité, tests |
+| 2026-12-30 | [MCP Registry limite l’historique à 100 versions par page](https://github.com/modelcontextprotocol/registry/releases/tag/v1.8.63) | Official | MCP, API, pagination |
+| 2026-12-30 | [Quand faut-il demander à un agent de vérifier son travail ?](https://arxiv.org/abs/2612.48948) | Preprint | agents, évaluation, coûts |
+| 2026-12-30 | [Des tableaux fabriqués passent le contrôle des modèles](https://arxiv.org/abs/2612.49090) | Preprint | évaluation, fiabilité, science |
+| 2026-12-30 | [Les utilisateurs simulés quittent rarement le menu proposé](https://arxiv.org/abs/2612.49042) | Preprint | produit, évaluation, agents de code |
+| 2026-12-30 | [SAVOR apprend quels souvenirs conserver à capacité fixe](https://arxiv.org/abs/2612.48925) | Preprint | RAG, mémoire, agents |
+| 2026-12-30 | [Hugging Face Hub 2.9.0 copie de gros fichiers côté serveur](https://github.com/huggingface/huggingface_hub/releases/tag/v2.9.0) | Official | modèles ouverts, stockage, MLOps |
 | 2026-12-29 | [LangGraph peut purger les historiques PostgreSQL avec DeltaChannel](https://github.com/langchain-ai/langgraph/releases/tag/checkpointpostgres%3D%3D3.3.1) | Official | PostgreSQL, agents, persistance |
 | 2026-12-29 | [LangChain conserve les compteurs de jetons après désérialisation](https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.8) | Official | coûts, observabilité, outils |
 | 2026-12-29 | [Qwen Code sépare la planification de l’exécution](https://github.com/QwenLM/qwen-code/releases/tag/v0.34.0) | Official | code, agents, contexte |
