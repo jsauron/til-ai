@@ -1,5 +1,37 @@
 {
   "nodes": {
+    "https://github.com/QwenLM/qwen-code/releases/tag/v0.35.1": {
+      "kind": "publication",
+      "label": "Qwen Code 0.35.1 change les permissions par défaut des SDK"
+    },
+    "source:Qwen Code": {
+      "kind": "source",
+      "label": "Qwen Code"
+    },
+    "topic:agents de code": {
+      "kind": "topic",
+      "label": "agents de code"
+    },
+    "topic:permissions": {
+      "kind": "topic",
+      "label": "permissions"
+    },
+    "topic:SDK": {
+      "kind": "topic",
+      "label": "SDK"
+    },
+    "entity:Qwen Code": {
+      "kind": "entity",
+      "label": "Qwen Code"
+    },
+    "entity:Python": {
+      "kind": "entity",
+      "label": "Python"
+    },
+    "entity:TypeScript": {
+      "kind": "entity",
+      "label": "TypeScript"
+    },
     "https://www.reuters.com/world/china/china-blames-taiwan-betraying-its-own-interests-over-us-chip-bill-2026-12-30/": {
       "kind": "publication",
       "label": "Pékin réagit au projet américain sur les puces IA"
@@ -28,6 +60,198 @@
       "kind": "entity",
       "label": "États-Unis"
     },
+    "https://github.com/n8n-io/n8n/releases/tag/n8n%403.8.4": {
+      "kind": "publication",
+      "label": "Les tests de l’Assistant n8n peuvent appeler les vrais outils"
+    },
+    "source:n8n": {
+      "kind": "source",
+      "label": "n8n"
+    },
+    "topic:agents": {
+      "kind": "topic",
+      "label": "agents"
+    },
+    "topic:sécurité": {
+      "kind": "topic",
+      "label": "sécurité"
+    },
+    "topic:tests": {
+      "kind": "topic",
+      "label": "tests"
+    },
+    "entity:n8n": {
+      "kind": "entity",
+      "label": "n8n"
+    },
+    "entity:Assistant": {
+      "kind": "entity",
+      "label": "Assistant"
+    },
+    "https://github.com/modelcontextprotocol/registry/releases/tag/v1.8.63": {
+      "kind": "publication",
+      "label": "MCP Registry limite l’historique à 100 versions par page"
+    },
+    "source:MCP Registry": {
+      "kind": "source",
+      "label": "MCP Registry"
+    },
+    "topic:MCP": {
+      "kind": "topic",
+      "label": "MCP"
+    },
+    "topic:API": {
+      "kind": "topic",
+      "label": "API"
+    },
+    "topic:pagination": {
+      "kind": "topic",
+      "label": "pagination"
+    },
+    "entity:Model Context Protocol": {
+      "kind": "entity",
+      "label": "Model Context Protocol"
+    },
+    "entity:MCP Registry": {
+      "kind": "entity",
+      "label": "MCP Registry"
+    },
+    "https://arxiv.org/abs/2612.48948": {
+      "kind": "publication",
+      "label": "Quand faut-il demander à un agent de vérifier son travail ?"
+    },
+    "source:Yiming Liu et al. · arXiv": {
+      "kind": "source",
+      "label": "Yiming Liu et al. · arXiv"
+    },
+    "topic:évaluation": {
+      "kind": "topic",
+      "label": "évaluation"
+    },
+    "topic:coûts": {
+      "kind": "topic",
+      "label": "coûts"
+    },
+    "entity:BFCL V4": {
+      "kind": "entity",
+      "label": "BFCL V4"
+    },
+    "entity:Qwen3-8B": {
+      "kind": "entity",
+      "label": "Qwen3-8B"
+    },
+    "entity:ToolSandbox": {
+      "kind": "entity",
+      "label": "ToolSandbox"
+    },
+    "https://arxiv.org/abs/2612.49090": {
+      "kind": "publication",
+      "label": "Des tableaux fabriqués passent le contrôle des modèles"
+    },
+    "source:Zhen Yang · arXiv": {
+      "kind": "source",
+      "label": "Zhen Yang · arXiv"
+    },
+    "topic:fiabilité": {
+      "kind": "topic",
+      "label": "fiabilité"
+    },
+    "topic:science": {
+      "kind": "topic",
+      "label": "science"
+    },
+    "entity:LLM": {
+      "kind": "entity",
+      "label": "LLM"
+    },
+    "entity:Intégrité scientifique": {
+      "kind": "entity",
+      "label": "Intégrité scientifique"
+    },
+    "https://arxiv.org/abs/2612.49042": {
+      "kind": "publication",
+      "label": "Les utilisateurs simulés quittent rarement le menu proposé"
+    },
+    "source:Zihan Chen et al. · arXiv": {
+      "kind": "source",
+      "label": "Zihan Chen et al. · arXiv"
+    },
+    "topic:produit": {
+      "kind": "topic",
+      "label": "produit"
+    },
+    "entity:SWE-chat": {
+      "kind": "entity",
+      "label": "SWE-chat"
+    },
+    "entity:Agent Arena": {
+      "kind": "entity",
+      "label": "Agent Arena"
+    },
+    "entity:Claude": {
+      "kind": "entity",
+      "label": "Claude"
+    },
+    "https://arxiv.org/abs/2612.48925": {
+      "kind": "publication",
+      "label": "SAVOR apprend quels souvenirs conserver à capacité fixe"
+    },
+    "source:William Watson et al. · arXiv": {
+      "kind": "source",
+      "label": "William Watson et al. · arXiv"
+    },
+    "topic:RAG": {
+      "kind": "topic",
+      "label": "RAG"
+    },
+    "topic:mémoire": {
+      "kind": "topic",
+      "label": "mémoire"
+    },
+    "entity:SAVOR": {
+      "kind": "entity",
+      "label": "SAVOR"
+    },
+    "entity:LoCoMo": {
+      "kind": "entity",
+      "label": "LoCoMo"
+    },
+    "entity:PersonaMem-v2": {
+      "kind": "entity",
+      "label": "PersonaMem-v2"
+    },
+    "entity:PerLTQA": {
+      "kind": "entity",
+      "label": "PerLTQA"
+    },
+    "https://github.com/huggingface/huggingface_hub/releases/tag/v2.9.0": {
+      "kind": "publication",
+      "label": "Hugging Face Hub 2.9.0 copie de gros fichiers côté serveur"
+    },
+    "source:Hugging Face": {
+      "kind": "source",
+      "label": "Hugging Face"
+    },
+    "topic:modèles ouverts": {
+      "kind": "topic",
+      "label": "modèles ouverts"
+    },
+    "topic:stockage": {
+      "kind": "topic",
+      "label": "stockage"
+    },
+    "topic:MLOps": {
+      "kind": "topic",
+      "label": "MLOps"
+    },
+    "entity:Hugging Face Hub": {
+      "kind": "entity",
+      "label": "Hugging Face Hub"
+    },
+    "entity:Xet V2": {
+      "kind": "entity",
+      "label": "Xet V2"
+    },
     "https://github.com/langchain-ai/langgraph/releases/tag/checkpointpostgres%3D%3D3.3.1": {
       "kind": "publication",
       "label": "LangGraph peut purger les historiques PostgreSQL avec DeltaChannel"
@@ -39,10 +263,6 @@
     "topic:PostgreSQL": {
       "kind": "topic",
       "label": "PostgreSQL"
-    },
-    "topic:agents": {
-      "kind": "topic",
-      "label": "agents"
     },
     "topic:persistance": {
       "kind": "topic",
@@ -64,10 +284,6 @@
       "kind": "source",
       "label": "LangChain"
     },
-    "topic:coûts": {
-      "kind": "topic",
-      "label": "coûts"
-    },
     "topic:observabilité": {
       "kind": "topic",
       "label": "observabilité"
@@ -88,10 +304,6 @@
       "kind": "publication",
       "label": "Qwen Code sépare la planification de l’exécution"
     },
-    "source:Qwen Code": {
-      "kind": "source",
-      "label": "Qwen Code"
-    },
     "topic:code": {
       "kind": "topic",
       "label": "code"
@@ -99,10 +311,6 @@
     "topic:contexte": {
       "kind": "topic",
       "label": "contexte"
-    },
-    "entity:Qwen Code": {
-      "kind": "entity",
-      "label": "Qwen Code"
     },
     "entity:Web Shell": {
       "kind": "entity",
@@ -115,10 +323,6 @@
     "source:Microsoft": {
       "kind": "source",
       "label": "Microsoft"
-    },
-    "topic:MCP": {
-      "kind": "topic",
-      "label": "MCP"
     },
     "topic:orchestration": {
       "kind": "topic",
@@ -139,10 +343,6 @@
     "source:Google": {
       "kind": "source",
       "label": "Google"
-    },
-    "topic:sécurité": {
-      "kind": "topic",
-      "label": "sécurité"
     },
     "topic:LLM": {
       "kind": "topic",
@@ -168,10 +368,6 @@
       "kind": "source",
       "label": "HKUDS"
     },
-    "topic:RAG": {
-      "kind": "topic",
-      "label": "RAG"
-    },
     "topic:graphe de connaissances": {
       "kind": "topic",
       "label": "graphe de connaissances"
@@ -187,10 +383,6 @@
     "https://github.com/huggingface/trl/releases/tag/v1.21.0": {
       "kind": "publication",
       "label": "TRL 1.21.0 réduit le coût de l’attention sur les trajectoires ramifiées"
-    },
-    "source:Hugging Face": {
-      "kind": "source",
-      "label": "Hugging Face"
     },
     "topic:fine-tuning": {
       "kind": "topic",
@@ -224,14 +416,6 @@
       "kind": "source",
       "label": "OpenCode"
     },
-    "topic:agents de code": {
-      "kind": "topic",
-      "label": "agents de code"
-    },
-    "topic:permissions": {
-      "kind": "topic",
-      "label": "permissions"
-    },
     "entity:OpenCode": {
       "kind": "entity",
       "label": "OpenCode"
@@ -244,17 +428,9 @@
       "kind": "publication",
       "label": "n8n 2.50.21 autorise la purge des versions MCP redondantes"
     },
-    "source:n8n": {
-      "kind": "source",
-      "label": "n8n"
-    },
     "topic:rétention": {
       "kind": "topic",
       "label": "rétention"
-    },
-    "entity:n8n": {
-      "kind": "entity",
-      "label": "n8n"
     },
     "https://huggingface.co/blog/prabhatkr/agent-handoff-bfcl-live": {
       "kind": "publication",
@@ -263,14 +439,6 @@
     "source:Prabhat sur Hugging Face": {
       "kind": "source",
       "label": "Prabhat sur Hugging Face"
-    },
-    "topic:évaluation": {
-      "kind": "topic",
-      "label": "évaluation"
-    },
-    "topic:modèles ouverts": {
-      "kind": "topic",
-      "label": "modèles ouverts"
     },
     "entity:BFCL": {
       "kind": "entity",
@@ -596,10 +764,6 @@
       "kind": "entity",
       "label": "LiteLLM"
     },
-    "entity:Claude": {
-      "kind": "entity",
-      "label": "Claude"
-    },
     "entity:Amazon Bedrock": {
       "kind": "entity",
       "label": "Amazon Bedrock"
@@ -663,10 +827,6 @@
     "https://github.com/openclaw/openclaw/releases/tag/v2026.12.24-beta.1": {
       "kind": "publication",
       "label": "OpenClaw teste la restauration des conversations après un échec"
-    },
-    "topic:fiabilité": {
-      "kind": "topic",
-      "label": "fiabilité"
     },
     "https://www.theguardian.com/us-news/2026/dec/25/new-york-kathy-hochul-datacenters": {
       "kind": "publication",
@@ -1307,6 +1467,41 @@
   },
   "edges": [
     [
+      "https://github.com/QwenLM/qwen-code/releases/tag/v0.35.1",
+      "source",
+      "source:Qwen Code"
+    ],
+    [
+      "https://github.com/QwenLM/qwen-code/releases/tag/v0.35.1",
+      "topic",
+      "topic:agents de code"
+    ],
+    [
+      "https://github.com/QwenLM/qwen-code/releases/tag/v0.35.1",
+      "topic",
+      "topic:permissions"
+    ],
+    [
+      "https://github.com/QwenLM/qwen-code/releases/tag/v0.35.1",
+      "topic",
+      "topic:SDK"
+    ],
+    [
+      "https://github.com/QwenLM/qwen-code/releases/tag/v0.35.1",
+      "entity",
+      "entity:Qwen Code"
+    ],
+    [
+      "https://github.com/QwenLM/qwen-code/releases/tag/v0.35.1",
+      "entity",
+      "entity:Python"
+    ],
+    [
+      "https://github.com/QwenLM/qwen-code/releases/tag/v0.35.1",
+      "entity",
+      "entity:TypeScript"
+    ],
+    [
       "https://www.reuters.com/world/china/china-blames-taiwan-betraying-its-own-interests-over-us-chip-bill-2026-12-30/",
       "source",
       "source:Reuters"
@@ -1335,6 +1530,236 @@
       "https://www.reuters.com/world/china/china-blames-taiwan-betraying-its-own-interests-over-us-chip-bill-2026-12-30/",
       "entity",
       "entity:États-Unis"
+    ],
+    [
+      "https://github.com/n8n-io/n8n/releases/tag/n8n%403.8.4",
+      "source",
+      "source:n8n"
+    ],
+    [
+      "https://github.com/n8n-io/n8n/releases/tag/n8n%403.8.4",
+      "topic",
+      "topic:agents"
+    ],
+    [
+      "https://github.com/n8n-io/n8n/releases/tag/n8n%403.8.4",
+      "topic",
+      "topic:sécurité"
+    ],
+    [
+      "https://github.com/n8n-io/n8n/releases/tag/n8n%403.8.4",
+      "topic",
+      "topic:tests"
+    ],
+    [
+      "https://github.com/n8n-io/n8n/releases/tag/n8n%403.8.4",
+      "entity",
+      "entity:n8n"
+    ],
+    [
+      "https://github.com/n8n-io/n8n/releases/tag/n8n%403.8.4",
+      "entity",
+      "entity:Assistant"
+    ],
+    [
+      "https://github.com/modelcontextprotocol/registry/releases/tag/v1.8.63",
+      "source",
+      "source:MCP Registry"
+    ],
+    [
+      "https://github.com/modelcontextprotocol/registry/releases/tag/v1.8.63",
+      "topic",
+      "topic:MCP"
+    ],
+    [
+      "https://github.com/modelcontextprotocol/registry/releases/tag/v1.8.63",
+      "topic",
+      "topic:API"
+    ],
+    [
+      "https://github.com/modelcontextprotocol/registry/releases/tag/v1.8.63",
+      "topic",
+      "topic:pagination"
+    ],
+    [
+      "https://github.com/modelcontextprotocol/registry/releases/tag/v1.8.63",
+      "entity",
+      "entity:Model Context Protocol"
+    ],
+    [
+      "https://github.com/modelcontextprotocol/registry/releases/tag/v1.8.63",
+      "entity",
+      "entity:MCP Registry"
+    ],
+    [
+      "https://arxiv.org/abs/2612.48948",
+      "source",
+      "source:Yiming Liu et al. · arXiv"
+    ],
+    [
+      "https://arxiv.org/abs/2612.48948",
+      "topic",
+      "topic:agents"
+    ],
+    [
+      "https://arxiv.org/abs/2612.48948",
+      "topic",
+      "topic:évaluation"
+    ],
+    [
+      "https://arxiv.org/abs/2612.48948",
+      "topic",
+      "topic:coûts"
+    ],
+    [
+      "https://arxiv.org/abs/2612.48948",
+      "entity",
+      "entity:BFCL V4"
+    ],
+    [
+      "https://arxiv.org/abs/2612.48948",
+      "entity",
+      "entity:Qwen3-8B"
+    ],
+    [
+      "https://arxiv.org/abs/2612.48948",
+      "entity",
+      "entity:ToolSandbox"
+    ],
+    [
+      "https://arxiv.org/abs/2612.49090",
+      "source",
+      "source:Zhen Yang · arXiv"
+    ],
+    [
+      "https://arxiv.org/abs/2612.49090",
+      "topic",
+      "topic:évaluation"
+    ],
+    [
+      "https://arxiv.org/abs/2612.49090",
+      "topic",
+      "topic:fiabilité"
+    ],
+    [
+      "https://arxiv.org/abs/2612.49090",
+      "topic",
+      "topic:science"
+    ],
+    [
+      "https://arxiv.org/abs/2612.49090",
+      "entity",
+      "entity:LLM"
+    ],
+    [
+      "https://arxiv.org/abs/2612.49090",
+      "entity",
+      "entity:Intégrité scientifique"
+    ],
+    [
+      "https://arxiv.org/abs/2612.49042",
+      "source",
+      "source:Zihan Chen et al. · arXiv"
+    ],
+    [
+      "https://arxiv.org/abs/2612.49042",
+      "topic",
+      "topic:produit"
+    ],
+    [
+      "https://arxiv.org/abs/2612.49042",
+      "topic",
+      "topic:évaluation"
+    ],
+    [
+      "https://arxiv.org/abs/2612.49042",
+      "topic",
+      "topic:agents de code"
+    ],
+    [
+      "https://arxiv.org/abs/2612.49042",
+      "entity",
+      "entity:SWE-chat"
+    ],
+    [
+      "https://arxiv.org/abs/2612.49042",
+      "entity",
+      "entity:Agent Arena"
+    ],
+    [
+      "https://arxiv.org/abs/2612.49042",
+      "entity",
+      "entity:Claude"
+    ],
+    [
+      "https://arxiv.org/abs/2612.48925",
+      "source",
+      "source:William Watson et al. · arXiv"
+    ],
+    [
+      "https://arxiv.org/abs/2612.48925",
+      "topic",
+      "topic:RAG"
+    ],
+    [
+      "https://arxiv.org/abs/2612.48925",
+      "topic",
+      "topic:mémoire"
+    ],
+    [
+      "https://arxiv.org/abs/2612.48925",
+      "topic",
+      "topic:agents"
+    ],
+    [
+      "https://arxiv.org/abs/2612.48925",
+      "entity",
+      "entity:SAVOR"
+    ],
+    [
+      "https://arxiv.org/abs/2612.48925",
+      "entity",
+      "entity:LoCoMo"
+    ],
+    [
+      "https://arxiv.org/abs/2612.48925",
+      "entity",
+      "entity:PersonaMem-v2"
+    ],
+    [
+      "https://arxiv.org/abs/2612.48925",
+      "entity",
+      "entity:PerLTQA"
+    ],
+    [
+      "https://github.com/huggingface/huggingface_hub/releases/tag/v2.9.0",
+      "source",
+      "source:Hugging Face"
+    ],
+    [
+      "https://github.com/huggingface/huggingface_hub/releases/tag/v2.9.0",
+      "topic",
+      "topic:modèles ouverts"
+    ],
+    [
+      "https://github.com/huggingface/huggingface_hub/releases/tag/v2.9.0",
+      "topic",
+      "topic:stockage"
+    ],
+    [
+      "https://github.com/huggingface/huggingface_hub/releases/tag/v2.9.0",
+      "topic",
+      "topic:MLOps"
+    ],
+    [
+      "https://github.com/huggingface/huggingface_hub/releases/tag/v2.9.0",
+      "entity",
+      "entity:Hugging Face Hub"
+    ],
+    [
+      "https://github.com/huggingface/huggingface_hub/releases/tag/v2.9.0",
+      "entity",
+      "entity:Xet V2"
     ],
     [
       "https://github.com/langchain-ai/langgraph/releases/tag/checkpointpostgres%3D%3D3.3.1",

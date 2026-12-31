@@ -5,71 +5,71 @@
 <text x="12" y="101" font-family="Arial,sans-serif" font-size="13" fill="#e0e0e0">1.</text>
 <text x="39" y="101" font-family="Arial,sans-serif" font-size="14" fill="#fafafa">GPT-6.2 Sol Max</text>
 <rect x="285.0" y="88" width="350.0" height="14" rx="3" fill="#333333"/>
-<rect x="285.0" y="88" width="61.92307692307692" height="14" rx="3" fill="#999999"/>
-<rect x="346.9230769230769" y="88" width="0.0" height="14" rx="3" fill="#ffffff"/>
-<text x="650" y="101" font-family="Arial,sans-serif" font-size="16" fill="#fafafa">9,2</text>
+<rect x="285.0" y="88" width="63.14779270633397" height="14" rx="3" fill="#999999"/>
+<rect x="348.147792706334" y="88" width="0.0" height="14" rx="3" fill="#ffffff"/>
+<text x="650" y="101" font-family="Arial,sans-serif" font-size="16" fill="#fafafa">9,4</text>
 <text x="713" y="101" font-family="Arial,sans-serif" font-size="15" fill="#ffffff">min</text>
 <text x="12" y="138" font-family="Arial,sans-serif" font-size="13" fill="#e0e0e0">2.</text>
 <text x="39" y="138" font-family="Arial,sans-serif" font-size="14" fill="#fafafa">Gemini Helium Xhigh</text>
 <rect x="285.0" y="125" width="350.0" height="14" rx="3" fill="#333333"/>
-<rect x="285.0" y="125" width="88.84615384615384" height="14" rx="3" fill="#999999"/>
-<rect x="373.8461538461538" y="125" width="0.0" height="14" rx="3" fill="#ffffff"/>
-<text x="650" y="138" font-family="Arial,sans-serif" font-size="16" fill="#fafafa">13,2</text>
+<rect x="285.0" y="125" width="84.64491362763916" height="14" rx="3" fill="#999999"/>
+<rect x="369.64491362763914" y="125" width="0.0" height="14" rx="3" fill="#ffffff"/>
+<text x="650" y="138" font-family="Arial,sans-serif" font-size="16" fill="#fafafa">12,6</text>
 <text x="713" y="138" font-family="Arial,sans-serif" font-size="15" fill="#ffffff">min</text>
 <text x="12" y="175" font-family="Arial,sans-serif" font-size="13" fill="#e0e0e0">3.</text>
 <text x="39" y="175" font-family="Arial,sans-serif" font-size="14" fill="#fafafa">GPT-6.1 Terra Max</text>
 <rect x="285.0" y="162" width="350.0" height="14" rx="3" fill="#333333"/>
-<rect x="285.0" y="162" width="100.96153846153847" height="14" rx="3" fill="#999999"/>
-<rect x="385.96153846153845" y="162" width="0.0" height="14" rx="3" fill="#ffffff"/>
-<text x="650" y="175" font-family="Arial,sans-serif" font-size="16" fill="#fafafa">15,0</text>
+<rect x="285.0" y="162" width="102.1113243761996" height="14" rx="3" fill="#999999"/>
+<rect x="387.1113243761996" y="162" width="0.0" height="14" rx="3" fill="#ffffff"/>
+<text x="650" y="175" font-family="Arial,sans-serif" font-size="16" fill="#fafafa">15,2</text>
 <text x="713" y="175" font-family="Arial,sans-serif" font-size="15" fill="#ffffff">min</text>
 <text x="12" y="212" font-family="Arial,sans-serif" font-size="13" fill="#e0e0e0">4.</text>
 <text x="39" y="212" font-family="Arial,sans-serif" font-size="14" fill="#fafafa">Gemini 4 Hydrogen Xhigh</text>
 <rect x="285.0" y="199" width="350.0" height="14" rx="3" fill="#333333"/>
-<rect x="285.0" y="199" width="108.36538461538463" height="14" rx="3" fill="#999999"/>
-<rect x="393.36538461538464" y="199" width="0.0" height="14" rx="3" fill="#ffffff"/>
-<text x="650" y="212" font-family="Arial,sans-serif" font-size="16" fill="#fafafa">16,1</text>
+<rect x="285.0" y="199" width="102.78310940499041" height="14" rx="3" fill="#999999"/>
+<rect x="387.7831094049904" y="199" width="0.0" height="14" rx="3" fill="#ffffff"/>
+<text x="650" y="212" font-family="Arial,sans-serif" font-size="16" fill="#fafafa">15,3</text>
 <text x="713" y="212" font-family="Arial,sans-serif" font-size="15" fill="#ffffff">min</text>
 <text x="12" y="249" font-family="Arial,sans-serif" font-size="13" fill="#e0e0e0">5.</text>
 <text x="39" y="249" font-family="Arial,sans-serif" font-size="14" fill="#fafafa">GPT-6.3 Astra Max</text>
 <rect x="285.0" y="236" width="350.0" height="14" rx="3" fill="#333333"/>
-<rect x="285.0" y="236" width="109.03846153846153" height="14" rx="3" fill="#999999"/>
-<rect x="394.03846153846155" y="236" width="0.0" height="14" rx="3" fill="#ffffff"/>
-<text x="650" y="249" font-family="Arial,sans-serif" font-size="16" fill="#fafafa">16,2</text>
+<rect x="285.0" y="236" width="118.90595009596929" height="14" rx="3" fill="#999999"/>
+<rect x="403.9059500959693" y="236" width="0.0" height="14" rx="3" fill="#ffffff"/>
+<text x="650" y="249" font-family="Arial,sans-serif" font-size="16" fill="#fafafa">17,7</text>
 <text x="713" y="249" font-family="Arial,sans-serif" font-size="15" fill="#ffffff">min</text>
 <text x="12" y="286" font-family="Arial,sans-serif" font-size="13" fill="#e0e0e0">6.</text>
 <text x="39" y="286" font-family="Arial,sans-serif" font-size="14" fill="#fafafa">Claude Sonnet 5.6 Max</text>
 <rect x="285.0" y="273" width="350.0" height="14" rx="3" fill="#333333"/>
-<rect x="285.0" y="273" width="149.42307692307693" height="14" rx="3" fill="#999999"/>
-<rect x="434.4230769230769" y="273" width="0.0" height="14" rx="3" fill="#ffffff"/>
-<text x="650" y="286" font-family="Arial,sans-serif" font-size="16" fill="#fafafa">22,2</text>
+<rect x="285.0" y="273" width="150.47984644913626" height="14" rx="3" fill="#999999"/>
+<rect x="435.4798464491363" y="273" width="0.0" height="14" rx="3" fill="#ffffff"/>
+<text x="650" y="286" font-family="Arial,sans-serif" font-size="16" fill="#fafafa">22,4</text>
 <text x="713" y="286" font-family="Arial,sans-serif" font-size="15" fill="#ffffff">min</text>
 <text x="12" y="323" font-family="Arial,sans-serif" font-size="13" fill="#e0e0e0">7.</text>
 <text x="39" y="323" font-family="Arial,sans-serif" font-size="14" fill="#fafafa">Gemini 4 Neon Xhigh</text>
 <rect x="285.0" y="310" width="350.0" height="14" rx="3" fill="#333333"/>
-<rect x="285.0" y="310" width="162.21153846153848" height="14" rx="3" fill="#999999"/>
-<rect x="447.21153846153845" y="310" width="0.0" height="14" rx="3" fill="#ffffff"/>
-<text x="650" y="323" font-family="Arial,sans-serif" font-size="16" fill="#fafafa">24,1</text>
+<rect x="285.0" y="310" width="171.97696737044146" height="14" rx="3" fill="#999999"/>
+<rect x="456.97696737044146" y="310" width="0.0" height="14" rx="3" fill="#ffffff"/>
+<text x="650" y="323" font-family="Arial,sans-serif" font-size="16" fill="#fafafa">25,6</text>
 <text x="713" y="323" font-family="Arial,sans-serif" font-size="15" fill="#ffffff">min</text>
 <text x="12" y="360" font-family="Arial,sans-serif" font-size="13" fill="#e0e0e0">8.</text>
 <text x="39" y="360" font-family="Arial,sans-serif" font-size="14" fill="#fafafa">Claude Opus 5.6 Max</text>
 <rect x="285.0" y="347" width="350.0" height="14" rx="3" fill="#333333"/>
-<rect x="285.0" y="347" width="183.07692307692307" height="14" rx="3" fill="#999999"/>
-<rect x="468.0769230769231" y="347" width="0.0" height="14" rx="3" fill="#ffffff"/>
-<text x="650" y="360" font-family="Arial,sans-serif" font-size="16" fill="#fafafa">27,2</text>
+<rect x="285.0" y="347" width="182.05374280230328" height="14" rx="3" fill="#999999"/>
+<rect x="467.0537428023033" y="347" width="0.0" height="14" rx="3" fill="#ffffff"/>
+<text x="650" y="360" font-family="Arial,sans-serif" font-size="16" fill="#fafafa">27,1</text>
 <text x="713" y="360" font-family="Arial,sans-serif" font-size="15" fill="#ffffff">min</text>
 <text x="12" y="397" font-family="Arial,sans-serif" font-size="13" fill="#e0e0e0">9.</text>
 <text x="39" y="397" font-family="Arial,sans-serif" font-size="14" fill="#fafafa">Gemini 4 Carbon High</text>
 <rect x="285.0" y="384" width="350.0" height="14" rx="3" fill="#333333"/>
-<rect x="285.0" y="384" width="224.8076923076923" height="14" rx="3" fill="#999999"/>
-<rect x="509.80769230769226" y="384" width="0.0" height="14" rx="3" fill="#ffffff"/>
-<text x="650" y="397" font-family="Arial,sans-serif" font-size="16" fill="#fafafa">33,4</text>
+<rect x="285.0" y="384" width="213.62763915547026" height="14" rx="3" fill="#999999"/>
+<rect x="498.62763915547026" y="384" width="0.0" height="14" rx="3" fill="#ffffff"/>
+<text x="650" y="397" font-family="Arial,sans-serif" font-size="16" fill="#fafafa">31,8</text>
 <text x="713" y="397" font-family="Arial,sans-serif" font-size="15" fill="#ffffff">min</text>
 <text x="12" y="434" font-family="Arial,sans-serif" font-size="13" fill="#e0e0e0">10.</text>
 <text x="39" y="434" font-family="Arial,sans-serif" font-size="14" fill="#fafafa">Claude Fable 5.2 Max</text>
 <rect x="285.0" y="421" width="350.0" height="14" rx="3" fill="#333333"/>
 <rect x="285.0" y="421" width="350.0" height="14" rx="3" fill="#999999"/>
 <rect x="635.0" y="421" width="0.0" height="14" rx="3" fill="#ffffff"/>
-<text x="650" y="434" font-family="Arial,sans-serif" font-size="16" fill="#fafafa">52,0</text>
+<text x="650" y="434" font-family="Arial,sans-serif" font-size="16" fill="#fafafa">52,1</text>
 <text x="713" y="434" font-family="Arial,sans-serif" font-size="15" fill="#ffffff">min</text>
 </svg>

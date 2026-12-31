@@ -1541,6 +1541,155 @@
         "Taïwan",
         "États-Unis"
       ]
+    },
+    {
+      "title": "Les tests de l’Assistant n8n peuvent appeler les vrais outils",
+      "url": "https://github.com/n8n-io/n8n/releases/tag/n8n%403.8.4",
+      "published_at": "2026-12-30T16:50:50Z",
+      "date": "2026-12-30",
+      "tags": [
+        "agents",
+        "sécurité",
+        "tests"
+      ],
+      "score": 98,
+      "source": "n8n",
+      "evidence": "Official",
+      "entities": [
+        "n8n",
+        "Assistant"
+      ]
+    },
+    {
+      "title": "MCP Registry limite l’historique à 100 versions par page",
+      "url": "https://github.com/modelcontextprotocol/registry/releases/tag/v1.8.63",
+      "published_at": "2026-12-30T19:35:27Z",
+      "date": "2026-12-30",
+      "tags": [
+        "MCP",
+        "API",
+        "pagination"
+      ],
+      "score": 96,
+      "source": "MCP Registry",
+      "evidence": "Official",
+      "entities": [
+        "Model Context Protocol",
+        "MCP Registry"
+      ]
+    },
+    {
+      "title": "Quand faut-il demander à un agent de vérifier son travail ?",
+      "url": "https://arxiv.org/abs/2612.48948",
+      "published_at": "2026-12-30T17:37:30Z",
+      "date": "2026-12-30",
+      "tags": [
+        "agents",
+        "évaluation",
+        "coûts"
+      ],
+      "score": 94,
+      "source": "Yiming Liu et al. · arXiv",
+      "evidence": "Preprint",
+      "entities": [
+        "BFCL V4",
+        "Qwen3-8B",
+        "ToolSandbox"
+      ]
+    },
+    {
+      "title": "Des tableaux fabriqués passent le contrôle des modèles",
+      "url": "https://arxiv.org/abs/2612.49090",
+      "published_at": "2026-12-30T18:43:50Z",
+      "date": "2026-12-30",
+      "tags": [
+        "évaluation",
+        "fiabilité",
+        "science"
+      ],
+      "score": 92,
+      "source": "Zhen Yang · arXiv",
+      "evidence": "Preprint",
+      "entities": [
+        "LLM",
+        "Intégrité scientifique"
+      ]
+    },
+    {
+      "title": "Qwen Code 0.35.1 change les permissions par défaut des SDK",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.35.1",
+      "published_at": "2026-12-31T01:38:11Z",
+      "date": "2026-12-31",
+      "tags": [
+        "agents de code",
+        "permissions",
+        "SDK"
+      ],
+      "score": 90,
+      "source": "Qwen Code",
+      "evidence": "Official",
+      "entities": [
+        "Qwen Code",
+        "Python",
+        "TypeScript"
+      ]
+    },
+    {
+      "title": "Les utilisateurs simulés quittent rarement le menu proposé",
+      "url": "https://arxiv.org/abs/2612.49042",
+      "published_at": "2026-12-30T18:24:34Z",
+      "date": "2026-12-30",
+      "tags": [
+        "produit",
+        "évaluation",
+        "agents de code"
+      ],
+      "score": 87,
+      "source": "Zihan Chen et al. · arXiv",
+      "evidence": "Preprint",
+      "entities": [
+        "SWE-chat",
+        "Agent Arena",
+        "Claude"
+      ]
+    },
+    {
+      "title": "SAVOR apprend quels souvenirs conserver à capacité fixe",
+      "url": "https://arxiv.org/abs/2612.48925",
+      "published_at": "2026-12-30T17:30:08Z",
+      "date": "2026-12-30",
+      "tags": [
+        "RAG",
+        "mémoire",
+        "agents"
+      ],
+      "score": 85,
+      "source": "William Watson et al. · arXiv",
+      "evidence": "Preprint",
+      "entities": [
+        "SAVOR",
+        "LoCoMo",
+        "PersonaMem-v2",
+        "PerLTQA"
+      ]
+    },
+    {
+      "title": "Hugging Face Hub 2.9.0 copie de gros fichiers côté serveur",
+      "url": "https://github.com/huggingface/huggingface_hub/releases/tag/v2.9.0",
+      "published_at": "2026-12-30T15:47:18Z",
+      "date": "2026-12-30",
+      "tags": [
+        "modèles ouverts",
+        "stockage",
+        "MLOps"
+      ],
+      "score": 83,
+      "source": "Hugging Face",
+      "evidence": "Official",
+      "entities": [
+        "Hugging Face Hub",
+        "Xet V2"
+      ]
     }
   ],
   "urls": [
@@ -1640,7 +1789,15 @@
     "https://github.com/anomalyco/opencode/releases/tag/v2.7.0",
     "https://github.com/n8n-io/n8n/releases/tag/n8n@2.50.21",
     "https://huggingface.co/blog/prabhatkr/agent-handoff-bfcl-live",
-    "https://www.reuters.com/world/china/china-blames-taiwan-betraying-its-own-interests-over-us-chip-bill-2026-12-30/"
+    "https://www.reuters.com/world/china/china-blames-taiwan-betraying-its-own-interests-over-us-chip-bill-2026-12-30/",
+    "https://github.com/n8n-io/n8n/releases/tag/n8n%403.8.4",
+    "https://github.com/modelcontextprotocol/registry/releases/tag/v1.8.63",
+    "https://arxiv.org/abs/2612.48948",
+    "https://arxiv.org/abs/2612.49090",
+    "https://github.com/QwenLM/qwen-code/releases/tag/v0.35.1",
+    "https://arxiv.org/abs/2612.49042",
+    "https://arxiv.org/abs/2612.48925",
+    "https://github.com/huggingface/huggingface_hub/releases/tag/v2.9.0"
   ],
   "last_success": null
 }
