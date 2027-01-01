@@ -31,9 +31,9 @@ class WatchRankings(TestCase):
         fast = chart("", panel | dict(lower_is_better=True))
         self.assertLess(fast.index(">B<"), fast.index(">A<"))
 
-    def test_live_cohort_rotates_together_and_keeps_units(self):
-        score = self.update("llm", [["B", 50], ["C", 40]])
-        speed = self.update("speed", [["C", 10], ["B", 122]])
+    def test_live_cohort_grows_together_and_keeps_units(self):
+        score = self.update("llm", [["A", 55], ["B", 50], ["C", 40]])
+        speed = self.update("speed", [["C", 10], ["B", 122], ["A", 20]])
         with self.assertRaisesRegex(ValueError, "sélections"):
             daily_review(self.previous, self.registry, {"benchmark_updates": [score]}, self.day)
         current, reg = daily_review(self.previous, self.registry,
@@ -42,10 +42,49 @@ class WatchRankings(TestCase):
         self.assertEqual(reg["speed"][0]["unit"], " min")
         self.assertEqual(reg["llm"][0]["date"], str(self.day))
         self.assertEqual(reg["speed"][0]["rows"], speed["rows"])
-        for change in ({"date": "2026-12-23"}, {"rows": [["B", 0], ["C", 5]]}):
+        for change in ({"date": "2026-12-23"},
+                       {"rows": [["A", 0], ["B", 5], ["C", 10]]},
+                       {"rows": [["B", 5], ["C", 10]]},
+                       {"rows": [["A", 5], ["B", 10], ["B", 15]]}):
             with self.assertRaises(ValueError):
                 apply_updates(current, deepcopy(self.registry), {"benchmark_updates": [speed | change]},
                               self.day, set())
+
+
+    def test_live_pair_extends_ten_models_to_eleven_without_erasing_history(self):
+        names = [f"Model {i}" for i in range(10)]
+        url = "https://artificialanalysis.ai/leaderboards/models"
+        for topic in ("llm", "speed"):
+            self.registry[topic][0].update(
+                rows=[[name, i + 1] for i, name in enumerate(names)],
+                url=url, note="Même sélection pour LLM et Vitesse, les dix premiers modèles "
+                              "du tableau « Current » par indice le jour du relevé.")
+        previous = deepcopy(self.registry)
+        scores = self.update("llm", self.registry["llm"][0]["rows"] + [["New", 90]])
+        times = self.update("speed", self.registry["speed"][0]["rows"] + [["New", 5]])
+        _, updated = daily_review(self.previous, self.registry,
+                                  {"benchmark_updates": [scores, times]}, self.day)
+        self.assertEqual(self.registry, previous)
+        for topic in ("llm", "speed"):
+            self.assertEqual(len(updated[topic][0]["rows"]), 11)
+            self.assertNotIn("dix premiers", updated[topic][0]["note"])
+        self.assertEqual(updated["speed"][0]["unit"], " min")
+
+        # Both same-size replacements and shorter selections must be rejected,
+        # even if the other leaderboard makes the same removal.
+        for replacement in ([], [["Replacement", 2]]):
+            incomplete = [
+                self.update(topic, self.registry[topic][0]["rows"][1:] + replacement)
+                for topic in ("llm", "speed")
+            ]
+            with self.assertRaisesRegex(ValueError, "incomplet"):
+                daily_review(self.previous, self.registry,
+                             {"benchmark_updates": incomplete}, self.day)
+
+        wrong_times = self.update("speed", self.registry["speed"][0]["rows"] + [["Other", 5]])
+        with self.assertRaisesRegex(ValueError, "sélections"):
+            daily_review(self.previous, self.registry,
+                         {"benchmark_updates": [scores, wrong_times]}, self.day)
 
     def test_reviewing_an_archive_does_not_refresh_active_leaders(self):
         current = deepcopy(self.previous)
