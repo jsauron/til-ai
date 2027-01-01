@@ -77,8 +77,16 @@ def apply_updates(current, registry, obj, day, verified):
             study = next((s for s in studies if s["url"] == url and s["protocol"] == protocol), None)
             if study and study.get("live"):
                 check(study["checked"] < key and published == key and study["lab"] == lab
-                      and len(rows) == len(study["rows"]), "Relevé en ligne incomplet ou dupliqué")
+                      and names.issuperset(r[0] for r in study["rows"]),
+                      "Relevé en ligne incomplet ou dupliqué")
                 study.update(rows=rows, checked=key, date=key)
+                # The former ten-model cohort can grow when a new configuration enters.
+                # Retain the previous snapshots and keep today's note accurate.
+                if url == "https://artificialanalysis.ai/leaderboards/models" and "note" in study:
+                    study["note"] = study["note"].replace(
+                        "les dix premiers modèles du tableau « Current » par indice le jour du relevé",
+                        "les configurations déjà suivies et les nouvelles entrées parmi les premières "
+                        "de l’indice du tableau « Current », revérifiées le jour du relevé")
             elif study:
                 check(study["checked"] < key and study["date"] == published and study["lab"] == lab
                       and study["protocol"] == protocol and names.issuperset(r[0] for r in study["rows"]),
