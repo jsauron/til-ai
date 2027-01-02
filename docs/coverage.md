@@ -2,6 +2,102 @@
 
 Search counts cover logged domain targets only. Archive counts include all editions. Missing logs remain unknown.
 
+## 2027-01-02 · Web public FR et EN, du 2027-01-01T06:00:00Z inclus au 2027-01-02T06:00:00Z exclu. Heures des publications originales, annonces distinctes des observations, contrôle le 2027-01-02 UTC. Déduplication des URL et des sujets sur main. Le score sur 100 traduit la priorité éditoriale.
+
+| Topic | Domains searched | Selected in search | Archived | Status |
+|---|---|---:|---:|---|
+| AGI METR | metr.org | 0 | 0 | Checked, none retained |
+| AGI laboratoires | openai.com, deepmind.google, www.anthropic.com | 0 | 0 | Checked, none retained |
+| GitHub et agents de code | github.com, thinkingmachines.ai, www.anthropic.com, www.tbench.ai | 0 | 0 | Checked, none retained |
+| MCP | github.com | 1 | 10 | Selected |
+| adaptation | arxiv.org, github.com, huggingface.co | 0 | 0 | Checked, none retained |
+| adaptation-study | thinkingmachines.ai, arxiv.org | 0 | 0 | Checked, none retained |
+| agents | www.anthropic.com, openai.com, theaggregate.ai | 2 | 35 | Selected |
+| agi | arcprize.org, docs.arcprize.org | 0 | 5 | Checked, none retained |
+| ai-architecture | — | 0 | 0 | No search log |
+| ai-coding | — | 0 | 4 | No search log |
+| ai-product | — | 0 | 3 | No search log |
+| arXiv et publications scientifiques | arxiv.org, www.nature.com, spj.science.org, www.sciencedirect.com | 0 | 0 | Checked, none retained |
+| business | — | 0 | 4 | No search log |
+| coding | www.tbench.ai, www.anthropic.com, openai.com, artificialanalysis.ai | 0 | 0 | Checked, none retained |
+| coûts | developers.openai.com, ai.google.dev, platform.claude.com, artificialanalysis.ai | 0 | 3 | Checked, none retained |
+| décisions publiques | www.nysenate.gov, www.governor.ny.gov, timesofindia.indiatimes.com, www.govinfo.gov, digital-strategy.ec.europa.eu | 0 | 0 | Checked, none retained |
+| embeddings | jina.ai, openai.com, huggingface.co | 0 | 0 | Checked, none retained |
+| energy | — | 0 | 2 | No search log |
+| evals | — | 0 | 16 | No search log |
+| fine-tuning | — | 1 | 4 | No search log |
+| francophonie | www.actuia.com, www.frandroid.com, next.ink, www.numerama.com, www.lemonde.fr | 0 | 0 | Checked, none retained |
+| fundamentals | — | 0 | 0 | No search log |
+| governance | — | 0 | 11 | No search log |
+| inference | — | 0 | 9 | No search log |
+| infrastructure | — | 0 | 10 | No search log |
+| laboratoires | openai.com, www.anthropic.com, deepmind.google, ai.meta.com, mistral.ai | 0 | 0 | Checked, none retained |
+| llm | artificialanalysis.ai, arxiv.org | 0 | 1 | Checked, none retained |
+| llm-ops | — | 0 | 3 | No search log |
+| llms | — | 0 | 9 | No search log |
+| modèles ouverts et autres fournisseurs | huggingface.co, mistral.ai, github.com, artificialanalysis.ai | 0 | 0 | Checked, none retained |
+| multimodal | — | 0 | 7 | No search log |
+| open-data | — | 0 | 1 | No search log |
+| open-weights | — | 0 | 1 | No search log |
+| puces | www.govinfo.gov, www.reuters.com, www.financialexpress.com, next.ink, www.numerama.com | 0 | 4 | Checked, none retained |
+| rag | arxiv.org, huggingface.co, github.com | 0 | 3 | Checked, none retained |
+| research | — | 0 | 6 | No search log |
+| robotics | — | 0 | 1 | No search log |
+| security | — | 0 | 11 | No search log |
+| society | — | 0 | 1 | No search log |
+| speed | artificialanalysis.ai, openai.com | 0 | 0 | Checked, none retained |
+| vision | benchcad.com, www.anthropic.com, openai.com | 0 | 1 | Checked, none retained |
+| world-models | — | 0 | 1 | No search log |
+| énergie | www.reuters.com, wyp.agency, www.lw.com | 0 | 3 | Checked, none retained |
+| évaluation et sécurité | github.com, projectdiscovery.io, www.stepsecurity.io, thehackernews.com, huggingface.co | 0 | 0 | Checked, none retained |
+
+### Reviewed links
+
+- Selected · <https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.3>
+- Excluded · <https://github.com/NousResearch/hermes-agent/pull/180057>
+- Selected · <https://huggingface.co/blog/abacusai/introducing-dial>
+- Excluded · <https://huggingface.co/abacusai/Smaug-Llama-3.3-70B-Instruct-Faithful>
+- Selected · <https://timesofindia.indiatimes.com/technology/tech-news/new-york-puts-anthropic-google-meta-microsoft-openai-and-spacex-on-72-hour-incident-clock-heres-what-when-something-goes-dangerously-wrong-deadline-means/articleshow/137233881.cms>
+- Excluded · <https://www.nysenate.gov/legislation/laws/GBS/1422>
+- Excluded · <https://www.nysenate.gov/legislation/laws/GBS/1420>
+- Selected · <https://github.com/QwenLM/qwen-code/releases/tag/v0.36.1>
+- Excluded · <https://github.com/QwenLM/qwen-code/releases/tag/v0.36.0>
+- Excluded · <https://github.com/QwenLM/qwen-code/pull/23646>
+- Selected · <https://github.com/modelcontextprotocol/registry/releases/tag/v1.8.69>
+- Excluded · <https://github.com/modelcontextprotocol/registry/releases/tag/v1.8.67>
+- Selected · <https://huggingface.co/blog/harness-hub/inkling-2-mini-shaders>
+- Selected · <https://github.com/n8n-io/n8n/releases/tag/n8n%403.8.6>
+- Excluded · <https://github.com/n8n-io/n8n/pull/49068>
+- Excluded · <https://developers.openai.com/api/docs/pricing>
+- Excluded · <https://ai.google.dev/gemini-api/docs/pricing#gemini-4-carbon>
+- Excluded · <https://platform.claude.com/docs/en/about-claude/pricing>
+- Excluded · <https://arcprize.org/leaderboard>
+- Excluded · <https://arxiv.org/pdf/2610.33813>
+- Excluded · <https://arxiv.org/html/2106.09685v2>
+- Excluded · <https://arxiv.org/html/2612.30020v1>
+- Excluded · <https://artificialanalysis.ai/leaderboards/models>
+- Excluded · <https://arxiv.org/html/2412.19437v1>
+- Excluded · <https://thinkingmachines.ai/news/tinkerbench/>
+- Related · <https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6>
+- Excluded · <https://openai.com/index/introducing-gpt-5-2/>
+- Excluded · <https://artificialanalysis.ai/articles/grok-5>
+- Excluded · <https://jina.ai/news/jina-embeddings-v5-1-omni-stronger-image-audio-and-video-embeddings-at-the-same-size/>
+- Excluded · <https://openai.com/index/new-embedding-models-and-api-updates/>
+- Excluded · <https://openai.com/index/hello-gpt-4o/>
+- Excluded · <https://github.com/jsauron/til-ai/blob/main/data/benchmarks.json>
+- Excluded · <https://docs.arcprize.org/theory/scoring>
+- Excluded · <https://arcprize.org/results/anthropic-claude-opus-5-6>
+- Excluded · <https://arcprize.org/results/openai-gpt-6-3-astra>
+- Excluded · <https://metr.org/time-horizons/>
+- Excluded · <https://openai.com/fr-FR/index/how-two-settings-tripled-our-arc-agi-3-scores/>
+- Excluded · <https://deepmind.google/research/publications/66938/>
+- Excluded · <https://github.com/vectara/hallucination-leaderboard>
+- Excluded · <https://projectdiscovery.io/blog/post-mortem-1-january-2027-incident>
+- Excluded · <https://www.stepsecurity.io/blog/projectdiscovery-ci-credential-exposure-ongoing>
+- Excluded · <https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/pdf/BILLS-119s6088enr.pdf>
+- Excluded · <https://www.financialexpress.com/world-news/how-the-new-us-chip-law-could-hit-china-nvidia-and-global-trade/4424006/>
+- Excluded · <https://arxiv.org/list/cs.CL/recent>
+- Excluded · <https://arxiv.org/abs/2612.51117>
 ## 2027-01-01 · Du 2026-12-31T06:00:00Z inclus au 2027-01-01T06:00:00Z exclu. Web public FR et EN, dates originales UTC, dédoublonnage sur main et par sujet, tarifs et évaluations revérifiés le 2027-01-01 UTC. Le score de chaque sujet indique sa priorité éditoriale sur 100.
 
 | Topic | Domains searched | Selected in search | Archived | Status |
@@ -9,10 +105,10 @@ Search counts cover logged domain targets only. Archive counts include all editi
 | AGI METR | metr.org | 0 | 0 | Checked, none retained |
 | AGI laboratoires | openai.com, deepmind.google, www.anthropic.com, alignment.anthropic.com | 0 | 0 | Checked, none retained |
 | GitHub et agents de code | github.com, thinkingmachines.ai, www.anthropic.com, www.tbench.ai | 0 | 0 | Checked, none retained |
-| MCP | github.com | 1 | 9 | Selected |
+| MCP | github.com | 1 | 10 | Selected |
 | adaptation | arxiv.org | 0 | 0 | Checked, none retained |
 | adaptation-study | thinkingmachines.ai, arxiv.org | 0 | 0 | Checked, none retained |
-| agents | www.anthropic.com, openai.com, arxiv.org | 2 | 33 | Selected |
+| agents | www.anthropic.com, openai.com, arxiv.org | 2 | 35 | Selected |
 | agi | arcprize.org, docs.arcprize.org | 0 | 5 | Checked, none retained |
 | ai-architecture | — | 0 | 0 | No search log |
 | ai-coding | — | 0 | 4 | No search log |
@@ -23,7 +119,7 @@ Search counts cover logged domain targets only. Archive counts include all editi
 | embeddings | jina.ai, openai.com, huggingface.co | 0 | 0 | Checked, none retained |
 | energy | — | 0 | 2 | No search log |
 | evals | — | 0 | 16 | No search log |
-| fine-tuning | — | 1 | 3 | No search log |
+| fine-tuning | — | 1 | 4 | No search log |
 | fundamentals | — | 0 | 0 | No search log |
 | governance | — | 0 | 11 | No search log |
 | inference | — | 0 | 9 | No search log |
@@ -95,11 +191,11 @@ Search counts cover logged domain targets only. Archive counts include all editi
 
 | Topic | Domains searched | Selected in search | Archived | Status |
 |---|---|---:|---:|---|
-| MCP | github.com, cheatsheetseries.owasp.org | 1 | 9 | Selected |
+| MCP | github.com, cheatsheetseries.owasp.org | 1 | 10 | Selected |
 | adaptation | arxiv.org, web.stanford.edu | 0 | 0 | Checked, none retained |
 | adaptation-study | thinkingmachines.ai, hub.harborframework.com | 0 | 0 | Checked, none retained |
-| agents | anthropic.com, openai.com, arxiv.org | 3 | 33 | Selected |
-| agents de code | github.com, openai.com, arxiv.org | 2 | 9 | Selected |
+| agents | anthropic.com, openai.com, arxiv.org | 3 | 35 | Selected |
+| agents de code | github.com, openai.com, arxiv.org | 2 | 10 | Selected |
 | agi | arcprize.org, docs.arcprize.org, metr.org, openai.com, anthropic.com, deepmind.google | 0 | 5 | Checked, none retained |
 | ai-architecture | — | 0 | 0 | No search log |
 | ai-coding | — | 0 | 4 | No search log |
@@ -110,7 +206,7 @@ Search counts cover logged domain targets only. Archive counts include all editi
 | embeddings | jina.ai, openai.com, huggingface.co | 0 | 0 | Checked, none retained |
 | energy | — | 0 | 2 | No search log |
 | evals | — | 0 | 16 | No search log |
-| fine-tuning | arxiv.org, thinkingmachines.ai, github.com | 0 | 3 | Checked, none retained |
+| fine-tuning | arxiv.org, thinkingmachines.ai, github.com | 0 | 4 | Checked, none retained |
 | fournisseurs | openai.com, anthropic.com, deepmind.google, ai.meta.com, docs.mistral.ai, huggingface.co, github.com | 0 | 0 | Checked, none retained |
 | fundamentals | — | 0 | 0 | No search log |
 | governance | — | 0 | 11 | No search log |
@@ -119,7 +215,7 @@ Search counts cover logged domain targets only. Archive counts include all editi
 | llm | arxiv.org, artificialanalysis.ai, huggingface.co | 0 | 1 | Checked, none retained |
 | llm-ops | — | 0 | 3 | No search log |
 | llms | — | 0 | 9 | No search log |
-| modèles ouverts | huggingface.co, github.com, arxiv.org | 1 | 4 | Selected |
+| modèles ouverts | huggingface.co, github.com, arxiv.org | 1 | 5 | Selected |
 | multimodal | — | 0 | 7 | No search log |
 | open-data | — | 0 | 1 | No search log |
 | open-weights | — | 0 | 1 | No search log |
@@ -131,11 +227,11 @@ Search counts cover logged domain targets only. Archive counts include all editi
 | security | — | 0 | 11 | No search log |
 | society | — | 0 | 1 | No search log |
 | speed | artificialanalysis.ai, openai.com | 0 | 0 | Checked, none retained |
-| sécurité | reuters.com, github.com, next.ink | 1 | 8 | Selected |
+| sécurité | reuters.com, github.com, next.ink | 1 | 9 | Selected |
 | vision | anthropic.com, openai.com, benchcad.com | 0 | 1 | Checked, none retained |
 | world-models | — | 0 | 1 | No search log |
 | énergie | reuters.com, insidelines.pjm.com, americanbuildout.com | 0 | 3 | Checked, none retained |
-| évaluation | arxiv.org, artificialanalysis.ai, arcprize.org | 3 | 9 | Selected |
+| évaluation | arxiv.org, artificialanalysis.ai, arcprize.org | 3 | 11 | Selected |
 
 ### Reviewed links
 
@@ -181,11 +277,11 @@ Search counts cover logged domain targets only. Archive counts include all editi
 
 | Topic | Domains searched | Selected in search | Archived | Status |
 |---|---|---:|---:|---|
-| MCP | github.com, modelcontextprotocol.io | 2 | 9 | Selected |
+| MCP | github.com, modelcontextprotocol.io | 2 | 10 | Selected |
 | adaptation | arxiv.org, github.com, openreview.net | 0 | 0 | Checked, none retained |
 | adaptation-study | thinkingmachines.ai, hub.harborframework.com | 0 | 0 | Checked, none retained |
-| agents | anthropic.com, openai.com | 1 | 33 | Selected |
-| agents de code | github.com, openai.com, anthropic.com | 1 | 9 | Selected |
+| agents | anthropic.com, openai.com | 1 | 35 | Selected |
+| agents de code | github.com, openai.com, anthropic.com | 1 | 10 | Selected |
 | agi | arcprize.org, docs.arcprize.org, metr.org, openai.com, anthropic.com, deepmind.google | 0 | 5 | Checked, none retained |
 | ai-architecture | — | 0 | 0 | No search log |
 | ai-coding | — | 0 | 4 | No search log |
@@ -196,7 +292,7 @@ Search counts cover logged domain targets only. Archive counts include all editi
 | embeddings | jina.ai, openai.com | 0 | 0 | Checked, none retained |
 | energy | — | 0 | 2 | No search log |
 | evals | — | 0 | 16 | No search log |
-| fine-tuning | — | 1 | 3 | No search log |
+| fine-tuning | — | 1 | 4 | No search log |
 | fournisseurs | openai.com, anthropic.com, deepmind.google, ai.meta.com, mistral.ai, huggingface.co, kimi.com, github.com | 0 | 0 | Checked, none retained |
 | fundamentals | — | 0 | 0 | No search log |
 | governance | — | 0 | 11 | No search log |
@@ -205,7 +301,7 @@ Search counts cover logged domain targets only. Archive counts include all editi
 | llm | arxiv.org, artificialanalysis.ai, github.com | 0 | 1 | Checked, none retained |
 | llm-ops | — | 0 | 3 | No search log |
 | llms | — | 0 | 9 | No search log |
-| modèles ouverts | huggingface.co, github.com, kimi.com | 1 | 4 | Selected |
+| modèles ouverts | huggingface.co, github.com, kimi.com | 1 | 5 | Selected |
 | multimodal | — | 0 | 7 | No search log |
 | open-data | — | 0 | 1 | No search log |
 | open-weights | — | 0 | 1 | No search log |
@@ -217,11 +313,11 @@ Search counts cover logged domain targets only. Archive counts include all editi
 | security | — | 0 | 11 | No search log |
 | society | — | 0 | 1 | No search log |
 | speed | artificialanalysis.ai, openai.com | 0 | 0 | Checked, none retained |
-| sécurité | blog.google, numerama.com, github.com | 1 | 8 | Selected |
+| sécurité | blog.google, numerama.com, github.com | 1 | 9 | Selected |
 | vision | anthropic.com, openai.com, benchcad.com | 0 | 1 | Checked, none retained |
 | world-models | — | 0 | 1 | No search log |
 | énergie | reuters.com, insidelines.pjm.com | 0 | 3 | Checked, none retained |
-| évaluation | huggingface.co, artificialanalysis.ai, arcprize.org | 1 | 9 | Selected |
+| évaluation | huggingface.co, artificialanalysis.ai, arcprize.org | 1 | 11 | Selected |
 
 ### Reviewed links
 
@@ -260,7 +356,7 @@ Search counts cover logged domain targets only. Archive counts include all editi
 |---|---|---:|---:|---|
 | adaptation | arxiv.org | 0 | 0 | Checked, none retained |
 | adaptation-study | thinkingmachines.ai | 0 | 0 | Checked, none retained |
-| agents | anthropic.com, zapier.com, openai.com | 3 | 33 | Selected |
+| agents | anthropic.com, zapier.com, openai.com | 3 | 35 | Selected |
 | agi | arcprize.org, metr.org, deepmind.google, openai.com, anthropic.com | 0 | 5 | Checked, none retained |
 | ai-architecture | — | 0 | 0 | No search log |
 | ai-coding | — | 0 | 4 | No search log |
@@ -272,7 +368,7 @@ Search counts cover logged domain targets only. Archive counts include all editi
 | energie | reuters.com | 0 | 0 | Checked, none retained |
 | energy | — | 0 | 2 | No search log |
 | evals | — | 0 | 16 | No search log |
-| fine-tuning | — | 0 | 3 | No search log |
+| fine-tuning | — | 0 | 4 | No search log |
 | fournisseurs | openai.com, anthropic.com, deepmind.google, ai.meta.com, mistral.ai, huggingface.co | 0 | 0 | Checked, none retained |
 | france | numerama.com, lemonde.fr, frandroid.com | 0 | 0 | Checked, none retained |
 | fundamentals | — | 0 | 0 | No search log |
@@ -343,7 +439,7 @@ Search counts cover logged domain targets only. Archive counts include all editi
 |---|---|---:|---:|---|
 | adaptation | arxiv.org, github.com | 0 | 0 | Checked, none retained |
 | adaptation-study | thinkingmachines.ai, artificialanalysis.ai | 0 | 0 | Checked, none retained |
-| agents | anthropic.com, zapier.com, openai.com | 0 | 33 | Checked, none retained |
+| agents | anthropic.com, zapier.com, openai.com | 0 | 35 | Checked, none retained |
 | agi | arcprize.org, metr.org, deepmind.google, anthropic.com, openai.com | 0 | 5 | Checked, none retained |
 | ai-architecture | — | 0 | 0 | No search log |
 | ai-coding | — | 0 | 4 | No search log |
@@ -355,7 +451,7 @@ Search counts cover logged domain targets only. Archive counts include all editi
 | energie | datacenterdynamics.com, theguardian.com, reuters.com, techcrunch.com | 0 | 0 | Checked, none retained |
 | energy | — | 0 | 2 | No search log |
 | evals | — | 0 | 16 | No search log |
-| fine-tuning | — | 0 | 3 | No search log |
+| fine-tuning | — | 0 | 4 | No search log |
 | fournisseurs | openai.com, anthropic.com, deepmind.google, ai.meta.com, mistral.ai, huggingface.co | 0 | 0 | Checked, none retained |
 | france | cyberattaque.org, frandroid.com, ouest-france.fr, mistral.ai | 0 | 0 | Checked, none retained |
 | fundamentals | — | 0 | 0 | No search log |
@@ -428,7 +524,7 @@ Search counts cover logged domain targets only. Archive counts include all editi
 |---|---|---:|---:|---|
 | adaptation | arxiv.org, github.com | 0 | 0 | Checked, none retained |
 | adaptation-study | thinkingmachines.ai, artificialanalysis.ai | 0 | 0 | Checked, none retained |
-| agents | anthropic.com, zapier.com, openai.com | 1 | 33 | Selected |
+| agents | anthropic.com, zapier.com, openai.com | 1 | 35 | Selected |
 | agi | arcprize.org, metr.org, deepmind.google, anthropic.com, openai.com | 0 | 5 | Checked, none retained |
 | ai-architecture | — | 0 | 0 | No search log |
 | ai-coding | — | 0 | 4 | No search log |
@@ -440,7 +536,7 @@ Search counts cover logged domain targets only. Archive counts include all editi
 | energie | news.skhynix.com, theguardian.com, reuters.com | 0 | 0 | Checked, none retained |
 | energy | — | 0 | 2 | No search log |
 | evals | — | 0 | 16 | No search log |
-| fine-tuning | — | 0 | 3 | No search log |
+| fine-tuning | — | 0 | 4 | No search log |
 | fournisseurs | openai.com, anthropic.com, deepmind.google, ai.meta.com, mistral.ai, huggingface.co | 0 | 0 | Checked, none retained |
 | france | numerama.com, lemonde.fr, mistral.ai | 0 | 0 | Checked, none retained |
 | fundamentals | — | 0 | 0 | No search log |
@@ -512,7 +608,7 @@ Search counts cover logged domain targets only. Archive counts include all editi
 |---|---|---:|---:|---|
 | adaptation | arxiv.org, github.com | 0 | 0 | Checked, none retained |
 | adaptation-study | thinkingmachines.ai, artificialanalysis.ai | 0 | 0 | Checked, none retained |
-| agents | anthropic.com, zapier.com, openai.com | 1 | 33 | Selected |
+| agents | anthropic.com, zapier.com, openai.com | 1 | 35 | Selected |
 | agi | arcprize.org, metr.org, deepmind.google, anthropic.com, openai.com | 0 | 5 | Checked, none retained |
 | ai-architecture | — | 0 | 0 | No search log |
 | ai-coding | — | 0 | 4 | No search log |
@@ -524,7 +620,7 @@ Search counts cover logged domain targets only. Archive counts include all editi
 | energie | theguardian.com, nysenate.gov | 0 | 0 | Checked, none retained |
 | energy | — | 0 | 2 | No search log |
 | evals | — | 0 | 16 | No search log |
-| fine-tuning | — | 0 | 3 | No search log |
+| fine-tuning | — | 0 | 4 | No search log |
 | fournisseurs | openai.com, anthropic.com, deepmind.google, ai.meta.com, mistral.ai, huggingface.co | 0 | 0 | Checked, none retained |
 | france | lemonde.fr, actuia.com, caissedesdepots.fr | 0 | 0 | Checked, none retained |
 | fundamentals | — | 0 | 0 | No search log |
@@ -594,7 +690,7 @@ Search counts cover logged domain targets only. Archive counts include all editi
 | OpenAI | openai.com, developers.openai.com, github.com | 0 | 0 | Checked, none retained |
 | adaptation | arxiv.org | 0 | 0 | Checked, none retained |
 | adaptation-study | thinkingmachines.ai | 0 | 0 | Checked, none retained |
-| agents | anthropic.com, openai.com | 3 | 33 | Selected |
+| agents | anthropic.com, openai.com | 3 | 35 | Selected |
 | agents de code et MCP | github.com, tbench.ai | 0 | 0 | Checked, none retained |
 | agi | arcprize.org, metr.org, anthropic.com, openai.com, deepmind.google | 0 | 5 | Checked, none retained |
 | ai-architecture | — | 0 | 0 | No search log |
@@ -606,7 +702,7 @@ Search counts cover logged domain targets only. Archive counts include all editi
 | embeddings | jina.ai, openai.com, arxiv.org | 0 | 0 | Checked, none retained |
 | energy | — | 0 | 2 | No search log |
 | evals | — | 0 | 16 | No search log |
-| fine-tuning | — | 0 | 3 | No search log |
+| fine-tuning | — | 0 | 4 | No search log |
 | fundamentals | — | 0 | 0 | No search log |
 | governance | — | 0 | 11 | No search log |
 | inference | — | 0 | 9 | No search log |
@@ -625,7 +721,7 @@ Search counts cover logged domain targets only. Archive counts include all editi
 | security | — | 0 | 11 | No search log |
 | society | — | 0 | 1 | No search log |
 | speed | artificialanalysis.ai, openai.com | 0 | 0 | Checked, none retained |
-| sécurité | metr.org, lemonde.fr, github.com | 2 | 8 | Selected |
+| sécurité | metr.org, lemonde.fr, github.com | 2 | 9 | Selected |
 | vision | benchcad.com, anthropic.com, openai.com | 1 | 1 | Selected |
 | world-models | — | 0 | 1 | No search log |
 | énergie | energy.gov, iea.org, ec.europa.eu | 0 | 3 | Checked, none retained |
@@ -660,7 +756,7 @@ Search counts cover logged domain targets only. Archive counts include all editi
 
 | Topic | Domains searched | Selected in search | Archived | Status |
 |---|---|---:|---:|---|
-| agents | thinkingmachines.ai, openai.com | 3 | 33 | Selected |
+| agents | thinkingmachines.ai, openai.com | 3 | 35 | Selected |
 | agi | arcprize.org | 0 | 5 | Checked, none retained |
 | ai-architecture | — | 0 | 0 | No search log |
 | ai-coding | — | 0 | 4 | No search log |
@@ -668,7 +764,7 @@ Search counts cover logged domain targets only. Archive counts include all editi
 | business | — | 1 | 4 | No search log |
 | energy | — | 0 | 2 | No search log |
 | evals | — | 0 | 16 | No search log |
-| fine-tuning | — | 0 | 3 | No search log |
+| fine-tuning | — | 0 | 4 | No search log |
 | fundamentals | — | 0 | 0 | No search log |
 | governance | techcrunch.com | 1 | 11 | Selected |
 | inference | — | 0 | 9 | No search log |
@@ -696,7 +792,7 @@ Search counts cover logged domain targets only. Archive counts include all editi
 
 | Topic | Domains searched | Selected in search | Archived | Status |
 |---|---|---:|---:|---|
-| agents | reuters.com, github.blog | 2 | 33 | Selected |
+| agents | reuters.com, github.blog | 2 | 35 | Selected |
 | agi | arcprize.org, metr.org | 0 | 5 | Checked, none retained |
 | ai-architecture | — | 0 | 0 | No search log |
 | ai-coding | — | 0 | 4 | No search log |
@@ -704,7 +800,7 @@ Search counts cover logged domain targets only. Archive counts include all editi
 | business | — | 1 | 4 | No search log |
 | energy | ft.com | 1 | 2 | Selected |
 | evals | — | 1 | 16 | No search log |
-| fine-tuning | — | 0 | 3 | No search log |
+| fine-tuning | — | 0 | 4 | No search log |
 | fundamentals | — | 0 | 0 | No search log |
 | governance | lemonde.fr, reuters.com | 2 | 11 | Selected |
 | inference | — | 0 | 9 | No search log |
@@ -732,7 +828,7 @@ Search counts cover logged domain targets only. Archive counts include all editi
 
 | Topic | Domains searched | Selected in search | Archived | Status |
 |---|---|---:|---:|---|
-| agents | — | 0 | 33 | No search log |
+| agents | — | 0 | 35 | No search log |
 | agi | metr.org, arcprize.org | 0 | 5 | Checked, none retained |
 | ai-architecture | — | 0 | 0 | No search log |
 | ai-coding | — | 0 | 4 | No search log |
@@ -740,7 +836,7 @@ Search counts cover logged domain targets only. Archive counts include all editi
 | business | — | 0 | 4 | No search log |
 | energy | — | 0 | 2 | No search log |
 | evals | — | 0 | 16 | No search log |
-| fine-tuning | — | 0 | 3 | No search log |
+| fine-tuning | — | 0 | 4 | No search log |
 | fundamentals | — | 0 | 0 | No search log |
 | governance | — | 0 | 11 | No search log |
 | inference | — | 0 | 9 | No search log |
@@ -768,7 +864,7 @@ Search counts cover logged domain targets only. Archive counts include all editi
 
 | Topic | Domains searched | Selected in search | Archived | Status |
 |---|---|---:|---:|---|
-| agents | — | 1 | 33 | No search log |
+| agents | — | 1 | 35 | No search log |
 | agi | arcprize.org, metr.org | 0 | 5 | Checked, none retained |
 | ai-architecture | — | 0 | 0 | No search log |
 | ai-coding | — | 0 | 4 | No search log |
@@ -776,7 +872,7 @@ Search counts cover logged domain targets only. Archive counts include all editi
 | business | — | 1 | 4 | No search log |
 | energy | iea.org | 1 | 2 | Selected |
 | evals | — | 0 | 16 | No search log |
-| fine-tuning | — | 0 | 3 | No search log |
+| fine-tuning | — | 0 | 4 | No search log |
 | fundamentals | — | 0 | 0 | No search log |
 | governance | — | 0 | 11 | No search log |
 | inference | — | 0 | 9 | No search log |

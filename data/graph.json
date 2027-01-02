@@ -1,5 +1,33 @@
 {
   "nodes": {
+    "https://github.com/QwenLM/qwen-code/releases/tag/v0.36.1": {
+      "kind": "publication",
+      "label": "Qwen Code protège les sessions actives pendant l’arrêt d’un agent"
+    },
+    "source:Qwen Code": {
+      "kind": "source",
+      "label": "Qwen Code"
+    },
+    "topic:agents de code": {
+      "kind": "topic",
+      "label": "agents de code"
+    },
+    "topic:permissions": {
+      "kind": "topic",
+      "label": "permissions"
+    },
+    "topic:fiabilité": {
+      "kind": "topic",
+      "label": "fiabilité"
+    },
+    "entity:Qwen Code": {
+      "kind": "entity",
+      "label": "Qwen Code"
+    },
+    "entity:External Workers": {
+      "kind": "entity",
+      "label": "External Workers"
+    },
     "https://github.com/modelcontextprotocol/registry/releases/tag/v1.8.65": {
       "kind": "publication",
       "label": "MCP Registry distingue deux erreurs de recherche"
@@ -28,29 +56,185 @@
       "kind": "entity",
       "label": "Registry"
     },
+    "https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.3": {
+      "kind": "publication",
+      "label": "Hermes Agent transcrit la voix en local par défaut"
+    },
+    "source:Nous Research": {
+      "kind": "source",
+      "label": "Nous Research"
+    },
+    "topic:audio": {
+      "kind": "topic",
+      "label": "audio"
+    },
+    "topic:agents": {
+      "kind": "topic",
+      "label": "agents"
+    },
+    "topic:confidentialité": {
+      "kind": "topic",
+      "label": "confidentialité"
+    },
+    "entity:Hermes Agent": {
+      "kind": "entity",
+      "label": "Hermes Agent"
+    },
+    "entity:TinyASR": {
+      "kind": "entity",
+      "label": "TinyASR"
+    },
+    "https://huggingface.co/blog/abacusai/introducing-dial": {
+      "kind": "publication",
+      "label": "DIAL réduit les erreurs de résumé dans les essais d’Abacus AI"
+    },
+    "source:Abacus AI": {
+      "kind": "source",
+      "label": "Abacus AI"
+    },
+    "topic:RAG": {
+      "kind": "topic",
+      "label": "RAG"
+    },
+    "topic:évaluation": {
+      "kind": "topic",
+      "label": "évaluation"
+    },
+    "topic:modèles ouverts": {
+      "kind": "topic",
+      "label": "modèles ouverts"
+    },
+    "entity:Abacus AI": {
+      "kind": "entity",
+      "label": "Abacus AI"
+    },
+    "entity:DIAL": {
+      "kind": "entity",
+      "label": "DIAL"
+    },
+    "entity:Llama 3.3 70B": {
+      "kind": "entity",
+      "label": "Llama 3.3 70B"
+    },
+    "entity:Vectara": {
+      "kind": "entity",
+      "label": "Vectara"
+    },
+    "https://timesofindia.indiatimes.com/technology/tech-news/new-york-puts-anthropic-google-meta-microsoft-openai-and-spacex-on-72-hour-incident-clock-heres-what-when-something-goes-dangerously-wrong-deadline-means/articleshow/137233881.cms": {
+      "kind": "publication",
+      "label": "New York fixe deux délais de signalement pour les incidents critiques"
+    },
+    "source:The Times of India": {
+      "kind": "source",
+      "label": "The Times of India"
+    },
+    "topic:réglementation": {
+      "kind": "topic",
+      "label": "réglementation"
+    },
+    "topic:sécurité": {
+      "kind": "topic",
+      "label": "sécurité"
+    },
+    "topic:incidents": {
+      "kind": "topic",
+      "label": "incidents"
+    },
+    "entity:New York": {
+      "kind": "entity",
+      "label": "New York"
+    },
+    "entity:RAISE Act": {
+      "kind": "entity",
+      "label": "RAISE Act"
+    },
+    "https://github.com/modelcontextprotocol/registry/releases/tag/v1.8.69": {
+      "kind": "publication",
+      "label": "MCP Registry distingue un paquet indisponible d’un retrait confirmé"
+    },
+    "topic:registre": {
+      "kind": "topic",
+      "label": "registre"
+    },
+    "topic:disponibilité": {
+      "kind": "topic",
+      "label": "disponibilité"
+    },
+    "entity:MCP Registry": {
+      "kind": "entity",
+      "label": "MCP Registry"
+    },
+    "entity:GitHub": {
+      "kind": "entity",
+      "label": "GitHub"
+    },
+    "entity:MCPB": {
+      "kind": "entity",
+      "label": "MCPB"
+    },
+    "https://huggingface.co/blog/harness-hub/inkling-2-mini-shaders": {
+      "kind": "publication",
+      "label": "Un programme qui s’exécute peut encore rater la consigne"
+    },
+    "source:Harness Hub": {
+      "kind": "source",
+      "label": "Harness Hub"
+    },
+    "topic:fine-tuning": {
+      "kind": "topic",
+      "label": "fine-tuning"
+    },
+    "topic:GRPO": {
+      "kind": "topic",
+      "label": "GRPO"
+    },
+    "topic:code": {
+      "kind": "topic",
+      "label": "code"
+    },
+    "entity:Inkling-2-Mini": {
+      "kind": "entity",
+      "label": "Inkling-2-Mini"
+    },
+    "entity:Harness Hub": {
+      "kind": "entity",
+      "label": "Harness Hub"
+    },
+    "entity:Natural Scenes Shader Hard": {
+      "kind": "entity",
+      "label": "Natural Scenes Shader Hard"
+    },
+    "https://github.com/n8n-io/n8n/releases/tag/n8n%403.8.6": {
+      "kind": "publication",
+      "label": "n8n évite de couper les comptes rendus légèrement trop longs"
+    },
+    "source:n8n": {
+      "kind": "source",
+      "label": "n8n"
+    },
+    "topic:automatisation": {
+      "kind": "topic",
+      "label": "automatisation"
+    },
+    "topic:contexte": {
+      "kind": "topic",
+      "label": "contexte"
+    },
+    "entity:n8n": {
+      "kind": "entity",
+      "label": "n8n"
+    },
+    "entity:AI Builder": {
+      "kind": "entity",
+      "label": "AI Builder"
+    },
     "https://github.com/QwenLM/qwen-code/releases/tag/v0.35.1": {
       "kind": "publication",
       "label": "Qwen Code 0.35.1 change les permissions par défaut des SDK"
     },
-    "source:Qwen Code": {
-      "kind": "source",
-      "label": "Qwen Code"
-    },
-    "topic:agents de code": {
-      "kind": "topic",
-      "label": "agents de code"
-    },
-    "topic:permissions": {
-      "kind": "topic",
-      "label": "permissions"
-    },
     "topic:SDK": {
       "kind": "topic",
       "label": "SDK"
-    },
-    "entity:Qwen Code": {
-      "kind": "entity",
-      "label": "Qwen Code"
     },
     "entity:Python": {
       "kind": "entity",
@@ -67,14 +251,6 @@
     "source:Stanley Nwakamma": {
       "kind": "source",
       "label": "Stanley Nwakamma"
-    },
-    "topic:sécurité": {
-      "kind": "topic",
-      "label": "sécurité"
-    },
-    "topic:contexte": {
-      "kind": "topic",
-      "label": "contexte"
     },
     "topic:inférence locale": {
       "kind": "topic",
@@ -104,14 +280,6 @@
       "kind": "topic",
       "label": "mémoire"
     },
-    "topic:RAG": {
-      "kind": "topic",
-      "label": "RAG"
-    },
-    "topic:modèles ouverts": {
-      "kind": "topic",
-      "label": "modèles ouverts"
-    },
     "entity:EasyMem": {
       "kind": "entity",
       "label": "EasyMem"
@@ -136,10 +304,6 @@
       "kind": "topic",
       "label": "multilingue"
     },
-    "topic:évaluation": {
-      "kind": "topic",
-      "label": "évaluation"
-    },
     "entity:nDCG@20": {
       "kind": "entity",
       "label": "nDCG@20"
@@ -151,10 +315,6 @@
     "source:Zheng Jiang et al.": {
       "kind": "source",
       "label": "Zheng Jiang et al."
-    },
-    "topic:agents": {
-      "kind": "topic",
-      "label": "agents"
     },
     "topic:autorisations": {
       "kind": "topic",
@@ -184,10 +344,6 @@
       "kind": "topic",
       "label": "cache"
     },
-    "topic:confidentialité": {
-      "kind": "topic",
-      "label": "confidentialité"
-    },
     "https://github.com/langfuse/langfuse/releases/tag/v4.108.0": {
       "kind": "publication",
       "label": "Langfuse détaille le coût de chaque tour de conversation"
@@ -216,17 +372,9 @@
       "kind": "source",
       "label": "Shivesh Rane"
     },
-    "topic:fine-tuning": {
-      "kind": "topic",
-      "label": "fine-tuning"
-    },
     "topic:LoRA": {
       "kind": "topic",
       "label": "LoRA"
-    },
-    "topic:GRPO": {
-      "kind": "topic",
-      "label": "GRPO"
     },
     "entity:TML-d24-varloop-research": {
       "kind": "entity",
@@ -268,17 +416,9 @@
       "kind": "publication",
       "label": "Les tests de l’Assistant n8n peuvent appeler les vrais outils"
     },
-    "source:n8n": {
-      "kind": "source",
-      "label": "n8n"
-    },
     "topic:tests": {
       "kind": "topic",
       "label": "tests"
-    },
-    "entity:n8n": {
-      "kind": "entity",
-      "label": "n8n"
     },
     "entity:Assistant": {
       "kind": "entity",
@@ -291,10 +431,6 @@
     "topic:pagination": {
       "kind": "topic",
       "label": "pagination"
-    },
-    "entity:MCP Registry": {
-      "kind": "entity",
-      "label": "MCP Registry"
     },
     "https://arxiv.org/abs/2612.48948": {
       "kind": "publication",
@@ -323,10 +459,6 @@
     "source:Zhen Yang · arXiv": {
       "kind": "source",
       "label": "Zhen Yang · arXiv"
-    },
-    "topic:fiabilité": {
-      "kind": "topic",
-      "label": "fiabilité"
     },
     "topic:science": {
       "kind": "topic",
@@ -455,10 +587,6 @@
     "https://github.com/QwenLM/qwen-code/releases/tag/v0.34.0": {
       "kind": "publication",
       "label": "Qwen Code sépare la planification de l’exécution"
-    },
-    "topic:code": {
-      "kind": "topic",
-      "label": "code"
     },
     "entity:Web Shell": {
       "kind": "entity",
@@ -1575,6 +1703,36 @@
   },
   "edges": [
     [
+      "https://github.com/QwenLM/qwen-code/releases/tag/v0.36.1",
+      "source",
+      "source:Qwen Code"
+    ],
+    [
+      "https://github.com/QwenLM/qwen-code/releases/tag/v0.36.1",
+      "topic",
+      "topic:agents de code"
+    ],
+    [
+      "https://github.com/QwenLM/qwen-code/releases/tag/v0.36.1",
+      "topic",
+      "topic:permissions"
+    ],
+    [
+      "https://github.com/QwenLM/qwen-code/releases/tag/v0.36.1",
+      "topic",
+      "topic:fiabilité"
+    ],
+    [
+      "https://github.com/QwenLM/qwen-code/releases/tag/v0.36.1",
+      "entity",
+      "entity:Qwen Code"
+    ],
+    [
+      "https://github.com/QwenLM/qwen-code/releases/tag/v0.36.1",
+      "entity",
+      "entity:External Workers"
+    ],
+    [
       "https://github.com/modelcontextprotocol/registry/releases/tag/v1.8.65",
       "source",
       "source:MCP Registry"
@@ -1603,6 +1761,211 @@
       "https://github.com/modelcontextprotocol/registry/releases/tag/v1.8.65",
       "entity",
       "entity:Registry"
+    ],
+    [
+      "https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.3",
+      "source",
+      "source:Nous Research"
+    ],
+    [
+      "https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.3",
+      "topic",
+      "topic:audio"
+    ],
+    [
+      "https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.3",
+      "topic",
+      "topic:agents"
+    ],
+    [
+      "https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.3",
+      "topic",
+      "topic:confidentialité"
+    ],
+    [
+      "https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.3",
+      "entity",
+      "entity:Hermes Agent"
+    ],
+    [
+      "https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.3",
+      "entity",
+      "entity:TinyASR"
+    ],
+    [
+      "https://huggingface.co/blog/abacusai/introducing-dial",
+      "source",
+      "source:Abacus AI"
+    ],
+    [
+      "https://huggingface.co/blog/abacusai/introducing-dial",
+      "topic",
+      "topic:RAG"
+    ],
+    [
+      "https://huggingface.co/blog/abacusai/introducing-dial",
+      "topic",
+      "topic:évaluation"
+    ],
+    [
+      "https://huggingface.co/blog/abacusai/introducing-dial",
+      "topic",
+      "topic:modèles ouverts"
+    ],
+    [
+      "https://huggingface.co/blog/abacusai/introducing-dial",
+      "entity",
+      "entity:Abacus AI"
+    ],
+    [
+      "https://huggingface.co/blog/abacusai/introducing-dial",
+      "entity",
+      "entity:DIAL"
+    ],
+    [
+      "https://huggingface.co/blog/abacusai/introducing-dial",
+      "entity",
+      "entity:Llama 3.3 70B"
+    ],
+    [
+      "https://huggingface.co/blog/abacusai/introducing-dial",
+      "entity",
+      "entity:Vectara"
+    ],
+    [
+      "https://timesofindia.indiatimes.com/technology/tech-news/new-york-puts-anthropic-google-meta-microsoft-openai-and-spacex-on-72-hour-incident-clock-heres-what-when-something-goes-dangerously-wrong-deadline-means/articleshow/137233881.cms",
+      "source",
+      "source:The Times of India"
+    ],
+    [
+      "https://timesofindia.indiatimes.com/technology/tech-news/new-york-puts-anthropic-google-meta-microsoft-openai-and-spacex-on-72-hour-incident-clock-heres-what-when-something-goes-dangerously-wrong-deadline-means/articleshow/137233881.cms",
+      "topic",
+      "topic:réglementation"
+    ],
+    [
+      "https://timesofindia.indiatimes.com/technology/tech-news/new-york-puts-anthropic-google-meta-microsoft-openai-and-spacex-on-72-hour-incident-clock-heres-what-when-something-goes-dangerously-wrong-deadline-means/articleshow/137233881.cms",
+      "topic",
+      "topic:sécurité"
+    ],
+    [
+      "https://timesofindia.indiatimes.com/technology/tech-news/new-york-puts-anthropic-google-meta-microsoft-openai-and-spacex-on-72-hour-incident-clock-heres-what-when-something-goes-dangerously-wrong-deadline-means/articleshow/137233881.cms",
+      "topic",
+      "topic:incidents"
+    ],
+    [
+      "https://timesofindia.indiatimes.com/technology/tech-news/new-york-puts-anthropic-google-meta-microsoft-openai-and-spacex-on-72-hour-incident-clock-heres-what-when-something-goes-dangerously-wrong-deadline-means/articleshow/137233881.cms",
+      "entity",
+      "entity:New York"
+    ],
+    [
+      "https://timesofindia.indiatimes.com/technology/tech-news/new-york-puts-anthropic-google-meta-microsoft-openai-and-spacex-on-72-hour-incident-clock-heres-what-when-something-goes-dangerously-wrong-deadline-means/articleshow/137233881.cms",
+      "entity",
+      "entity:RAISE Act"
+    ],
+    [
+      "https://github.com/modelcontextprotocol/registry/releases/tag/v1.8.69",
+      "source",
+      "source:MCP Registry"
+    ],
+    [
+      "https://github.com/modelcontextprotocol/registry/releases/tag/v1.8.69",
+      "topic",
+      "topic:MCP"
+    ],
+    [
+      "https://github.com/modelcontextprotocol/registry/releases/tag/v1.8.69",
+      "topic",
+      "topic:registre"
+    ],
+    [
+      "https://github.com/modelcontextprotocol/registry/releases/tag/v1.8.69",
+      "topic",
+      "topic:disponibilité"
+    ],
+    [
+      "https://github.com/modelcontextprotocol/registry/releases/tag/v1.8.69",
+      "entity",
+      "entity:MCP Registry"
+    ],
+    [
+      "https://github.com/modelcontextprotocol/registry/releases/tag/v1.8.69",
+      "entity",
+      "entity:GitHub"
+    ],
+    [
+      "https://github.com/modelcontextprotocol/registry/releases/tag/v1.8.69",
+      "entity",
+      "entity:MCPB"
+    ],
+    [
+      "https://huggingface.co/blog/harness-hub/inkling-2-mini-shaders",
+      "source",
+      "source:Harness Hub"
+    ],
+    [
+      "https://huggingface.co/blog/harness-hub/inkling-2-mini-shaders",
+      "topic",
+      "topic:fine-tuning"
+    ],
+    [
+      "https://huggingface.co/blog/harness-hub/inkling-2-mini-shaders",
+      "topic",
+      "topic:GRPO"
+    ],
+    [
+      "https://huggingface.co/blog/harness-hub/inkling-2-mini-shaders",
+      "topic",
+      "topic:évaluation"
+    ],
+    [
+      "https://huggingface.co/blog/harness-hub/inkling-2-mini-shaders",
+      "topic",
+      "topic:code"
+    ],
+    [
+      "https://huggingface.co/blog/harness-hub/inkling-2-mini-shaders",
+      "entity",
+      "entity:Inkling-2-Mini"
+    ],
+    [
+      "https://huggingface.co/blog/harness-hub/inkling-2-mini-shaders",
+      "entity",
+      "entity:Harness Hub"
+    ],
+    [
+      "https://huggingface.co/blog/harness-hub/inkling-2-mini-shaders",
+      "entity",
+      "entity:Natural Scenes Shader Hard"
+    ],
+    [
+      "https://github.com/n8n-io/n8n/releases/tag/n8n%403.8.6",
+      "source",
+      "source:n8n"
+    ],
+    [
+      "https://github.com/n8n-io/n8n/releases/tag/n8n%403.8.6",
+      "topic",
+      "topic:agents"
+    ],
+    [
+      "https://github.com/n8n-io/n8n/releases/tag/n8n%403.8.6",
+      "topic",
+      "topic:automatisation"
+    ],
+    [
+      "https://github.com/n8n-io/n8n/releases/tag/n8n%403.8.6",
+      "topic",
+      "topic:contexte"
+    ],
+    [
+      "https://github.com/n8n-io/n8n/releases/tag/n8n%403.8.6",
+      "entity",
+      "entity:n8n"
+    ],
+    [
+      "https://github.com/n8n-io/n8n/releases/tag/n8n%403.8.6",
+      "entity",
+      "entity:AI Builder"
     ],
     [
       "https://github.com/QwenLM/qwen-code/releases/tag/v0.35.1",
