@@ -12,7 +12,14 @@
 
 | Date | Publication | Evidence | Topics |
 |---|---|---|
+| 2027-01-02 | [Qwen Code protège les sessions actives pendant l’arrêt d’un agent](https://github.com/QwenLM/qwen-code/releases/tag/v0.36.1) | Official | agents de code, permissions, fiabilité |
 | 2027-01-01 | [MCP Registry distingue deux erreurs de recherche](https://github.com/modelcontextprotocol/registry/releases/tag/v1.8.65) | Official | MCP, API, validation |
+| 2027-01-01 | [Hermes Agent transcrit la voix en local par défaut](https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.3) | Official | audio, agents, confidentialité |
+| 2027-01-01 | [DIAL réduit les erreurs de résumé dans les essais d’Abacus AI](https://huggingface.co/blog/abacusai/introducing-dial) | Research note | RAG, évaluation, modèles ouverts |
+| 2027-01-01 | [New York fixe deux délais de signalement pour les incidents critiques](https://timesofindia.indiatimes.com/technology/tech-news/new-york-puts-anthropic-google-meta-microsoft-openai-and-spacex-on-72-hour-incident-clock-heres-what-when-something-goes-dangerously-wrong-deadline-means/articleshow/137233881.cms) | Reported | réglementation, sécurité, incidents |
+| 2027-01-01 | [MCP Registry distingue un paquet indisponible d’un retrait confirmé](https://github.com/modelcontextprotocol/registry/releases/tag/v1.8.69) | Official | MCP, registre, disponibilité |
+| 2027-01-01 | [Un programme qui s’exécute peut encore rater la consigne](https://huggingface.co/blog/harness-hub/inkling-2-mini-shaders) | Case study | fine-tuning, GRPO, évaluation, code |
+| 2027-01-01 | [n8n évite de couper les comptes rendus légèrement trop longs](https://github.com/n8n-io/n8n/releases/tag/n8n%403.8.6) | Official | agents, automatisation, contexte |
 | 2026-12-31 | [Qwen Code 0.35.1 change les permissions par défaut des SDK](https://github.com/QwenLM/qwen-code/releases/tag/v0.35.1) | Official | agents de code, permissions, SDK |
 | 2026-12-31 | [Quand un document trop long fait disparaître les consignes](https://arxiv.org/abs/2612.50961) | Preprint | sécurité, contexte, inférence locale |
 | 2026-12-31 | [Mémoire des entretiens, la transcription brute reste un bon témoin](https://arxiv.org/abs/2612.50633) | Preprint | mémoire, RAG, modèles ouverts |
