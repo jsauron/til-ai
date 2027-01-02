@@ -4,7 +4,7 @@
       "lab": "Thinking Machines Lab",
       "url": "https://thinkingmachines.ai/news/tinkerbench/",
       "date": "2026-12-18",
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "protocol": "TinkerBench · Pareto lift sur 100 · 250 $ · 3 essais",
       "rows": [
         [
@@ -68,7 +68,7 @@
       "protocol": "AutomationBench 1.5 · Tâches métier réussies (%)",
       "lab": "Anthropic",
       "date": "2026-12-21",
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
       "rows": [
         [
@@ -99,7 +99,7 @@
       "protocol": "Tau2-bench Retail · Assistance client en plusieurs échanges (%)",
       "lab": "OpenAI",
       "date": "2025-12-11",
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "url": "https://openai.com/index/introducing-gpt-5-2/",
       "rows": [
         [
@@ -119,7 +119,7 @@
       "protocol": "Terminal-Bench 4.1 · Tâches réussies dans un terminal (%)",
       "lab": "Anthropic",
       "date": "2026-12-21",
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
       "rows": [
         [
@@ -150,7 +150,7 @@
       "protocol": "SWE-bench Verified · Problèmes résolus (%)",
       "lab": "OpenAI",
       "date": "2025-12-11",
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "url": "https://openai.com/index/introducing-gpt-5-2/",
       "rows": [
         [
@@ -162,6 +162,24 @@
           76.3
         ]
       ]
+    },
+    {
+      "title": "Code",
+      "protocol": "Terminal-Bench 4.1 · Tâches réussies dans un terminal (%)",
+      "date": "2026-12-31",
+      "lab": "Artificial Analysis",
+      "url": "https://artificialanalysis.ai/articles/grok-5",
+      "rows": [
+        [
+          "Grok 5 Max",
+          68
+        ],
+        [
+          "Grok 4.7 Xhigh",
+          25
+        ]
+      ],
+      "checked": "2027-01-01"
     }
   ],
   "vision": [
@@ -170,7 +188,7 @@
       "protocol": "BenchCAD 2.1 · Raisonnement visuel avec outils (%)",
       "lab": "Anthropic",
       "date": "2026-12-21",
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
       "rows": [
         [
@@ -189,7 +207,7 @@
       "protocol": "CharXiv · Raisonnement sur figures sans outils (%)",
       "lab": "OpenAI",
       "date": "2025-12-11",
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "url": "https://openai.com/index/introducing-gpt-5-2/",
       "rows": [
         [
@@ -209,7 +227,7 @@
       "protocol": "MTEB Multilingual v2 · Texte, moyenne sur 131 tâches",
       "lab": "Jina AI",
       "date": "2026-12-19",
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "url": "https://jina.ai/news/jina-embeddings-v5-1-omni-stronger-image-audio-and-video-embeddings-at-the-same-size/",
       "rows": [
         [
@@ -260,7 +278,7 @@
       "protocol": "MTEB · Score moyen sur les tâches en anglais",
       "lab": "OpenAI",
       "date": "2024-01-25",
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "url": "https://openai.com/index/new-embedding-models-and-api-updates/",
       "rows": [
         [
@@ -283,52 +301,56 @@
       "title": "Vitesse",
       "protocol": "Artificial Analysis · Durée par tâche (min) · Plus court = mieux",
       "lab": "Artificial Analysis",
-      "date": "2026-12-31",
-      "checked": "2026-12-31",
+      "date": "2027-01-01",
+      "checked": "2027-01-01",
       "url": "https://artificialanalysis.ai/leaderboards/models",
       "rows": [
         [
           "Claude Opus 5.6 Max",
-          27.1
+          27.3
         ],
         [
           "Claude Fable 5.2 Max",
-          52.1
+          51.7
         ],
         [
           "GPT-6.3 Astra Max",
-          17.7
+          19.2
+        ],
+        [
+          "Grok 5 High",
+          4.8
         ],
         [
           "Gemini 4 Neon Xhigh",
-          25.6
+          22.9
         ],
         [
           "Claude Sonnet 5.6 Max",
-          22.4
+          22.5
         ],
         [
           "Gemini 4 Carbon High",
-          31.8
+          29.0
         ],
         [
           "Gemini Helium Xhigh",
-          12.6
+          12.2
         ],
         [
           "GPT-6.2 Sol Max",
-          9.4
+          9.5
         ],
         [
           "Gemini 4 Hydrogen Xhigh",
-          15.3
+          14.6
         ],
         [
           "GPT-6.1 Terra Max",
-          15.2
+          15.5
         ]
       ],
-      "note": "Même sélection pour LLM et Vitesse, les dix premiers modèles du tableau « Current » par indice le jour du relevé. Configuration « Default Fallback » pour Claude. Le classement porte sur la durée de la tâche entière, pas sur le débit de génération. Une barre plus courte correspond à un temps plus faible.",
+      "note": "Même sélection pour LLM et Vitesse, les configurations déjà suivies et les nouvelles entrées parmi les premières de l’indice du tableau « Current », revérifiées le jour du relevé. Configuration « Default Fallback » pour Claude. Le classement porte sur la durée de la tâche entière, pas sur le débit de génération. Une barre plus courte correspond à un temps plus faible.",
       "live": true,
       "unit": " min",
       "lower_is_better": true
@@ -338,7 +360,7 @@
       "protocol": "API · Vitesse relative annoncée (GPT-4 Turbo = 1×)",
       "lab": "OpenAI",
       "date": "2024-05-13",
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "url": "https://openai.com/index/hello-gpt-4o/",
       "rows": [
         [
@@ -358,7 +380,7 @@
       "protocol": "Aegis 2.0 · Exactitude équilibrée (%) · 29 095 exemples",
       "lab": "Alderete et al.",
       "date": "2026-10-24",
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "url": "https://arxiv.org/pdf/2610.33813",
       "rows": [
         [
@@ -402,8 +424,8 @@
       "title": "LLM",
       "protocol": "Artificial Analysis Intelligence Index · Points",
       "lab": "Artificial Analysis",
-      "date": "2026-12-31",
-      "checked": "2026-12-31",
+      "date": "2027-01-01",
+      "checked": "2027-01-01",
       "url": "https://artificialanalysis.ai/leaderboards/models",
       "rows": [
         [
@@ -417,6 +439,10 @@
         [
           "GPT-6.3 Astra Max",
           61
+        ],
+        [
+          "Grok 5 High",
+          60
         ],
         [
           "Gemini 4 Neon Xhigh",
@@ -447,7 +473,7 @@
           47
         ]
       ],
-      "note": "Même sélection pour LLM et Vitesse, les dix premiers modèles du tableau « Current » par indice le jour du relevé. Configuration « Default Fallback » pour Claude. Le score agrège plusieurs tâches.",
+      "note": "Même sélection pour LLM et Vitesse, les configurations déjà suivies et les nouvelles entrées parmi les premières de l’indice du tableau « Current », revérifiées le jour du relevé. Configuration « Default Fallback » pour Claude. Le score agrège plusieurs tâches.",
       "live": true
     }
   ]

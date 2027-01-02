@@ -1,5 +1,33 @@
 {
   "nodes": {
+    "https://github.com/modelcontextprotocol/registry/releases/tag/v1.8.65": {
+      "kind": "publication",
+      "label": "MCP Registry distingue deux erreurs de recherche"
+    },
+    "source:MCP Registry": {
+      "kind": "source",
+      "label": "MCP Registry"
+    },
+    "topic:MCP": {
+      "kind": "topic",
+      "label": "MCP"
+    },
+    "topic:API": {
+      "kind": "topic",
+      "label": "API"
+    },
+    "topic:validation": {
+      "kind": "topic",
+      "label": "validation"
+    },
+    "entity:Model Context Protocol": {
+      "kind": "entity",
+      "label": "Model Context Protocol"
+    },
+    "entity:Registry": {
+      "kind": "entity",
+      "label": "Registry"
+    },
     "https://github.com/QwenLM/qwen-code/releases/tag/v0.35.1": {
       "kind": "publication",
       "label": "Qwen Code 0.35.1 change les permissions par défaut des SDK"
@@ -31,6 +59,182 @@
     "entity:TypeScript": {
       "kind": "entity",
       "label": "TypeScript"
+    },
+    "https://arxiv.org/abs/2612.50961": {
+      "kind": "publication",
+      "label": "Quand un document trop long fait disparaître les consignes"
+    },
+    "source:Stanley Nwakamma": {
+      "kind": "source",
+      "label": "Stanley Nwakamma"
+    },
+    "topic:sécurité": {
+      "kind": "topic",
+      "label": "sécurité"
+    },
+    "topic:contexte": {
+      "kind": "topic",
+      "label": "contexte"
+    },
+    "topic:inférence locale": {
+      "kind": "topic",
+      "label": "inférence locale"
+    },
+    "entity:Ollama": {
+      "kind": "entity",
+      "label": "Ollama"
+    },
+    "entity:KoboldCpp": {
+      "kind": "entity",
+      "label": "KoboldCpp"
+    },
+    "entity:llama.cpp": {
+      "kind": "entity",
+      "label": "llama.cpp"
+    },
+    "https://arxiv.org/abs/2612.50633": {
+      "kind": "publication",
+      "label": "Mémoire des entretiens, la transcription brute reste un bon témoin"
+    },
+    "source:Beichen Huang et al.": {
+      "kind": "source",
+      "label": "Beichen Huang et al."
+    },
+    "topic:mémoire": {
+      "kind": "topic",
+      "label": "mémoire"
+    },
+    "topic:RAG": {
+      "kind": "topic",
+      "label": "RAG"
+    },
+    "topic:modèles ouverts": {
+      "kind": "topic",
+      "label": "modèles ouverts"
+    },
+    "entity:EasyMem": {
+      "kind": "entity",
+      "label": "EasyMem"
+    },
+    "entity:LoCoMo": {
+      "kind": "entity",
+      "label": "LoCoMo"
+    },
+    "entity:LongMemEval-S": {
+      "kind": "entity",
+      "label": "LongMemEval-S"
+    },
+    "https://arxiv.org/abs/2612.51008": {
+      "kind": "publication",
+      "label": "Le nombre de traductions modifie le classement des moteurs de recherche"
+    },
+    "source:Ahsanul Karim Raiyan et al.": {
+      "kind": "source",
+      "label": "Ahsanul Karim Raiyan et al."
+    },
+    "topic:multilingue": {
+      "kind": "topic",
+      "label": "multilingue"
+    },
+    "topic:évaluation": {
+      "kind": "topic",
+      "label": "évaluation"
+    },
+    "entity:nDCG@20": {
+      "kind": "entity",
+      "label": "nDCG@20"
+    },
+    "https://arxiv.org/abs/2612.51073": {
+      "kind": "publication",
+      "label": "Un agent peut réussir ses étapes et échouer sur la mission"
+    },
+    "source:Zheng Jiang et al.": {
+      "kind": "source",
+      "label": "Zheng Jiang et al."
+    },
+    "topic:agents": {
+      "kind": "topic",
+      "label": "agents"
+    },
+    "topic:autorisations": {
+      "kind": "topic",
+      "label": "autorisations"
+    },
+    "entity:PersonalOSWorld": {
+      "kind": "entity",
+      "label": "PersonalOSWorld"
+    },
+    "entity:GPT-6.3 Astra": {
+      "kind": "entity",
+      "label": "GPT-6.3 Astra"
+    },
+    "https://github.com/ggml-org/llama.cpp/releases/tag/v1.3.0": {
+      "kind": "publication",
+      "label": "llama.cpp peut réutiliser un cache de prompts après redémarrage"
+    },
+    "source:llama.cpp": {
+      "kind": "source",
+      "label": "llama.cpp"
+    },
+    "topic:inférence": {
+      "kind": "topic",
+      "label": "inférence"
+    },
+    "topic:cache": {
+      "kind": "topic",
+      "label": "cache"
+    },
+    "topic:confidentialité": {
+      "kind": "topic",
+      "label": "confidentialité"
+    },
+    "https://github.com/langfuse/langfuse/releases/tag/v4.108.0": {
+      "kind": "publication",
+      "label": "Langfuse détaille le coût de chaque tour de conversation"
+    },
+    "source:Langfuse": {
+      "kind": "source",
+      "label": "Langfuse"
+    },
+    "topic:coûts": {
+      "kind": "topic",
+      "label": "coûts"
+    },
+    "topic:observabilité": {
+      "kind": "topic",
+      "label": "observabilité"
+    },
+    "entity:Langfuse": {
+      "kind": "entity",
+      "label": "Langfuse"
+    },
+    "https://arxiv.org/abs/2612.51096": {
+      "kind": "publication",
+      "label": "Moins de jetons générés avec trois passages internes"
+    },
+    "source:Shivesh Rane": {
+      "kind": "source",
+      "label": "Shivesh Rane"
+    },
+    "topic:fine-tuning": {
+      "kind": "topic",
+      "label": "fine-tuning"
+    },
+    "topic:LoRA": {
+      "kind": "topic",
+      "label": "LoRA"
+    },
+    "topic:GRPO": {
+      "kind": "topic",
+      "label": "GRPO"
+    },
+    "entity:TML-d24-varloop-research": {
+      "kind": "entity",
+      "label": "TML-d24-varloop-research"
+    },
+    "entity:Thinking Machines Lab": {
+      "kind": "entity",
+      "label": "Thinking Machines Lab"
     },
     "https://www.reuters.com/world/china/china-blames-taiwan-betraying-its-own-interests-over-us-chip-bill-2026-12-30/": {
       "kind": "publication",
@@ -68,14 +272,6 @@
       "kind": "source",
       "label": "n8n"
     },
-    "topic:agents": {
-      "kind": "topic",
-      "label": "agents"
-    },
-    "topic:sécurité": {
-      "kind": "topic",
-      "label": "sécurité"
-    },
     "topic:tests": {
       "kind": "topic",
       "label": "tests"
@@ -92,25 +288,9 @@
       "kind": "publication",
       "label": "MCP Registry limite l’historique à 100 versions par page"
     },
-    "source:MCP Registry": {
-      "kind": "source",
-      "label": "MCP Registry"
-    },
-    "topic:MCP": {
-      "kind": "topic",
-      "label": "MCP"
-    },
-    "topic:API": {
-      "kind": "topic",
-      "label": "API"
-    },
     "topic:pagination": {
       "kind": "topic",
       "label": "pagination"
-    },
-    "entity:Model Context Protocol": {
-      "kind": "entity",
-      "label": "Model Context Protocol"
     },
     "entity:MCP Registry": {
       "kind": "entity",
@@ -123,14 +303,6 @@
     "source:Yiming Liu et al. · arXiv": {
       "kind": "source",
       "label": "Yiming Liu et al. · arXiv"
-    },
-    "topic:évaluation": {
-      "kind": "topic",
-      "label": "évaluation"
-    },
-    "topic:coûts": {
-      "kind": "topic",
-      "label": "coûts"
     },
     "entity:BFCL V4": {
       "kind": "entity",
@@ -200,21 +372,9 @@
       "kind": "source",
       "label": "William Watson et al. · arXiv"
     },
-    "topic:RAG": {
-      "kind": "topic",
-      "label": "RAG"
-    },
-    "topic:mémoire": {
-      "kind": "topic",
-      "label": "mémoire"
-    },
     "entity:SAVOR": {
       "kind": "entity",
       "label": "SAVOR"
-    },
-    "entity:LoCoMo": {
-      "kind": "entity",
-      "label": "LoCoMo"
     },
     "entity:PersonaMem-v2": {
       "kind": "entity",
@@ -231,10 +391,6 @@
     "source:Hugging Face": {
       "kind": "source",
       "label": "Hugging Face"
-    },
-    "topic:modèles ouverts": {
-      "kind": "topic",
-      "label": "modèles ouverts"
     },
     "topic:stockage": {
       "kind": "topic",
@@ -284,10 +440,6 @@
       "kind": "source",
       "label": "LangChain"
     },
-    "topic:observabilité": {
-      "kind": "topic",
-      "label": "observabilité"
-    },
     "topic:outils": {
       "kind": "topic",
       "label": "outils"
@@ -307,10 +459,6 @@
     "topic:code": {
       "kind": "topic",
       "label": "code"
-    },
-    "topic:contexte": {
-      "kind": "topic",
-      "label": "contexte"
     },
     "entity:Web Shell": {
       "kind": "entity",
@@ -384,14 +532,6 @@
       "kind": "publication",
       "label": "TRL 1.21.0 réduit le coût de l’attention sur les trajectoires ramifiées"
     },
-    "topic:fine-tuning": {
-      "kind": "topic",
-      "label": "fine-tuning"
-    },
-    "topic:GRPO": {
-      "kind": "topic",
-      "label": "GRPO"
-    },
     "topic:GPU": {
       "kind": "topic",
       "label": "GPU"
@@ -460,10 +600,6 @@
       "kind": "source",
       "label": "ggml-org"
     },
-    "topic:inférence": {
-      "kind": "topic",
-      "label": "inférence"
-    },
     "topic:reproductibilité": {
       "kind": "topic",
       "label": "reproductibilité"
@@ -471,10 +607,6 @@
     "topic:SYCL": {
       "kind": "topic",
       "label": "SYCL"
-    },
-    "entity:llama.cpp": {
-      "kind": "entity",
-      "label": "llama.cpp"
     },
     "entity:Intel": {
       "kind": "entity",
@@ -507,10 +639,6 @@
     "source:OpenClaw": {
       "kind": "source",
       "label": "OpenClaw"
-    },
-    "topic:cache": {
-      "kind": "topic",
-      "label": "cache"
     },
     "topic:bêta": {
       "kind": "topic",
@@ -555,10 +683,6 @@
     "source:Numerama": {
       "kind": "source",
       "label": "Numerama"
-    },
-    "topic:confidentialité": {
-      "kind": "topic",
-      "label": "confidentialité"
     },
     "topic:poste de travail": {
       "kind": "topic",
@@ -635,14 +759,6 @@
     "https://github.com/langfuse/langfuse/releases/tag/v4.106.0": {
       "kind": "publication",
       "label": "Langfuse prépare l’évaluation de conversations entières"
-    },
-    "source:Langfuse": {
-      "kind": "source",
-      "label": "Langfuse"
-    },
-    "entity:Langfuse": {
-      "kind": "entity",
-      "label": "Langfuse"
     },
     "entity:OpenTelemetry": {
       "kind": "entity",
@@ -879,10 +995,6 @@
     "https://github.com/ggml-org/llama.cpp/releases/tag/b13707": {
       "kind": "publication",
       "label": "llama.cpp b13707 lit des vidéos avec vllm-d3"
-    },
-    "source:llama.cpp": {
-      "kind": "source",
-      "label": "llama.cpp"
     },
     "topic:vision": {
       "kind": "topic",
@@ -1280,10 +1392,6 @@
       "kind": "publication",
       "label": "Lancement de GPT-6.3 Astra"
     },
-    "entity:GPT-6.3 Astra": {
-      "kind": "entity",
-      "label": "GPT-6.3 Astra"
-    },
     "https://media.x.ai/v1/website/public-summary-of-training-content-for-grok-1.6t-aeab7182.pdf#page=1": {
       "kind": "publication",
       "label": "Grok 1.6T documente son corpus d’entraînement"
@@ -1467,6 +1575,36 @@
   },
   "edges": [
     [
+      "https://github.com/modelcontextprotocol/registry/releases/tag/v1.8.65",
+      "source",
+      "source:MCP Registry"
+    ],
+    [
+      "https://github.com/modelcontextprotocol/registry/releases/tag/v1.8.65",
+      "topic",
+      "topic:MCP"
+    ],
+    [
+      "https://github.com/modelcontextprotocol/registry/releases/tag/v1.8.65",
+      "topic",
+      "topic:API"
+    ],
+    [
+      "https://github.com/modelcontextprotocol/registry/releases/tag/v1.8.65",
+      "topic",
+      "topic:validation"
+    ],
+    [
+      "https://github.com/modelcontextprotocol/registry/releases/tag/v1.8.65",
+      "entity",
+      "entity:Model Context Protocol"
+    ],
+    [
+      "https://github.com/modelcontextprotocol/registry/releases/tag/v1.8.65",
+      "entity",
+      "entity:Registry"
+    ],
+    [
       "https://github.com/QwenLM/qwen-code/releases/tag/v0.35.1",
       "source",
       "source:Qwen Code"
@@ -1500,6 +1638,211 @@
       "https://github.com/QwenLM/qwen-code/releases/tag/v0.35.1",
       "entity",
       "entity:TypeScript"
+    ],
+    [
+      "https://arxiv.org/abs/2612.50961",
+      "source",
+      "source:Stanley Nwakamma"
+    ],
+    [
+      "https://arxiv.org/abs/2612.50961",
+      "topic",
+      "topic:sécurité"
+    ],
+    [
+      "https://arxiv.org/abs/2612.50961",
+      "topic",
+      "topic:contexte"
+    ],
+    [
+      "https://arxiv.org/abs/2612.50961",
+      "topic",
+      "topic:inférence locale"
+    ],
+    [
+      "https://arxiv.org/abs/2612.50961",
+      "entity",
+      "entity:Ollama"
+    ],
+    [
+      "https://arxiv.org/abs/2612.50961",
+      "entity",
+      "entity:KoboldCpp"
+    ],
+    [
+      "https://arxiv.org/abs/2612.50961",
+      "entity",
+      "entity:llama.cpp"
+    ],
+    [
+      "https://arxiv.org/abs/2612.50633",
+      "source",
+      "source:Beichen Huang et al."
+    ],
+    [
+      "https://arxiv.org/abs/2612.50633",
+      "topic",
+      "topic:mémoire"
+    ],
+    [
+      "https://arxiv.org/abs/2612.50633",
+      "topic",
+      "topic:RAG"
+    ],
+    [
+      "https://arxiv.org/abs/2612.50633",
+      "topic",
+      "topic:modèles ouverts"
+    ],
+    [
+      "https://arxiv.org/abs/2612.50633",
+      "entity",
+      "entity:EasyMem"
+    ],
+    [
+      "https://arxiv.org/abs/2612.50633",
+      "entity",
+      "entity:LoCoMo"
+    ],
+    [
+      "https://arxiv.org/abs/2612.50633",
+      "entity",
+      "entity:LongMemEval-S"
+    ],
+    [
+      "https://arxiv.org/abs/2612.51008",
+      "source",
+      "source:Ahsanul Karim Raiyan et al."
+    ],
+    [
+      "https://arxiv.org/abs/2612.51008",
+      "topic",
+      "topic:RAG"
+    ],
+    [
+      "https://arxiv.org/abs/2612.51008",
+      "topic",
+      "topic:multilingue"
+    ],
+    [
+      "https://arxiv.org/abs/2612.51008",
+      "topic",
+      "topic:évaluation"
+    ],
+    [
+      "https://arxiv.org/abs/2612.51008",
+      "entity",
+      "entity:nDCG@20"
+    ],
+    [
+      "https://arxiv.org/abs/2612.51073",
+      "source",
+      "source:Zheng Jiang et al."
+    ],
+    [
+      "https://arxiv.org/abs/2612.51073",
+      "topic",
+      "topic:agents"
+    ],
+    [
+      "https://arxiv.org/abs/2612.51073",
+      "topic",
+      "topic:évaluation"
+    ],
+    [
+      "https://arxiv.org/abs/2612.51073",
+      "topic",
+      "topic:autorisations"
+    ],
+    [
+      "https://arxiv.org/abs/2612.51073",
+      "entity",
+      "entity:PersonalOSWorld"
+    ],
+    [
+      "https://arxiv.org/abs/2612.51073",
+      "entity",
+      "entity:GPT-6.3 Astra"
+    ],
+    [
+      "https://github.com/ggml-org/llama.cpp/releases/tag/v1.3.0",
+      "source",
+      "source:llama.cpp"
+    ],
+    [
+      "https://github.com/ggml-org/llama.cpp/releases/tag/v1.3.0",
+      "topic",
+      "topic:inférence"
+    ],
+    [
+      "https://github.com/ggml-org/llama.cpp/releases/tag/v1.3.0",
+      "topic",
+      "topic:cache"
+    ],
+    [
+      "https://github.com/ggml-org/llama.cpp/releases/tag/v1.3.0",
+      "topic",
+      "topic:confidentialité"
+    ],
+    [
+      "https://github.com/ggml-org/llama.cpp/releases/tag/v1.3.0",
+      "entity",
+      "entity:llama.cpp"
+    ],
+    [
+      "https://github.com/langfuse/langfuse/releases/tag/v4.108.0",
+      "source",
+      "source:Langfuse"
+    ],
+    [
+      "https://github.com/langfuse/langfuse/releases/tag/v4.108.0",
+      "topic",
+      "topic:coûts"
+    ],
+    [
+      "https://github.com/langfuse/langfuse/releases/tag/v4.108.0",
+      "topic",
+      "topic:observabilité"
+    ],
+    [
+      "https://github.com/langfuse/langfuse/releases/tag/v4.108.0",
+      "topic",
+      "topic:agents"
+    ],
+    [
+      "https://github.com/langfuse/langfuse/releases/tag/v4.108.0",
+      "entity",
+      "entity:Langfuse"
+    ],
+    [
+      "https://arxiv.org/abs/2612.51096",
+      "source",
+      "source:Shivesh Rane"
+    ],
+    [
+      "https://arxiv.org/abs/2612.51096",
+      "topic",
+      "topic:fine-tuning"
+    ],
+    [
+      "https://arxiv.org/abs/2612.51096",
+      "topic",
+      "topic:LoRA"
+    ],
+    [
+      "https://arxiv.org/abs/2612.51096",
+      "topic",
+      "topic:GRPO"
+    ],
+    [
+      "https://arxiv.org/abs/2612.51096",
+      "entity",
+      "entity:TML-d24-varloop-research"
+    ],
+    [
+      "https://arxiv.org/abs/2612.51096",
+      "entity",
+      "entity:Thinking Machines Lab"
     ],
     [
       "https://www.reuters.com/world/china/china-blames-taiwan-betraying-its-own-interests-over-us-chip-bill-2026-12-30/",

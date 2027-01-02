@@ -1690,6 +1690,149 @@
         "Hugging Face Hub",
         "Xet V2"
       ]
+    },
+    {
+      "title": "Quand un document trop long fait disparaître les consignes",
+      "url": "https://arxiv.org/abs/2612.50961",
+      "published_at": "2026-12-31T17:28:42Z",
+      "date": "2026-12-31",
+      "tags": [
+        "sécurité",
+        "contexte",
+        "inférence locale"
+      ],
+      "score": 96,
+      "source": "Stanley Nwakamma",
+      "evidence": "Preprint",
+      "entities": [
+        "Ollama",
+        "KoboldCpp",
+        "llama.cpp"
+      ]
+    },
+    {
+      "title": "Mémoire des entretiens, la transcription brute reste un bon témoin",
+      "url": "https://arxiv.org/abs/2612.50633",
+      "published_at": "2026-12-31T14:58:05Z",
+      "date": "2026-12-31",
+      "tags": [
+        "mémoire",
+        "RAG",
+        "modèles ouverts"
+      ],
+      "score": 93,
+      "source": "Beichen Huang et al.",
+      "evidence": "Preprint",
+      "entities": [
+        "EasyMem",
+        "LoCoMo",
+        "LongMemEval-S"
+      ]
+    },
+    {
+      "title": "Le nombre de traductions modifie le classement des moteurs de recherche",
+      "url": "https://arxiv.org/abs/2612.51008",
+      "published_at": "2026-12-31T17:55:43Z",
+      "date": "2026-12-31",
+      "tags": [
+        "RAG",
+        "multilingue",
+        "évaluation"
+      ],
+      "score": 91,
+      "source": "Ahsanul Karim Raiyan et al.",
+      "evidence": "Preprint",
+      "entities": [
+        "nDCG@20"
+      ]
+    },
+    {
+      "title": "Un agent peut réussir ses étapes et échouer sur la mission",
+      "url": "https://arxiv.org/abs/2612.51073",
+      "published_at": "2026-12-31T18:23:48Z",
+      "date": "2026-12-31",
+      "tags": [
+        "agents",
+        "évaluation",
+        "autorisations"
+      ],
+      "score": 90,
+      "source": "Zheng Jiang et al.",
+      "evidence": "Preprint",
+      "entities": [
+        "PersonalOSWorld",
+        "GPT-6.3 Astra"
+      ]
+    },
+    {
+      "title": "MCP Registry distingue deux erreurs de recherche",
+      "url": "https://github.com/modelcontextprotocol/registry/releases/tag/v1.8.65",
+      "published_at": "2027-01-01T01:21:54Z",
+      "date": "2027-01-01",
+      "tags": [
+        "MCP",
+        "API",
+        "validation"
+      ],
+      "score": 86,
+      "source": "MCP Registry",
+      "evidence": "Official",
+      "entities": [
+        "Model Context Protocol",
+        "Registry"
+      ]
+    },
+    {
+      "title": "llama.cpp peut réutiliser un cache de prompts après redémarrage",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/v1.3.0",
+      "published_at": "2026-12-31T14:33:09Z",
+      "date": "2026-12-31",
+      "tags": [
+        "inférence",
+        "cache",
+        "confidentialité"
+      ],
+      "score": 85,
+      "source": "llama.cpp",
+      "evidence": "Official",
+      "entities": [
+        "llama.cpp"
+      ]
+    },
+    {
+      "title": "Langfuse détaille le coût de chaque tour de conversation",
+      "url": "https://github.com/langfuse/langfuse/releases/tag/v4.108.0",
+      "published_at": "2026-12-31T14:43:20Z",
+      "date": "2026-12-31",
+      "tags": [
+        "coûts",
+        "observabilité",
+        "agents"
+      ],
+      "score": 82,
+      "source": "Langfuse",
+      "evidence": "Official",
+      "entities": [
+        "Langfuse"
+      ]
+    },
+    {
+      "title": "Moins de jetons générés avec trois passages internes",
+      "url": "https://arxiv.org/abs/2612.51096",
+      "published_at": "2026-12-31T18:32:32Z",
+      "date": "2026-12-31",
+      "tags": [
+        "fine-tuning",
+        "LoRA",
+        "GRPO"
+      ],
+      "score": 78,
+      "source": "Shivesh Rane",
+      "evidence": "Preprint",
+      "entities": [
+        "TML-d24-varloop-research",
+        "Thinking Machines Lab"
+      ]
     }
   ],
   "urls": [
@@ -1797,7 +1940,15 @@
     "https://github.com/QwenLM/qwen-code/releases/tag/v0.35.1",
     "https://arxiv.org/abs/2612.49042",
     "https://arxiv.org/abs/2612.48925",
-    "https://github.com/huggingface/huggingface_hub/releases/tag/v2.9.0"
+    "https://github.com/huggingface/huggingface_hub/releases/tag/v2.9.0",
+    "https://arxiv.org/abs/2612.50961",
+    "https://arxiv.org/abs/2612.50633",
+    "https://arxiv.org/abs/2612.51008",
+    "https://arxiv.org/abs/2612.51073",
+    "https://github.com/modelcontextprotocol/registry/releases/tag/v1.8.65",
+    "https://github.com/ggml-org/llama.cpp/releases/tag/v1.3.0",
+    "https://github.com/langfuse/langfuse/releases/tag/v4.108.0",
+    "https://arxiv.org/abs/2612.51096"
   ],
   "last_success": null
 }

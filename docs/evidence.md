@@ -12,7 +12,15 @@
 
 | Date | Publication | Evidence | Topics |
 |---|---|---|
+| 2027-01-01 | [MCP Registry distingue deux erreurs de recherche](https://github.com/modelcontextprotocol/registry/releases/tag/v1.8.65) | Official | MCP, API, validation |
 | 2026-12-31 | [Qwen Code 0.35.1 change les permissions par défaut des SDK](https://github.com/QwenLM/qwen-code/releases/tag/v0.35.1) | Official | agents de code, permissions, SDK |
+| 2026-12-31 | [Quand un document trop long fait disparaître les consignes](https://arxiv.org/abs/2612.50961) | Preprint | sécurité, contexte, inférence locale |
+| 2026-12-31 | [Mémoire des entretiens, la transcription brute reste un bon témoin](https://arxiv.org/abs/2612.50633) | Preprint | mémoire, RAG, modèles ouverts |
+| 2026-12-31 | [Le nombre de traductions modifie le classement des moteurs de recherche](https://arxiv.org/abs/2612.51008) | Preprint | RAG, multilingue, évaluation |
+| 2026-12-31 | [Un agent peut réussir ses étapes et échouer sur la mission](https://arxiv.org/abs/2612.51073) | Preprint | agents, évaluation, autorisations |
+| 2026-12-31 | [llama.cpp peut réutiliser un cache de prompts après redémarrage](https://github.com/ggml-org/llama.cpp/releases/tag/v1.3.0) | Official | inférence, cache, confidentialité |
+| 2026-12-31 | [Langfuse détaille le coût de chaque tour de conversation](https://github.com/langfuse/langfuse/releases/tag/v4.108.0) | Official | coûts, observabilité, agents |
+| 2026-12-31 | [Moins de jetons générés avec trois passages internes](https://arxiv.org/abs/2612.51096) | Preprint | fine-tuning, LoRA, GRPO |
 | 2026-12-30 | [Pékin réagit au projet américain sur les puces IA](https://www.reuters.com/world/china/china-blames-taiwan-betraying-its-own-interests-over-us-chip-bill-2026-12-30/) | Reported | puces, politique publique |
 | 2026-12-30 | [Les tests de l’Assistant n8n peuvent appeler les vrais outils](https://github.com/n8n-io/n8n/releases/tag/n8n%403.8.4) | Official | agents, sécurité, tests |
 | 2026-12-30 | [MCP Registry limite l’historique à 100 versions par page](https://github.com/modelcontextprotocol/registry/releases/tag/v1.8.63) | Official | MCP, API, pagination |
